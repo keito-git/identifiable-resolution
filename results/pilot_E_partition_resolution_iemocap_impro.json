@@ -1,0 +1,12173 @@
+{
+ "best": {
+  "1": {
+   "n_partitions": 1,
+   "n_full": 0,
+   "n_full_point": 0,
+   "top": {
+    "groups": [
+     "neutral+joy+sadness+fear+anger+surprise+disgust"
+    ],
+    "m": 1,
+    "n_guar": 0,
+    "full": false,
+    "offdiag": true,
+    "full_point": false,
+    "diag_pos": 0
+   }
+  },
+  "2": {
+   "n_partitions": 63,
+   "n_full": 43,
+   "n_full_point": 48,
+   "top": {
+    "groups": [
+     "neutral+joy",
+     "sadness+fear+anger+surprise+disgust"
+    ],
+    "m": 2,
+    "n_guar": 4,
+    "full": true,
+    "offdiag": true,
+    "full_point": true,
+    "diag_pos": 2
+   }
+  },
+  "3": {
+   "n_partitions": 301,
+   "n_full": 33,
+   "n_full_point": 54,
+   "top": {
+    "groups": [
+     "joy",
+     "sadness",
+     "neutral+fear+anger+surprise+disgust"
+    ],
+    "m": 3,
+    "n_guar": 9,
+    "full": true,
+    "offdiag": true,
+    "full_point": true,
+    "diag_pos": 3
+   }
+  },
+  "4": {
+   "n_partitions": 350,
+   "n_full": 0,
+   "n_full_point": 0,
+   "top": {
+    "groups": [
+     "joy",
+     "sadness",
+     "fear",
+     "neutral+anger+surprise+disgust"
+    ],
+    "m": 4,
+    "n_guar": 11,
+    "full": false,
+    "offdiag": false,
+    "full_point": false,
+    "diag_pos": 3
+   }
+  },
+  "5": {
+   "n_partitions": 140,
+   "n_full": 0,
+   "n_full_point": 0,
+   "top": {
+    "groups": [
+     "joy",
+     "sadness",
+     "fear",
+     "surprise",
+     "neutral+anger+disgust"
+    ],
+    "m": 5,
+    "n_guar": 13,
+    "full": false,
+    "offdiag": false,
+    "full_point": false,
+    "diag_pos": 3
+   }
+  },
+  "6": {
+   "n_partitions": 21,
+   "n_full": 0,
+   "n_full_point": 0,
+   "top": {
+    "groups": [
+     "joy",
+     "sadness",
+     "fear",
+     "neutral+anger",
+     "surprise",
+     "disgust"
+    ],
+    "m": 6,
+    "n_guar": 13,
+    "full": false,
+    "offdiag": false,
+    "full_point": false,
+    "diag_pos": 3
+   }
+  },
+  "7": {
+   "n_partitions": 1,
+   "n_full": 0,
+   "n_full_point": 0,
+   "top": {
+    "groups": [
+     "neutral",
+     "joy",
+     "sadness",
+     "fear",
+     "anger",
+     "surprise",
+     "disgust"
+    ],
+    "m": 7,
+    "n_guar": 11,
+    "full": false,
+    "offdiag": false,
+    "full_point": false,
+    "diag_pos": 3
+   }
+  }
+ },
+ "finest": 3,
+ "rows": [
+  {
+   "groups": [
+    "neutral+joy+sadness+fear+anger+surprise+disgust"
+   ],
+   "m": 1,
+   "n_guar": 0,
+   "full": false,
+   "offdiag": true,
+   "full_point": false,
+   "diag_pos": 0
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy+sadness+fear+anger+surprise+disgust"
+   ],
+   "m": 2,
+   "n_guar": 0,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 0
+  },
+  {
+   "groups": [
+    "neutral+joy",
+    "sadness+fear+anger+surprise+disgust"
+   ],
+   "m": 2,
+   "n_guar": 4,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy",
+    "neutral+sadness+fear+anger+surprise+disgust"
+   ],
+   "m": 2,
+   "n_guar": 4,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy",
+    "sadness+fear+anger+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+joy+sadness",
+    "fear+anger+surprise+disgust"
+   ],
+   "m": 2,
+   "n_guar": 4,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+sadness",
+    "neutral+fear+anger+surprise+disgust"
+   ],
+   "m": 2,
+   "n_guar": 4,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy+sadness",
+    "fear+anger+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+sadness",
+    "joy+fear+anger+surprise+disgust"
+   ],
+   "m": 2,
+   "n_guar": 0,
+   "full": false,
+   "offdiag": false,
+   "full_point": true,
+   "diag_pos": 0
+  },
+  {
+   "groups": [
+    "sadness",
+    "neutral+joy+fear+anger+surprise+disgust"
+   ],
+   "m": 2,
+   "n_guar": 4,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "sadness",
+    "joy+fear+anger+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 3,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 1
+  },
+  {
+   "groups": [
+    "neutral+joy",
+    "sadness",
+    "fear+anger+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": true,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "neutral+sadness",
+    "fear+anger+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 6,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy",
+    "sadness",
+    "neutral+fear+anger+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 9,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy",
+    "sadness",
+    "fear+anger+surprise+disgust"
+   ],
+   "m": 4,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+joy+sadness+fear",
+    "anger+surprise+disgust"
+   ],
+   "m": 2,
+   "n_guar": 4,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+sadness+fear",
+    "neutral+anger+surprise+disgust"
+   ],
+   "m": 2,
+   "n_guar": 4,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy+sadness+fear",
+    "anger+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+sadness+fear",
+    "joy+anger+surprise+disgust"
+   ],
+   "m": 2,
+   "n_guar": 4,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "sadness+fear",
+    "neutral+joy+anger+surprise+disgust"
+   ],
+   "m": 2,
+   "n_guar": 4,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "sadness+fear",
+    "joy+anger+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+joy",
+    "sadness+fear",
+    "anger+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": true,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "neutral+sadness+fear",
+    "anger+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "sadness+fear",
+    "neutral+anger+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 9,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy",
+    "sadness+fear",
+    "anger+surprise+disgust"
+   ],
+   "m": 4,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+joy+fear",
+    "sadness+anger+surprise+disgust"
+   ],
+   "m": 2,
+   "n_guar": 4,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+fear",
+    "neutral+sadness+anger+surprise+disgust"
+   ],
+   "m": 2,
+   "n_guar": 4,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy+fear",
+    "sadness+anger+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+fear",
+    "joy+sadness+anger+surprise+disgust"
+   ],
+   "m": 2,
+   "n_guar": 0,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 0
+  },
+  {
+   "groups": [
+    "fear",
+    "neutral+joy+sadness+anger+surprise+disgust"
+   ],
+   "m": 2,
+   "n_guar": 0,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 0
+  },
+  {
+   "groups": [
+    "neutral",
+    "fear",
+    "joy+sadness+anger+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 0,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 0
+  },
+  {
+   "groups": [
+    "neutral+joy",
+    "fear",
+    "sadness+anger+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 6,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy",
+    "neutral+fear",
+    "sadness+anger+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy",
+    "fear",
+    "neutral+sadness+anger+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 6,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy",
+    "fear",
+    "sadness+anger+surprise+disgust"
+   ],
+   "m": 4,
+   "n_guar": 6,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+joy+sadness",
+    "fear",
+    "anger+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+sadness",
+    "neutral+fear",
+    "anger+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+sadness",
+    "fear",
+    "neutral+anger+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy+sadness",
+    "fear",
+    "anger+surprise+disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+sadness",
+    "joy+fear",
+    "anger+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 6,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "sadness",
+    "neutral+joy+fear",
+    "anger+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": true,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "sadness",
+    "joy+fear",
+    "neutral+anger+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 9,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral",
+    "sadness",
+    "joy+fear",
+    "anger+surprise+disgust"
+   ],
+   "m": 4,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+sadness",
+    "fear",
+    "joy+anger+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 3,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 1
+  },
+  {
+   "groups": [
+    "sadness",
+    "neutral+fear",
+    "joy+anger+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "sadness",
+    "fear",
+    "neutral+joy+anger+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "sadness",
+    "fear",
+    "joy+anger+surprise+disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+joy",
+    "sadness",
+    "fear",
+    "anger+surprise+disgust"
+   ],
+   "m": 4,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "neutral+sadness",
+    "fear",
+    "anger+surprise+disgust"
+   ],
+   "m": 4,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy",
+    "sadness",
+    "neutral+fear",
+    "anger+surprise+disgust"
+   ],
+   "m": 4,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "sadness",
+    "fear",
+    "neutral+anger+surprise+disgust"
+   ],
+   "m": 4,
+   "n_guar": 11,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy",
+    "sadness",
+    "fear",
+    "anger+surprise+disgust"
+   ],
+   "m": 5,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+joy+sadness+fear+anger",
+    "surprise+disgust"
+   ],
+   "m": 2,
+   "n_guar": 0,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 0
+  },
+  {
+   "groups": [
+    "joy+sadness+fear+anger",
+    "neutral+surprise+disgust"
+   ],
+   "m": 2,
+   "n_guar": 0,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 0
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy+sadness+fear+anger",
+    "surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 0,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 0
+  },
+  {
+   "groups": [
+    "neutral+sadness+fear+anger",
+    "joy+surprise+disgust"
+   ],
+   "m": 2,
+   "n_guar": 4,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "sadness+fear+anger",
+    "neutral+joy+surprise+disgust"
+   ],
+   "m": 2,
+   "n_guar": 4,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "sadness+fear+anger",
+    "joy+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+joy",
+    "sadness+fear+anger",
+    "surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 5,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy",
+    "neutral+sadness+fear+anger",
+    "surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy",
+    "sadness+fear+anger",
+    "neutral+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy",
+    "sadness+fear+anger",
+    "surprise+disgust"
+   ],
+   "m": 4,
+   "n_guar": 6,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+joy+fear+anger",
+    "sadness+surprise+disgust"
+   ],
+   "m": 2,
+   "n_guar": 4,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+fear+anger",
+    "neutral+sadness+surprise+disgust"
+   ],
+   "m": 2,
+   "n_guar": 0,
+   "full": false,
+   "offdiag": false,
+   "full_point": true,
+   "diag_pos": 0
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy+fear+anger",
+    "sadness+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 3,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 1
+  },
+  {
+   "groups": [
+    "neutral+fear+anger",
+    "joy+sadness+surprise+disgust"
+   ],
+   "m": 2,
+   "n_guar": 4,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "fear+anger",
+    "neutral+joy+sadness+surprise+disgust"
+   ],
+   "m": 2,
+   "n_guar": 4,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "fear+anger",
+    "joy+sadness+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+joy",
+    "fear+anger",
+    "sadness+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": true,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "neutral+fear+anger",
+    "sadness+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 9,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "fear+anger",
+    "neutral+sadness+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 6,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy",
+    "fear+anger",
+    "sadness+surprise+disgust"
+   ],
+   "m": 4,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+joy+sadness",
+    "fear+anger",
+    "surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+sadness",
+    "neutral+fear+anger",
+    "surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+sadness",
+    "fear+anger",
+    "neutral+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy+sadness",
+    "fear+anger",
+    "surprise+disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+sadness",
+    "joy+fear+anger",
+    "surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 0,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 0
+  },
+  {
+   "groups": [
+    "sadness",
+    "neutral+joy+fear+anger",
+    "surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "sadness",
+    "joy+fear+anger",
+    "neutral+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 3,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 1
+  },
+  {
+   "groups": [
+    "neutral",
+    "sadness",
+    "joy+fear+anger",
+    "surprise+disgust"
+   ],
+   "m": 4,
+   "n_guar": 3,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 1
+  },
+  {
+   "groups": [
+    "neutral+sadness",
+    "fear+anger",
+    "joy+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 6,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "sadness",
+    "neutral+fear+anger",
+    "joy+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 9,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "sadness",
+    "fear+anger",
+    "neutral+joy+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": true,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral",
+    "sadness",
+    "fear+anger",
+    "joy+surprise+disgust"
+   ],
+   "m": 4,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+joy",
+    "sadness",
+    "fear+anger",
+    "surprise+disgust"
+   ],
+   "m": 4,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "neutral+sadness",
+    "fear+anger",
+    "surprise+disgust"
+   ],
+   "m": 4,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy",
+    "sadness",
+    "neutral+fear+anger",
+    "surprise+disgust"
+   ],
+   "m": 4,
+   "n_guar": 10,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "sadness",
+    "fear+anger",
+    "neutral+surprise+disgust"
+   ],
+   "m": 4,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy",
+    "sadness",
+    "fear+anger",
+    "surprise+disgust"
+   ],
+   "m": 5,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+joy+sadness+anger",
+    "fear+surprise+disgust"
+   ],
+   "m": 2,
+   "n_guar": 0,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 0
+  },
+  {
+   "groups": [
+    "joy+sadness+anger",
+    "neutral+fear+surprise+disgust"
+   ],
+   "m": 2,
+   "n_guar": 0,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 0
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy+sadness+anger",
+    "fear+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 0,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 0
+  },
+  {
+   "groups": [
+    "neutral+sadness+anger",
+    "joy+fear+surprise+disgust"
+   ],
+   "m": 2,
+   "n_guar": 4,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "sadness+anger",
+    "neutral+joy+fear+surprise+disgust"
+   ],
+   "m": 2,
+   "n_guar": 4,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "sadness+anger",
+    "joy+fear+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+joy",
+    "sadness+anger",
+    "fear+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy",
+    "neutral+sadness+anger",
+    "fear+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy",
+    "sadness+anger",
+    "neutral+fear+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy",
+    "sadness+anger",
+    "fear+surprise+disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+joy+anger",
+    "sadness+fear+surprise+disgust"
+   ],
+   "m": 2,
+   "n_guar": 4,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+anger",
+    "neutral+sadness+fear+surprise+disgust"
+   ],
+   "m": 2,
+   "n_guar": 4,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy+anger",
+    "sadness+fear+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+anger",
+    "joy+sadness+fear+surprise+disgust"
+   ],
+   "m": 2,
+   "n_guar": 4,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "anger",
+    "neutral+joy+sadness+fear+surprise+disgust"
+   ],
+   "m": 2,
+   "n_guar": 4,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "anger",
+    "joy+sadness+fear+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+joy",
+    "anger",
+    "sadness+fear+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 9,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "neutral+anger",
+    "sadness+fear+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 9,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "anger",
+    "neutral+sadness+fear+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy",
+    "anger",
+    "sadness+fear+surprise+disgust"
+   ],
+   "m": 4,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+joy+sadness",
+    "anger",
+    "fear+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+sadness",
+    "neutral+anger",
+    "fear+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+sadness",
+    "anger",
+    "neutral+fear+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy+sadness",
+    "anger",
+    "fear+surprise+disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+sadness",
+    "joy+anger",
+    "fear+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 1,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 1
+  },
+  {
+   "groups": [
+    "sadness",
+    "neutral+joy+anger",
+    "fear+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "sadness",
+    "joy+anger",
+    "neutral+fear+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "sadness",
+    "joy+anger",
+    "fear+surprise+disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+sadness",
+    "anger",
+    "joy+fear+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 6,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "sadness",
+    "neutral+anger",
+    "joy+fear+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 9,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "sadness",
+    "anger",
+    "neutral+joy+fear+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": true,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral",
+    "sadness",
+    "anger",
+    "joy+fear+surprise+disgust"
+   ],
+   "m": 4,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+joy",
+    "sadness",
+    "anger",
+    "fear+surprise+disgust"
+   ],
+   "m": 4,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "neutral+sadness",
+    "anger",
+    "fear+surprise+disgust"
+   ],
+   "m": 4,
+   "n_guar": 6,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy",
+    "sadness",
+    "neutral+anger",
+    "fear+surprise+disgust"
+   ],
+   "m": 4,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "sadness",
+    "anger",
+    "neutral+fear+surprise+disgust"
+   ],
+   "m": 4,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy",
+    "sadness",
+    "anger",
+    "fear+surprise+disgust"
+   ],
+   "m": 5,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+joy+sadness+fear",
+    "anger",
+    "surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+sadness+fear",
+    "neutral+anger",
+    "surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+sadness+fear",
+    "anger",
+    "neutral+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy+sadness+fear",
+    "anger",
+    "surprise+disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+sadness+fear",
+    "joy+anger",
+    "surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "sadness+fear",
+    "neutral+joy+anger",
+    "surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "sadness+fear",
+    "joy+anger",
+    "neutral+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "sadness+fear",
+    "joy+anger",
+    "surprise+disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+sadness+fear",
+    "anger",
+    "joy+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "sadness+fear",
+    "neutral+anger",
+    "joy+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 9,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "sadness+fear",
+    "anger",
+    "neutral+joy+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": true,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral",
+    "sadness+fear",
+    "anger",
+    "joy+surprise+disgust"
+   ],
+   "m": 4,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+joy",
+    "sadness+fear",
+    "anger",
+    "surprise+disgust"
+   ],
+   "m": 4,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "neutral+sadness+fear",
+    "anger",
+    "surprise+disgust"
+   ],
+   "m": 4,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "sadness+fear",
+    "neutral+anger",
+    "surprise+disgust"
+   ],
+   "m": 4,
+   "n_guar": 10,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "sadness+fear",
+    "anger",
+    "neutral+surprise+disgust"
+   ],
+   "m": 4,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy",
+    "sadness+fear",
+    "anger",
+    "surprise+disgust"
+   ],
+   "m": 5,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+joy+fear",
+    "sadness+anger",
+    "surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 5,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+fear",
+    "neutral+sadness+anger",
+    "surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+fear",
+    "sadness+anger",
+    "neutral+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy+fear",
+    "sadness+anger",
+    "surprise+disgust"
+   ],
+   "m": 4,
+   "n_guar": 5,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+fear",
+    "joy+sadness+anger",
+    "surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 0,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 0
+  },
+  {
+   "groups": [
+    "fear",
+    "neutral+joy+sadness+anger",
+    "surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 0,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 0
+  },
+  {
+   "groups": [
+    "fear",
+    "joy+sadness+anger",
+    "neutral+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 0,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 0
+  },
+  {
+   "groups": [
+    "neutral",
+    "fear",
+    "joy+sadness+anger",
+    "surprise+disgust"
+   ],
+   "m": 4,
+   "n_guar": 0,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 0
+  },
+  {
+   "groups": [
+    "neutral+fear",
+    "sadness+anger",
+    "joy+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "fear",
+    "neutral+sadness+anger",
+    "joy+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 6,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "fear",
+    "sadness+anger",
+    "neutral+joy+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 6,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "fear",
+    "sadness+anger",
+    "joy+surprise+disgust"
+   ],
+   "m": 4,
+   "n_guar": 6,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+joy",
+    "fear",
+    "sadness+anger",
+    "surprise+disgust"
+   ],
+   "m": 4,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy",
+    "neutral+fear",
+    "sadness+anger",
+    "surprise+disgust"
+   ],
+   "m": 4,
+   "n_guar": 6,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy",
+    "fear",
+    "neutral+sadness+anger",
+    "surprise+disgust"
+   ],
+   "m": 4,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy",
+    "fear",
+    "sadness+anger",
+    "neutral+surprise+disgust"
+   ],
+   "m": 4,
+   "n_guar": 6,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy",
+    "fear",
+    "sadness+anger",
+    "surprise+disgust"
+   ],
+   "m": 5,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+joy+fear",
+    "anger",
+    "sadness+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 9,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy+fear",
+    "neutral+anger",
+    "sadness+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 9,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy+fear",
+    "anger",
+    "neutral+sadness+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 6,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy+fear",
+    "anger",
+    "sadness+surprise+disgust"
+   ],
+   "m": 4,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+fear",
+    "joy+anger",
+    "sadness+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "fear",
+    "neutral+joy+anger",
+    "sadness+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "fear",
+    "joy+anger",
+    "neutral+sadness+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 1,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 1
+  },
+  {
+   "groups": [
+    "neutral",
+    "fear",
+    "joy+anger",
+    "sadness+surprise+disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+fear",
+    "anger",
+    "joy+sadness+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "fear",
+    "neutral+anger",
+    "joy+sadness+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "fear",
+    "anger",
+    "neutral+joy+sadness+surprise+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "fear",
+    "anger",
+    "joy+sadness+surprise+disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+joy",
+    "fear",
+    "anger",
+    "sadness+surprise+disgust"
+   ],
+   "m": 4,
+   "n_guar": 11,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "neutral+fear",
+    "anger",
+    "sadness+surprise+disgust"
+   ],
+   "m": 4,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "fear",
+    "neutral+anger",
+    "sadness+surprise+disgust"
+   ],
+   "m": 4,
+   "n_guar": 11,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "fear",
+    "anger",
+    "neutral+sadness+surprise+disgust"
+   ],
+   "m": 4,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy",
+    "fear",
+    "anger",
+    "sadness+surprise+disgust"
+   ],
+   "m": 5,
+   "n_guar": 11,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+joy+sadness",
+    "fear",
+    "anger",
+    "surprise+disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+sadness",
+    "neutral+fear",
+    "anger",
+    "surprise+disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+sadness",
+    "fear",
+    "neutral+anger",
+    "surprise+disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+sadness",
+    "fear",
+    "anger",
+    "neutral+surprise+disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy+sadness",
+    "fear",
+    "anger",
+    "surprise+disgust"
+   ],
+   "m": 5,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+sadness",
+    "joy+fear",
+    "anger",
+    "surprise+disgust"
+   ],
+   "m": 4,
+   "n_guar": 6,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "sadness",
+    "neutral+joy+fear",
+    "anger",
+    "surprise+disgust"
+   ],
+   "m": 4,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "sadness",
+    "joy+fear",
+    "neutral+anger",
+    "surprise+disgust"
+   ],
+   "m": 4,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "sadness",
+    "joy+fear",
+    "anger",
+    "neutral+surprise+disgust"
+   ],
+   "m": 4,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral",
+    "sadness",
+    "joy+fear",
+    "anger",
+    "surprise+disgust"
+   ],
+   "m": 5,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+sadness",
+    "fear",
+    "joy+anger",
+    "surprise+disgust"
+   ],
+   "m": 4,
+   "n_guar": 1,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 1
+  },
+  {
+   "groups": [
+    "sadness",
+    "neutral+fear",
+    "joy+anger",
+    "surprise+disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "sadness",
+    "fear",
+    "neutral+joy+anger",
+    "surprise+disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "sadness",
+    "fear",
+    "joy+anger",
+    "neutral+surprise+disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "sadness",
+    "fear",
+    "joy+anger",
+    "surprise+disgust"
+   ],
+   "m": 5,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+sadness",
+    "fear",
+    "anger",
+    "joy+surprise+disgust"
+   ],
+   "m": 4,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "sadness",
+    "neutral+fear",
+    "anger",
+    "joy+surprise+disgust"
+   ],
+   "m": 4,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "sadness",
+    "fear",
+    "neutral+anger",
+    "joy+surprise+disgust"
+   ],
+   "m": 4,
+   "n_guar": 11,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "sadness",
+    "fear",
+    "anger",
+    "neutral+joy+surprise+disgust"
+   ],
+   "m": 4,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral",
+    "sadness",
+    "fear",
+    "anger",
+    "joy+surprise+disgust"
+   ],
+   "m": 5,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+joy",
+    "sadness",
+    "fear",
+    "anger",
+    "surprise+disgust"
+   ],
+   "m": 5,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "neutral+sadness",
+    "fear",
+    "anger",
+    "surprise+disgust"
+   ],
+   "m": 5,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy",
+    "sadness",
+    "neutral+fear",
+    "anger",
+    "surprise+disgust"
+   ],
+   "m": 5,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "sadness",
+    "fear",
+    "neutral+anger",
+    "surprise+disgust"
+   ],
+   "m": 5,
+   "n_guar": 12,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "sadness",
+    "fear",
+    "anger",
+    "neutral+surprise+disgust"
+   ],
+   "m": 5,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy",
+    "sadness",
+    "fear",
+    "anger",
+    "surprise+disgust"
+   ],
+   "m": 6,
+   "n_guar": 10,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+joy+sadness+fear+anger+surprise",
+    "disgust"
+   ],
+   "m": 2,
+   "n_guar": 0,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 0
+  },
+  {
+   "groups": [
+    "joy+sadness+fear+anger+surprise",
+    "neutral+disgust"
+   ],
+   "m": 2,
+   "n_guar": 0,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 0
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy+sadness+fear+anger+surprise",
+    "disgust"
+   ],
+   "m": 3,
+   "n_guar": 0,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 0
+  },
+  {
+   "groups": [
+    "neutral+sadness+fear+anger+surprise",
+    "joy+disgust"
+   ],
+   "m": 2,
+   "n_guar": 4,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "sadness+fear+anger+surprise",
+    "neutral+joy+disgust"
+   ],
+   "m": 2,
+   "n_guar": 4,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "sadness+fear+anger+surprise",
+    "joy+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+joy",
+    "sadness+fear+anger+surprise",
+    "disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy",
+    "neutral+sadness+fear+anger+surprise",
+    "disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy",
+    "sadness+fear+anger+surprise",
+    "neutral+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy",
+    "sadness+fear+anger+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+joy+fear+anger+surprise",
+    "sadness+disgust"
+   ],
+   "m": 2,
+   "n_guar": 4,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+fear+anger+surprise",
+    "neutral+sadness+disgust"
+   ],
+   "m": 2,
+   "n_guar": 0,
+   "full": false,
+   "offdiag": false,
+   "full_point": true,
+   "diag_pos": 0
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy+fear+anger+surprise",
+    "sadness+disgust"
+   ],
+   "m": 3,
+   "n_guar": 3,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 1
+  },
+  {
+   "groups": [
+    "neutral+fear+anger+surprise",
+    "joy+sadness+disgust"
+   ],
+   "m": 2,
+   "n_guar": 4,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "fear+anger+surprise",
+    "neutral+joy+sadness+disgust"
+   ],
+   "m": 2,
+   "n_guar": 4,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "fear+anger+surprise",
+    "joy+sadness+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+joy",
+    "fear+anger+surprise",
+    "sadness+disgust"
+   ],
+   "m": 3,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": true,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "neutral+fear+anger+surprise",
+    "sadness+disgust"
+   ],
+   "m": 3,
+   "n_guar": 9,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "fear+anger+surprise",
+    "neutral+sadness+disgust"
+   ],
+   "m": 3,
+   "n_guar": 6,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy",
+    "fear+anger+surprise",
+    "sadness+disgust"
+   ],
+   "m": 4,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+joy+sadness",
+    "fear+anger+surprise",
+    "disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+sadness",
+    "neutral+fear+anger+surprise",
+    "disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+sadness",
+    "fear+anger+surprise",
+    "neutral+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy+sadness",
+    "fear+anger+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+sadness",
+    "joy+fear+anger+surprise",
+    "disgust"
+   ],
+   "m": 3,
+   "n_guar": 0,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 0
+  },
+  {
+   "groups": [
+    "sadness",
+    "neutral+joy+fear+anger+surprise",
+    "disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "sadness",
+    "joy+fear+anger+surprise",
+    "neutral+disgust"
+   ],
+   "m": 3,
+   "n_guar": 3,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 1
+  },
+  {
+   "groups": [
+    "neutral",
+    "sadness",
+    "joy+fear+anger+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 3,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 1
+  },
+  {
+   "groups": [
+    "neutral+sadness",
+    "fear+anger+surprise",
+    "joy+disgust"
+   ],
+   "m": 3,
+   "n_guar": 6,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "sadness",
+    "neutral+fear+anger+surprise",
+    "joy+disgust"
+   ],
+   "m": 3,
+   "n_guar": 9,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "sadness",
+    "fear+anger+surprise",
+    "neutral+joy+disgust"
+   ],
+   "m": 3,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": true,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral",
+    "sadness",
+    "fear+anger+surprise",
+    "joy+disgust"
+   ],
+   "m": 4,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+joy",
+    "sadness",
+    "fear+anger+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "neutral+sadness",
+    "fear+anger+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 6,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy",
+    "sadness",
+    "neutral+fear+anger+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "sadness",
+    "fear+anger+surprise",
+    "neutral+disgust"
+   ],
+   "m": 4,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy",
+    "sadness",
+    "fear+anger+surprise",
+    "disgust"
+   ],
+   "m": 5,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+joy+sadness+anger+surprise",
+    "fear+disgust"
+   ],
+   "m": 2,
+   "n_guar": 0,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 0
+  },
+  {
+   "groups": [
+    "joy+sadness+anger+surprise",
+    "neutral+fear+disgust"
+   ],
+   "m": 2,
+   "n_guar": 0,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 0
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy+sadness+anger+surprise",
+    "fear+disgust"
+   ],
+   "m": 3,
+   "n_guar": 0,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 0
+  },
+  {
+   "groups": [
+    "neutral+sadness+anger+surprise",
+    "joy+fear+disgust"
+   ],
+   "m": 2,
+   "n_guar": 4,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "sadness+anger+surprise",
+    "neutral+joy+fear+disgust"
+   ],
+   "m": 2,
+   "n_guar": 4,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "sadness+anger+surprise",
+    "joy+fear+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+joy",
+    "sadness+anger+surprise",
+    "fear+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy",
+    "neutral+sadness+anger+surprise",
+    "fear+disgust"
+   ],
+   "m": 3,
+   "n_guar": 6,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy",
+    "sadness+anger+surprise",
+    "neutral+fear+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy",
+    "sadness+anger+surprise",
+    "fear+disgust"
+   ],
+   "m": 4,
+   "n_guar": 6,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+joy+anger+surprise",
+    "sadness+fear+disgust"
+   ],
+   "m": 2,
+   "n_guar": 4,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+anger+surprise",
+    "neutral+sadness+fear+disgust"
+   ],
+   "m": 2,
+   "n_guar": 4,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy+anger+surprise",
+    "sadness+fear+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+anger+surprise",
+    "joy+sadness+fear+disgust"
+   ],
+   "m": 2,
+   "n_guar": 4,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "anger+surprise",
+    "neutral+joy+sadness+fear+disgust"
+   ],
+   "m": 2,
+   "n_guar": 4,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "anger+surprise",
+    "joy+sadness+fear+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+joy",
+    "anger+surprise",
+    "sadness+fear+disgust"
+   ],
+   "m": 3,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": true,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "neutral+anger+surprise",
+    "sadness+fear+disgust"
+   ],
+   "m": 3,
+   "n_guar": 9,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "anger+surprise",
+    "neutral+sadness+fear+disgust"
+   ],
+   "m": 3,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy",
+    "anger+surprise",
+    "sadness+fear+disgust"
+   ],
+   "m": 4,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+joy+sadness",
+    "anger+surprise",
+    "fear+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+sadness",
+    "neutral+anger+surprise",
+    "fear+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+sadness",
+    "anger+surprise",
+    "neutral+fear+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy+sadness",
+    "anger+surprise",
+    "fear+disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+sadness",
+    "joy+anger+surprise",
+    "fear+disgust"
+   ],
+   "m": 3,
+   "n_guar": 3,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 1
+  },
+  {
+   "groups": [
+    "sadness",
+    "neutral+joy+anger+surprise",
+    "fear+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "sadness",
+    "joy+anger+surprise",
+    "neutral+fear+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "sadness",
+    "joy+anger+surprise",
+    "fear+disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+sadness",
+    "anger+surprise",
+    "joy+fear+disgust"
+   ],
+   "m": 3,
+   "n_guar": 6,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "sadness",
+    "neutral+anger+surprise",
+    "joy+fear+disgust"
+   ],
+   "m": 3,
+   "n_guar": 9,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "sadness",
+    "anger+surprise",
+    "neutral+joy+fear+disgust"
+   ],
+   "m": 3,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": true,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral",
+    "sadness",
+    "anger+surprise",
+    "joy+fear+disgust"
+   ],
+   "m": 4,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+joy",
+    "sadness",
+    "anger+surprise",
+    "fear+disgust"
+   ],
+   "m": 4,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "neutral+sadness",
+    "anger+surprise",
+    "fear+disgust"
+   ],
+   "m": 4,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy",
+    "sadness",
+    "neutral+anger+surprise",
+    "fear+disgust"
+   ],
+   "m": 4,
+   "n_guar": 11,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "sadness",
+    "anger+surprise",
+    "neutral+fear+disgust"
+   ],
+   "m": 4,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy",
+    "sadness",
+    "anger+surprise",
+    "fear+disgust"
+   ],
+   "m": 5,
+   "n_guar": 10,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+joy+sadness+fear",
+    "anger+surprise",
+    "disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+sadness+fear",
+    "neutral+anger+surprise",
+    "disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+sadness+fear",
+    "anger+surprise",
+    "neutral+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy+sadness+fear",
+    "anger+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+sadness+fear",
+    "joy+anger+surprise",
+    "disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "sadness+fear",
+    "neutral+joy+anger+surprise",
+    "disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "sadness+fear",
+    "joy+anger+surprise",
+    "neutral+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "sadness+fear",
+    "joy+anger+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+sadness+fear",
+    "anger+surprise",
+    "joy+disgust"
+   ],
+   "m": 3,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "sadness+fear",
+    "neutral+anger+surprise",
+    "joy+disgust"
+   ],
+   "m": 3,
+   "n_guar": 9,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "sadness+fear",
+    "anger+surprise",
+    "neutral+joy+disgust"
+   ],
+   "m": 3,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": true,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral",
+    "sadness+fear",
+    "anger+surprise",
+    "joy+disgust"
+   ],
+   "m": 4,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+joy",
+    "sadness+fear",
+    "anger+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "neutral+sadness+fear",
+    "anger+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "sadness+fear",
+    "neutral+anger+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "sadness+fear",
+    "anger+surprise",
+    "neutral+disgust"
+   ],
+   "m": 4,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy",
+    "sadness+fear",
+    "anger+surprise",
+    "disgust"
+   ],
+   "m": 5,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+joy+fear",
+    "sadness+anger+surprise",
+    "disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+fear",
+    "neutral+sadness+anger+surprise",
+    "disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+fear",
+    "sadness+anger+surprise",
+    "neutral+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy+fear",
+    "sadness+anger+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+fear",
+    "joy+sadness+anger+surprise",
+    "disgust"
+   ],
+   "m": 3,
+   "n_guar": 0,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 0
+  },
+  {
+   "groups": [
+    "fear",
+    "neutral+joy+sadness+anger+surprise",
+    "disgust"
+   ],
+   "m": 3,
+   "n_guar": 0,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 0
+  },
+  {
+   "groups": [
+    "fear",
+    "joy+sadness+anger+surprise",
+    "neutral+disgust"
+   ],
+   "m": 3,
+   "n_guar": 0,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 0
+  },
+  {
+   "groups": [
+    "neutral",
+    "fear",
+    "joy+sadness+anger+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 0,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 0
+  },
+  {
+   "groups": [
+    "neutral+fear",
+    "sadness+anger+surprise",
+    "joy+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "fear",
+    "neutral+sadness+anger+surprise",
+    "joy+disgust"
+   ],
+   "m": 3,
+   "n_guar": 6,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "fear",
+    "sadness+anger+surprise",
+    "neutral+joy+disgust"
+   ],
+   "m": 3,
+   "n_guar": 6,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "fear",
+    "sadness+anger+surprise",
+    "joy+disgust"
+   ],
+   "m": 4,
+   "n_guar": 6,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+joy",
+    "fear",
+    "sadness+anger+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 6,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy",
+    "neutral+fear",
+    "sadness+anger+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy",
+    "fear",
+    "neutral+sadness+anger+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 6,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy",
+    "fear",
+    "sadness+anger+surprise",
+    "neutral+disgust"
+   ],
+   "m": 4,
+   "n_guar": 6,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy",
+    "fear",
+    "sadness+anger+surprise",
+    "disgust"
+   ],
+   "m": 5,
+   "n_guar": 6,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+joy+fear",
+    "anger+surprise",
+    "sadness+disgust"
+   ],
+   "m": 3,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": true,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy+fear",
+    "neutral+anger+surprise",
+    "sadness+disgust"
+   ],
+   "m": 3,
+   "n_guar": 9,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy+fear",
+    "anger+surprise",
+    "neutral+sadness+disgust"
+   ],
+   "m": 3,
+   "n_guar": 6,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy+fear",
+    "anger+surprise",
+    "sadness+disgust"
+   ],
+   "m": 4,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+fear",
+    "joy+anger+surprise",
+    "sadness+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "fear",
+    "neutral+joy+anger+surprise",
+    "sadness+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "fear",
+    "joy+anger+surprise",
+    "neutral+sadness+disgust"
+   ],
+   "m": 3,
+   "n_guar": 3,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 1
+  },
+  {
+   "groups": [
+    "neutral",
+    "fear",
+    "joy+anger+surprise",
+    "sadness+disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+fear",
+    "anger+surprise",
+    "joy+sadness+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "fear",
+    "neutral+anger+surprise",
+    "joy+sadness+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "fear",
+    "anger+surprise",
+    "neutral+joy+sadness+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "fear",
+    "anger+surprise",
+    "joy+sadness+disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+joy",
+    "fear",
+    "anger+surprise",
+    "sadness+disgust"
+   ],
+   "m": 4,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "neutral+fear",
+    "anger+surprise",
+    "sadness+disgust"
+   ],
+   "m": 4,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "fear",
+    "neutral+anger+surprise",
+    "sadness+disgust"
+   ],
+   "m": 4,
+   "n_guar": 11,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "fear",
+    "anger+surprise",
+    "neutral+sadness+disgust"
+   ],
+   "m": 4,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy",
+    "fear",
+    "anger+surprise",
+    "sadness+disgust"
+   ],
+   "m": 5,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+joy+sadness",
+    "fear",
+    "anger+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+sadness",
+    "neutral+fear",
+    "anger+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+sadness",
+    "fear",
+    "neutral+anger+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+sadness",
+    "fear",
+    "anger+surprise",
+    "neutral+disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy+sadness",
+    "fear",
+    "anger+surprise",
+    "disgust"
+   ],
+   "m": 5,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+sadness",
+    "joy+fear",
+    "anger+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 6,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "sadness",
+    "neutral+joy+fear",
+    "anger+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "sadness",
+    "joy+fear",
+    "neutral+anger+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "sadness",
+    "joy+fear",
+    "anger+surprise",
+    "neutral+disgust"
+   ],
+   "m": 4,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral",
+    "sadness",
+    "joy+fear",
+    "anger+surprise",
+    "disgust"
+   ],
+   "m": 5,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+sadness",
+    "fear",
+    "joy+anger+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 3,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 1
+  },
+  {
+   "groups": [
+    "sadness",
+    "neutral+fear",
+    "joy+anger+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "sadness",
+    "fear",
+    "neutral+joy+anger+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "sadness",
+    "fear",
+    "joy+anger+surprise",
+    "neutral+disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "sadness",
+    "fear",
+    "joy+anger+surprise",
+    "disgust"
+   ],
+   "m": 5,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+sadness",
+    "fear",
+    "anger+surprise",
+    "joy+disgust"
+   ],
+   "m": 4,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "sadness",
+    "neutral+fear",
+    "anger+surprise",
+    "joy+disgust"
+   ],
+   "m": 4,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "sadness",
+    "fear",
+    "neutral+anger+surprise",
+    "joy+disgust"
+   ],
+   "m": 4,
+   "n_guar": 11,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "sadness",
+    "fear",
+    "anger+surprise",
+    "neutral+joy+disgust"
+   ],
+   "m": 4,
+   "n_guar": 10,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral",
+    "sadness",
+    "fear",
+    "anger+surprise",
+    "joy+disgust"
+   ],
+   "m": 5,
+   "n_guar": 10,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+joy",
+    "sadness",
+    "fear",
+    "anger+surprise",
+    "disgust"
+   ],
+   "m": 5,
+   "n_guar": 10,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "neutral+sadness",
+    "fear",
+    "anger+surprise",
+    "disgust"
+   ],
+   "m": 5,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy",
+    "sadness",
+    "neutral+fear",
+    "anger+surprise",
+    "disgust"
+   ],
+   "m": 5,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "sadness",
+    "fear",
+    "neutral+anger+surprise",
+    "disgust"
+   ],
+   "m": 5,
+   "n_guar": 11,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "sadness",
+    "fear",
+    "anger+surprise",
+    "neutral+disgust"
+   ],
+   "m": 5,
+   "n_guar": 10,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy",
+    "sadness",
+    "fear",
+    "anger+surprise",
+    "disgust"
+   ],
+   "m": 6,
+   "n_guar": 10,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+joy+sadness+fear+surprise",
+    "anger+disgust"
+   ],
+   "m": 2,
+   "n_guar": 4,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+sadness+fear+surprise",
+    "neutral+anger+disgust"
+   ],
+   "m": 2,
+   "n_guar": 4,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy+sadness+fear+surprise",
+    "anger+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+sadness+fear+surprise",
+    "joy+anger+disgust"
+   ],
+   "m": 2,
+   "n_guar": 0,
+   "full": false,
+   "offdiag": false,
+   "full_point": true,
+   "diag_pos": 0
+  },
+  {
+   "groups": [
+    "sadness+fear+surprise",
+    "neutral+joy+anger+disgust"
+   ],
+   "m": 2,
+   "n_guar": 4,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "sadness+fear+surprise",
+    "joy+anger+disgust"
+   ],
+   "m": 3,
+   "n_guar": 3,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 1
+  },
+  {
+   "groups": [
+    "neutral+joy",
+    "sadness+fear+surprise",
+    "anger+disgust"
+   ],
+   "m": 3,
+   "n_guar": 9,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "neutral+sadness+fear+surprise",
+    "anger+disgust"
+   ],
+   "m": 3,
+   "n_guar": 6,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy",
+    "sadness+fear+surprise",
+    "neutral+anger+disgust"
+   ],
+   "m": 3,
+   "n_guar": 9,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy",
+    "sadness+fear+surprise",
+    "anger+disgust"
+   ],
+   "m": 4,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+joy+fear+surprise",
+    "sadness+anger+disgust"
+   ],
+   "m": 2,
+   "n_guar": 4,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+fear+surprise",
+    "neutral+sadness+anger+disgust"
+   ],
+   "m": 2,
+   "n_guar": 4,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy+fear+surprise",
+    "sadness+anger+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+fear+surprise",
+    "joy+sadness+anger+disgust"
+   ],
+   "m": 2,
+   "n_guar": 0,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 0
+  },
+  {
+   "groups": [
+    "fear+surprise",
+    "neutral+joy+sadness+anger+disgust"
+   ],
+   "m": 2,
+   "n_guar": 0,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 0
+  },
+  {
+   "groups": [
+    "neutral",
+    "fear+surprise",
+    "joy+sadness+anger+disgust"
+   ],
+   "m": 3,
+   "n_guar": 0,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 0
+  },
+  {
+   "groups": [
+    "neutral+joy",
+    "fear+surprise",
+    "sadness+anger+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy",
+    "neutral+fear+surprise",
+    "sadness+anger+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy",
+    "fear+surprise",
+    "neutral+sadness+anger+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy",
+    "fear+surprise",
+    "sadness+anger+disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+joy+sadness",
+    "fear+surprise",
+    "anger+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+sadness",
+    "neutral+fear+surprise",
+    "anger+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+sadness",
+    "fear+surprise",
+    "neutral+anger+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy+sadness",
+    "fear+surprise",
+    "anger+disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+sadness",
+    "joy+fear+surprise",
+    "anger+disgust"
+   ],
+   "m": 3,
+   "n_guar": 6,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "sadness",
+    "neutral+joy+fear+surprise",
+    "anger+disgust"
+   ],
+   "m": 3,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": true,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "sadness",
+    "joy+fear+surprise",
+    "neutral+anger+disgust"
+   ],
+   "m": 3,
+   "n_guar": 9,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral",
+    "sadness",
+    "joy+fear+surprise",
+    "anger+disgust"
+   ],
+   "m": 4,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+sadness",
+    "fear+surprise",
+    "joy+anger+disgust"
+   ],
+   "m": 3,
+   "n_guar": 0,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 0
+  },
+  {
+   "groups": [
+    "sadness",
+    "neutral+fear+surprise",
+    "joy+anger+disgust"
+   ],
+   "m": 3,
+   "n_guar": 3,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 1
+  },
+  {
+   "groups": [
+    "sadness",
+    "fear+surprise",
+    "neutral+joy+anger+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "sadness",
+    "fear+surprise",
+    "joy+anger+disgust"
+   ],
+   "m": 4,
+   "n_guar": 3,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 1
+  },
+  {
+   "groups": [
+    "neutral+joy",
+    "sadness",
+    "fear+surprise",
+    "anger+disgust"
+   ],
+   "m": 4,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "neutral+sadness",
+    "fear+surprise",
+    "anger+disgust"
+   ],
+   "m": 4,
+   "n_guar": 6,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy",
+    "sadness",
+    "neutral+fear+surprise",
+    "anger+disgust"
+   ],
+   "m": 4,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "sadness",
+    "fear+surprise",
+    "neutral+anger+disgust"
+   ],
+   "m": 4,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy",
+    "sadness",
+    "fear+surprise",
+    "anger+disgust"
+   ],
+   "m": 5,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+joy+sadness+surprise",
+    "fear+anger+disgust"
+   ],
+   "m": 2,
+   "n_guar": 4,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+sadness+surprise",
+    "neutral+fear+anger+disgust"
+   ],
+   "m": 2,
+   "n_guar": 4,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy+sadness+surprise",
+    "fear+anger+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+sadness+surprise",
+    "joy+fear+anger+disgust"
+   ],
+   "m": 2,
+   "n_guar": 0,
+   "full": false,
+   "offdiag": false,
+   "full_point": true,
+   "diag_pos": 0
+  },
+  {
+   "groups": [
+    "sadness+surprise",
+    "neutral+joy+fear+anger+disgust"
+   ],
+   "m": 2,
+   "n_guar": 4,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "sadness+surprise",
+    "joy+fear+anger+disgust"
+   ],
+   "m": 3,
+   "n_guar": 3,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 1
+  },
+  {
+   "groups": [
+    "neutral+joy",
+    "sadness+surprise",
+    "fear+anger+disgust"
+   ],
+   "m": 3,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": true,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "neutral+sadness+surprise",
+    "fear+anger+disgust"
+   ],
+   "m": 3,
+   "n_guar": 6,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy",
+    "sadness+surprise",
+    "neutral+fear+anger+disgust"
+   ],
+   "m": 3,
+   "n_guar": 9,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy",
+    "sadness+surprise",
+    "fear+anger+disgust"
+   ],
+   "m": 4,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+joy+surprise",
+    "sadness+fear+anger+disgust"
+   ],
+   "m": 2,
+   "n_guar": 4,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+surprise",
+    "neutral+sadness+fear+anger+disgust"
+   ],
+   "m": 2,
+   "n_guar": 4,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy+surprise",
+    "sadness+fear+anger+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+surprise",
+    "joy+sadness+fear+anger+disgust"
+   ],
+   "m": 2,
+   "n_guar": 0,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 0
+  },
+  {
+   "groups": [
+    "surprise",
+    "neutral+joy+sadness+fear+anger+disgust"
+   ],
+   "m": 2,
+   "n_guar": 0,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 0
+  },
+  {
+   "groups": [
+    "neutral",
+    "surprise",
+    "joy+sadness+fear+anger+disgust"
+   ],
+   "m": 3,
+   "n_guar": 0,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 0
+  },
+  {
+   "groups": [
+    "neutral+joy",
+    "surprise",
+    "sadness+fear+anger+disgust"
+   ],
+   "m": 3,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy",
+    "neutral+surprise",
+    "sadness+fear+anger+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy",
+    "surprise",
+    "neutral+sadness+fear+anger+disgust"
+   ],
+   "m": 3,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": true,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy",
+    "surprise",
+    "sadness+fear+anger+disgust"
+   ],
+   "m": 4,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+joy+sadness",
+    "surprise",
+    "fear+anger+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+sadness",
+    "neutral+surprise",
+    "fear+anger+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+sadness",
+    "surprise",
+    "neutral+fear+anger+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy+sadness",
+    "surprise",
+    "fear+anger+disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+sadness",
+    "joy+surprise",
+    "fear+anger+disgust"
+   ],
+   "m": 3,
+   "n_guar": 6,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "sadness",
+    "neutral+joy+surprise",
+    "fear+anger+disgust"
+   ],
+   "m": 3,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": true,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "sadness",
+    "joy+surprise",
+    "neutral+fear+anger+disgust"
+   ],
+   "m": 3,
+   "n_guar": 9,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral",
+    "sadness",
+    "joy+surprise",
+    "fear+anger+disgust"
+   ],
+   "m": 4,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+sadness",
+    "surprise",
+    "joy+fear+anger+disgust"
+   ],
+   "m": 3,
+   "n_guar": 0,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 0
+  },
+  {
+   "groups": [
+    "sadness",
+    "neutral+surprise",
+    "joy+fear+anger+disgust"
+   ],
+   "m": 3,
+   "n_guar": 3,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 1
+  },
+  {
+   "groups": [
+    "sadness",
+    "surprise",
+    "neutral+joy+fear+anger+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "sadness",
+    "surprise",
+    "joy+fear+anger+disgust"
+   ],
+   "m": 4,
+   "n_guar": 3,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 1
+  },
+  {
+   "groups": [
+    "neutral+joy",
+    "sadness",
+    "surprise",
+    "fear+anger+disgust"
+   ],
+   "m": 4,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "neutral+sadness",
+    "surprise",
+    "fear+anger+disgust"
+   ],
+   "m": 4,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy",
+    "sadness",
+    "neutral+surprise",
+    "fear+anger+disgust"
+   ],
+   "m": 4,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "sadness",
+    "surprise",
+    "neutral+fear+anger+disgust"
+   ],
+   "m": 4,
+   "n_guar": 11,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy",
+    "sadness",
+    "surprise",
+    "fear+anger+disgust"
+   ],
+   "m": 5,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+joy+sadness+fear",
+    "surprise",
+    "anger+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+sadness+fear",
+    "neutral+surprise",
+    "anger+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+sadness+fear",
+    "surprise",
+    "neutral+anger+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy+sadness+fear",
+    "surprise",
+    "anger+disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+sadness+fear",
+    "joy+surprise",
+    "anger+disgust"
+   ],
+   "m": 3,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "sadness+fear",
+    "neutral+joy+surprise",
+    "anger+disgust"
+   ],
+   "m": 3,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": true,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "sadness+fear",
+    "joy+surprise",
+    "neutral+anger+disgust"
+   ],
+   "m": 3,
+   "n_guar": 9,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral",
+    "sadness+fear",
+    "joy+surprise",
+    "anger+disgust"
+   ],
+   "m": 4,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+sadness+fear",
+    "surprise",
+    "joy+anger+disgust"
+   ],
+   "m": 3,
+   "n_guar": 3,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 1
+  },
+  {
+   "groups": [
+    "sadness+fear",
+    "neutral+surprise",
+    "joy+anger+disgust"
+   ],
+   "m": 3,
+   "n_guar": 3,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 1
+  },
+  {
+   "groups": [
+    "sadness+fear",
+    "surprise",
+    "neutral+joy+anger+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "sadness+fear",
+    "surprise",
+    "joy+anger+disgust"
+   ],
+   "m": 4,
+   "n_guar": 3,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 1
+  },
+  {
+   "groups": [
+    "neutral+joy",
+    "sadness+fear",
+    "surprise",
+    "anger+disgust"
+   ],
+   "m": 4,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "neutral+sadness+fear",
+    "surprise",
+    "anger+disgust"
+   ],
+   "m": 4,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "sadness+fear",
+    "neutral+surprise",
+    "anger+disgust"
+   ],
+   "m": 4,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "sadness+fear",
+    "surprise",
+    "neutral+anger+disgust"
+   ],
+   "m": 4,
+   "n_guar": 11,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy",
+    "sadness+fear",
+    "surprise",
+    "anger+disgust"
+   ],
+   "m": 5,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+joy+fear",
+    "sadness+surprise",
+    "anger+disgust"
+   ],
+   "m": 3,
+   "n_guar": 9,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy+fear",
+    "neutral+sadness+surprise",
+    "anger+disgust"
+   ],
+   "m": 3,
+   "n_guar": 6,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+fear",
+    "sadness+surprise",
+    "neutral+anger+disgust"
+   ],
+   "m": 3,
+   "n_guar": 9,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy+fear",
+    "sadness+surprise",
+    "anger+disgust"
+   ],
+   "m": 4,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+fear",
+    "joy+sadness+surprise",
+    "anger+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "fear",
+    "neutral+joy+sadness+surprise",
+    "anger+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "fear",
+    "joy+sadness+surprise",
+    "neutral+anger+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "fear",
+    "joy+sadness+surprise",
+    "anger+disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+fear",
+    "sadness+surprise",
+    "joy+anger+disgust"
+   ],
+   "m": 3,
+   "n_guar": 3,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 1
+  },
+  {
+   "groups": [
+    "fear",
+    "neutral+sadness+surprise",
+    "joy+anger+disgust"
+   ],
+   "m": 3,
+   "n_guar": 0,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 0
+  },
+  {
+   "groups": [
+    "fear",
+    "sadness+surprise",
+    "neutral+joy+anger+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "fear",
+    "sadness+surprise",
+    "joy+anger+disgust"
+   ],
+   "m": 4,
+   "n_guar": 3,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 1
+  },
+  {
+   "groups": [
+    "neutral+joy",
+    "fear",
+    "sadness+surprise",
+    "anger+disgust"
+   ],
+   "m": 4,
+   "n_guar": 11,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "neutral+fear",
+    "sadness+surprise",
+    "anger+disgust"
+   ],
+   "m": 4,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "fear",
+    "neutral+sadness+surprise",
+    "anger+disgust"
+   ],
+   "m": 4,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy",
+    "fear",
+    "sadness+surprise",
+    "neutral+anger+disgust"
+   ],
+   "m": 4,
+   "n_guar": 11,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy",
+    "fear",
+    "sadness+surprise",
+    "anger+disgust"
+   ],
+   "m": 5,
+   "n_guar": 11,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+joy+fear",
+    "surprise",
+    "sadness+anger+disgust"
+   ],
+   "m": 3,
+   "n_guar": 6,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+fear",
+    "neutral+surprise",
+    "sadness+anger+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+fear",
+    "surprise",
+    "neutral+sadness+anger+disgust"
+   ],
+   "m": 3,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": true,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy+fear",
+    "surprise",
+    "sadness+anger+disgust"
+   ],
+   "m": 4,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+fear",
+    "joy+surprise",
+    "sadness+anger+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "fear",
+    "neutral+joy+surprise",
+    "sadness+anger+disgust"
+   ],
+   "m": 3,
+   "n_guar": 6,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "fear",
+    "joy+surprise",
+    "neutral+sadness+anger+disgust"
+   ],
+   "m": 3,
+   "n_guar": 6,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "fear",
+    "joy+surprise",
+    "sadness+anger+disgust"
+   ],
+   "m": 4,
+   "n_guar": 6,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+fear",
+    "surprise",
+    "joy+sadness+anger+disgust"
+   ],
+   "m": 3,
+   "n_guar": 0,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 0
+  },
+  {
+   "groups": [
+    "fear",
+    "neutral+surprise",
+    "joy+sadness+anger+disgust"
+   ],
+   "m": 3,
+   "n_guar": 0,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 0
+  },
+  {
+   "groups": [
+    "fear",
+    "surprise",
+    "neutral+joy+sadness+anger+disgust"
+   ],
+   "m": 3,
+   "n_guar": 0,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 0
+  },
+  {
+   "groups": [
+    "neutral",
+    "fear",
+    "surprise",
+    "joy+sadness+anger+disgust"
+   ],
+   "m": 4,
+   "n_guar": 0,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 0
+  },
+  {
+   "groups": [
+    "neutral+joy",
+    "fear",
+    "surprise",
+    "sadness+anger+disgust"
+   ],
+   "m": 4,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy",
+    "neutral+fear",
+    "surprise",
+    "sadness+anger+disgust"
+   ],
+   "m": 4,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy",
+    "fear",
+    "neutral+surprise",
+    "sadness+anger+disgust"
+   ],
+   "m": 4,
+   "n_guar": 6,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy",
+    "fear",
+    "surprise",
+    "neutral+sadness+anger+disgust"
+   ],
+   "m": 4,
+   "n_guar": 10,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy",
+    "fear",
+    "surprise",
+    "sadness+anger+disgust"
+   ],
+   "m": 5,
+   "n_guar": 10,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+joy+sadness",
+    "fear",
+    "surprise",
+    "anger+disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+sadness",
+    "neutral+fear",
+    "surprise",
+    "anger+disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+sadness",
+    "fear",
+    "neutral+surprise",
+    "anger+disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+sadness",
+    "fear",
+    "surprise",
+    "neutral+anger+disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy+sadness",
+    "fear",
+    "surprise",
+    "anger+disgust"
+   ],
+   "m": 5,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+sadness",
+    "joy+fear",
+    "surprise",
+    "anger+disgust"
+   ],
+   "m": 4,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "sadness",
+    "neutral+joy+fear",
+    "surprise",
+    "anger+disgust"
+   ],
+   "m": 4,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "sadness",
+    "joy+fear",
+    "neutral+surprise",
+    "anger+disgust"
+   ],
+   "m": 4,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "sadness",
+    "joy+fear",
+    "surprise",
+    "neutral+anger+disgust"
+   ],
+   "m": 4,
+   "n_guar": 11,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral",
+    "sadness",
+    "joy+fear",
+    "surprise",
+    "anger+disgust"
+   ],
+   "m": 5,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+sadness",
+    "fear",
+    "joy+surprise",
+    "anger+disgust"
+   ],
+   "m": 4,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "sadness",
+    "neutral+fear",
+    "joy+surprise",
+    "anger+disgust"
+   ],
+   "m": 4,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "sadness",
+    "fear",
+    "neutral+joy+surprise",
+    "anger+disgust"
+   ],
+   "m": 4,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "sadness",
+    "fear",
+    "joy+surprise",
+    "neutral+anger+disgust"
+   ],
+   "m": 4,
+   "n_guar": 11,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral",
+    "sadness",
+    "fear",
+    "joy+surprise",
+    "anger+disgust"
+   ],
+   "m": 5,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+sadness",
+    "fear",
+    "surprise",
+    "joy+anger+disgust"
+   ],
+   "m": 4,
+   "n_guar": 0,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 0
+  },
+  {
+   "groups": [
+    "sadness",
+    "neutral+fear",
+    "surprise",
+    "joy+anger+disgust"
+   ],
+   "m": 4,
+   "n_guar": 3,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 1
+  },
+  {
+   "groups": [
+    "sadness",
+    "fear",
+    "neutral+surprise",
+    "joy+anger+disgust"
+   ],
+   "m": 4,
+   "n_guar": 3,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 1
+  },
+  {
+   "groups": [
+    "sadness",
+    "fear",
+    "surprise",
+    "neutral+joy+anger+disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "sadness",
+    "fear",
+    "surprise",
+    "joy+anger+disgust"
+   ],
+   "m": 5,
+   "n_guar": 3,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 1
+  },
+  {
+   "groups": [
+    "neutral+joy",
+    "sadness",
+    "fear",
+    "surprise",
+    "anger+disgust"
+   ],
+   "m": 5,
+   "n_guar": 10,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "neutral+sadness",
+    "fear",
+    "surprise",
+    "anger+disgust"
+   ],
+   "m": 5,
+   "n_guar": 10,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy",
+    "sadness",
+    "neutral+fear",
+    "surprise",
+    "anger+disgust"
+   ],
+   "m": 5,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "sadness",
+    "fear",
+    "neutral+surprise",
+    "anger+disgust"
+   ],
+   "m": 5,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "sadness",
+    "fear",
+    "surprise",
+    "neutral+anger+disgust"
+   ],
+   "m": 5,
+   "n_guar": 13,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy",
+    "sadness",
+    "fear",
+    "surprise",
+    "anger+disgust"
+   ],
+   "m": 6,
+   "n_guar": 11,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+joy+sadness+fear+anger",
+    "surprise",
+    "disgust"
+   ],
+   "m": 3,
+   "n_guar": 0,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 0
+  },
+  {
+   "groups": [
+    "joy+sadness+fear+anger",
+    "neutral+surprise",
+    "disgust"
+   ],
+   "m": 3,
+   "n_guar": 0,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 0
+  },
+  {
+   "groups": [
+    "joy+sadness+fear+anger",
+    "surprise",
+    "neutral+disgust"
+   ],
+   "m": 3,
+   "n_guar": 0,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 0
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy+sadness+fear+anger",
+    "surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 0,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 0
+  },
+  {
+   "groups": [
+    "neutral+sadness+fear+anger",
+    "joy+surprise",
+    "disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "sadness+fear+anger",
+    "neutral+joy+surprise",
+    "disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "sadness+fear+anger",
+    "joy+surprise",
+    "neutral+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "sadness+fear+anger",
+    "joy+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+sadness+fear+anger",
+    "surprise",
+    "joy+disgust"
+   ],
+   "m": 3,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": true,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "sadness+fear+anger",
+    "neutral+surprise",
+    "joy+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "sadness+fear+anger",
+    "surprise",
+    "neutral+joy+disgust"
+   ],
+   "m": 3,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "sadness+fear+anger",
+    "surprise",
+    "joy+disgust"
+   ],
+   "m": 4,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+joy",
+    "sadness+fear+anger",
+    "surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy",
+    "neutral+sadness+fear+anger",
+    "surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy",
+    "sadness+fear+anger",
+    "neutral+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy",
+    "sadness+fear+anger",
+    "surprise",
+    "neutral+disgust"
+   ],
+   "m": 4,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy",
+    "sadness+fear+anger",
+    "surprise",
+    "disgust"
+   ],
+   "m": 5,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+joy+fear+anger",
+    "sadness+surprise",
+    "disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+fear+anger",
+    "neutral+sadness+surprise",
+    "disgust"
+   ],
+   "m": 3,
+   "n_guar": 0,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 0
+  },
+  {
+   "groups": [
+    "joy+fear+anger",
+    "sadness+surprise",
+    "neutral+disgust"
+   ],
+   "m": 3,
+   "n_guar": 3,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 1
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy+fear+anger",
+    "sadness+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 3,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 1
+  },
+  {
+   "groups": [
+    "neutral+fear+anger",
+    "joy+sadness+surprise",
+    "disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "fear+anger",
+    "neutral+joy+sadness+surprise",
+    "disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "fear+anger",
+    "joy+sadness+surprise",
+    "neutral+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "fear+anger",
+    "joy+sadness+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+fear+anger",
+    "sadness+surprise",
+    "joy+disgust"
+   ],
+   "m": 3,
+   "n_guar": 9,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "fear+anger",
+    "neutral+sadness+surprise",
+    "joy+disgust"
+   ],
+   "m": 3,
+   "n_guar": 6,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "fear+anger",
+    "sadness+surprise",
+    "neutral+joy+disgust"
+   ],
+   "m": 3,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": true,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral",
+    "fear+anger",
+    "sadness+surprise",
+    "joy+disgust"
+   ],
+   "m": 4,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+joy",
+    "fear+anger",
+    "sadness+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "neutral+fear+anger",
+    "sadness+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "fear+anger",
+    "neutral+sadness+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 6,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy",
+    "fear+anger",
+    "sadness+surprise",
+    "neutral+disgust"
+   ],
+   "m": 4,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy",
+    "fear+anger",
+    "sadness+surprise",
+    "disgust"
+   ],
+   "m": 5,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+joy+fear+anger",
+    "surprise",
+    "sadness+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+fear+anger",
+    "neutral+surprise",
+    "sadness+disgust"
+   ],
+   "m": 3,
+   "n_guar": 3,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 1
+  },
+  {
+   "groups": [
+    "joy+fear+anger",
+    "surprise",
+    "neutral+sadness+disgust"
+   ],
+   "m": 3,
+   "n_guar": 0,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 0
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy+fear+anger",
+    "surprise",
+    "sadness+disgust"
+   ],
+   "m": 4,
+   "n_guar": 3,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 1
+  },
+  {
+   "groups": [
+    "neutral+fear+anger",
+    "joy+surprise",
+    "sadness+disgust"
+   ],
+   "m": 3,
+   "n_guar": 9,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "fear+anger",
+    "neutral+joy+surprise",
+    "sadness+disgust"
+   ],
+   "m": 3,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": true,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "fear+anger",
+    "joy+surprise",
+    "neutral+sadness+disgust"
+   ],
+   "m": 3,
+   "n_guar": 6,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "fear+anger",
+    "joy+surprise",
+    "sadness+disgust"
+   ],
+   "m": 4,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+fear+anger",
+    "surprise",
+    "joy+sadness+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "fear+anger",
+    "neutral+surprise",
+    "joy+sadness+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "fear+anger",
+    "surprise",
+    "neutral+joy+sadness+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "fear+anger",
+    "surprise",
+    "joy+sadness+disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+joy",
+    "fear+anger",
+    "surprise",
+    "sadness+disgust"
+   ],
+   "m": 4,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "neutral+fear+anger",
+    "surprise",
+    "sadness+disgust"
+   ],
+   "m": 4,
+   "n_guar": 11,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "fear+anger",
+    "neutral+surprise",
+    "sadness+disgust"
+   ],
+   "m": 4,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "fear+anger",
+    "surprise",
+    "neutral+sadness+disgust"
+   ],
+   "m": 4,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy",
+    "fear+anger",
+    "surprise",
+    "sadness+disgust"
+   ],
+   "m": 5,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+joy+sadness",
+    "fear+anger",
+    "surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+sadness",
+    "neutral+fear+anger",
+    "surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+sadness",
+    "fear+anger",
+    "neutral+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+sadness",
+    "fear+anger",
+    "surprise",
+    "neutral+disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy+sadness",
+    "fear+anger",
+    "surprise",
+    "disgust"
+   ],
+   "m": 5,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+sadness",
+    "joy+fear+anger",
+    "surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 0,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 0
+  },
+  {
+   "groups": [
+    "sadness",
+    "neutral+joy+fear+anger",
+    "surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "sadness",
+    "joy+fear+anger",
+    "neutral+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 3,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 1
+  },
+  {
+   "groups": [
+    "sadness",
+    "joy+fear+anger",
+    "surprise",
+    "neutral+disgust"
+   ],
+   "m": 4,
+   "n_guar": 3,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 1
+  },
+  {
+   "groups": [
+    "neutral",
+    "sadness",
+    "joy+fear+anger",
+    "surprise",
+    "disgust"
+   ],
+   "m": 5,
+   "n_guar": 3,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 1
+  },
+  {
+   "groups": [
+    "neutral+sadness",
+    "fear+anger",
+    "joy+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 6,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "sadness",
+    "neutral+fear+anger",
+    "joy+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "sadness",
+    "fear+anger",
+    "neutral+joy+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "sadness",
+    "fear+anger",
+    "joy+surprise",
+    "neutral+disgust"
+   ],
+   "m": 4,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral",
+    "sadness",
+    "fear+anger",
+    "joy+surprise",
+    "disgust"
+   ],
+   "m": 5,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+sadness",
+    "fear+anger",
+    "surprise",
+    "joy+disgust"
+   ],
+   "m": 4,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "sadness",
+    "neutral+fear+anger",
+    "surprise",
+    "joy+disgust"
+   ],
+   "m": 4,
+   "n_guar": 11,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "sadness",
+    "fear+anger",
+    "neutral+surprise",
+    "joy+disgust"
+   ],
+   "m": 4,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "sadness",
+    "fear+anger",
+    "surprise",
+    "neutral+joy+disgust"
+   ],
+   "m": 4,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral",
+    "sadness",
+    "fear+anger",
+    "surprise",
+    "joy+disgust"
+   ],
+   "m": 5,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+joy",
+    "sadness",
+    "fear+anger",
+    "surprise",
+    "disgust"
+   ],
+   "m": 5,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "neutral+sadness",
+    "fear+anger",
+    "surprise",
+    "disgust"
+   ],
+   "m": 5,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy",
+    "sadness",
+    "neutral+fear+anger",
+    "surprise",
+    "disgust"
+   ],
+   "m": 5,
+   "n_guar": 11,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "sadness",
+    "fear+anger",
+    "neutral+surprise",
+    "disgust"
+   ],
+   "m": 5,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "sadness",
+    "fear+anger",
+    "surprise",
+    "neutral+disgust"
+   ],
+   "m": 5,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy",
+    "sadness",
+    "fear+anger",
+    "surprise",
+    "disgust"
+   ],
+   "m": 6,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+joy+sadness+anger",
+    "fear+surprise",
+    "disgust"
+   ],
+   "m": 3,
+   "n_guar": 0,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 0
+  },
+  {
+   "groups": [
+    "joy+sadness+anger",
+    "neutral+fear+surprise",
+    "disgust"
+   ],
+   "m": 3,
+   "n_guar": 0,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 0
+  },
+  {
+   "groups": [
+    "joy+sadness+anger",
+    "fear+surprise",
+    "neutral+disgust"
+   ],
+   "m": 3,
+   "n_guar": 0,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 0
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy+sadness+anger",
+    "fear+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 0,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 0
+  },
+  {
+   "groups": [
+    "neutral+sadness+anger",
+    "joy+fear+surprise",
+    "disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "sadness+anger",
+    "neutral+joy+fear+surprise",
+    "disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "sadness+anger",
+    "joy+fear+surprise",
+    "neutral+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "sadness+anger",
+    "joy+fear+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+sadness+anger",
+    "fear+surprise",
+    "joy+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "sadness+anger",
+    "neutral+fear+surprise",
+    "joy+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "sadness+anger",
+    "fear+surprise",
+    "neutral+joy+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "sadness+anger",
+    "fear+surprise",
+    "joy+disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+joy",
+    "sadness+anger",
+    "fear+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy",
+    "neutral+sadness+anger",
+    "fear+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy",
+    "sadness+anger",
+    "neutral+fear+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy",
+    "sadness+anger",
+    "fear+surprise",
+    "neutral+disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy",
+    "sadness+anger",
+    "fear+surprise",
+    "disgust"
+   ],
+   "m": 5,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+joy+anger",
+    "sadness+fear+surprise",
+    "disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+anger",
+    "neutral+sadness+fear+surprise",
+    "disgust"
+   ],
+   "m": 3,
+   "n_guar": 3,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 1
+  },
+  {
+   "groups": [
+    "joy+anger",
+    "sadness+fear+surprise",
+    "neutral+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy+anger",
+    "sadness+fear+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+anger",
+    "joy+sadness+fear+surprise",
+    "disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "anger",
+    "neutral+joy+sadness+fear+surprise",
+    "disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "anger",
+    "joy+sadness+fear+surprise",
+    "neutral+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "anger",
+    "joy+sadness+fear+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+anger",
+    "sadness+fear+surprise",
+    "joy+disgust"
+   ],
+   "m": 3,
+   "n_guar": 9,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "anger",
+    "neutral+sadness+fear+surprise",
+    "joy+disgust"
+   ],
+   "m": 3,
+   "n_guar": 6,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "anger",
+    "sadness+fear+surprise",
+    "neutral+joy+disgust"
+   ],
+   "m": 3,
+   "n_guar": 9,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral",
+    "anger",
+    "sadness+fear+surprise",
+    "joy+disgust"
+   ],
+   "m": 4,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+joy",
+    "anger",
+    "sadness+fear+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "neutral+anger",
+    "sadness+fear+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "anger",
+    "neutral+sadness+fear+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 6,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy",
+    "anger",
+    "sadness+fear+surprise",
+    "neutral+disgust"
+   ],
+   "m": 4,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy",
+    "anger",
+    "sadness+fear+surprise",
+    "disgust"
+   ],
+   "m": 5,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+joy+anger",
+    "fear+surprise",
+    "sadness+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+anger",
+    "neutral+fear+surprise",
+    "sadness+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+anger",
+    "fear+surprise",
+    "neutral+sadness+disgust"
+   ],
+   "m": 3,
+   "n_guar": 3,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 1
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy+anger",
+    "fear+surprise",
+    "sadness+disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+anger",
+    "joy+fear+surprise",
+    "sadness+disgust"
+   ],
+   "m": 3,
+   "n_guar": 9,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "anger",
+    "neutral+joy+fear+surprise",
+    "sadness+disgust"
+   ],
+   "m": 3,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": true,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "anger",
+    "joy+fear+surprise",
+    "neutral+sadness+disgust"
+   ],
+   "m": 3,
+   "n_guar": 6,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "anger",
+    "joy+fear+surprise",
+    "sadness+disgust"
+   ],
+   "m": 4,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+anger",
+    "fear+surprise",
+    "joy+sadness+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "anger",
+    "neutral+fear+surprise",
+    "joy+sadness+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "anger",
+    "fear+surprise",
+    "neutral+joy+sadness+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "anger",
+    "fear+surprise",
+    "joy+sadness+disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+joy",
+    "anger",
+    "fear+surprise",
+    "sadness+disgust"
+   ],
+   "m": 4,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "neutral+anger",
+    "fear+surprise",
+    "sadness+disgust"
+   ],
+   "m": 4,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "anger",
+    "neutral+fear+surprise",
+    "sadness+disgust"
+   ],
+   "m": 4,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "anger",
+    "fear+surprise",
+    "neutral+sadness+disgust"
+   ],
+   "m": 4,
+   "n_guar": 6,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy",
+    "anger",
+    "fear+surprise",
+    "sadness+disgust"
+   ],
+   "m": 5,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+joy+sadness",
+    "anger",
+    "fear+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+sadness",
+    "neutral+anger",
+    "fear+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+sadness",
+    "anger",
+    "neutral+fear+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+sadness",
+    "anger",
+    "fear+surprise",
+    "neutral+disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy+sadness",
+    "anger",
+    "fear+surprise",
+    "disgust"
+   ],
+   "m": 5,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+sadness",
+    "joy+anger",
+    "fear+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 1,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 1
+  },
+  {
+   "groups": [
+    "sadness",
+    "neutral+joy+anger",
+    "fear+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "sadness",
+    "joy+anger",
+    "neutral+fear+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "sadness",
+    "joy+anger",
+    "fear+surprise",
+    "neutral+disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "sadness",
+    "joy+anger",
+    "fear+surprise",
+    "disgust"
+   ],
+   "m": 5,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+sadness",
+    "anger",
+    "joy+fear+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 6,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "sadness",
+    "neutral+anger",
+    "joy+fear+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "sadness",
+    "anger",
+    "neutral+joy+fear+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "sadness",
+    "anger",
+    "joy+fear+surprise",
+    "neutral+disgust"
+   ],
+   "m": 4,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral",
+    "sadness",
+    "anger",
+    "joy+fear+surprise",
+    "disgust"
+   ],
+   "m": 5,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+sadness",
+    "anger",
+    "fear+surprise",
+    "joy+disgust"
+   ],
+   "m": 4,
+   "n_guar": 6,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "sadness",
+    "neutral+anger",
+    "fear+surprise",
+    "joy+disgust"
+   ],
+   "m": 4,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "sadness",
+    "anger",
+    "neutral+fear+surprise",
+    "joy+disgust"
+   ],
+   "m": 4,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "sadness",
+    "anger",
+    "fear+surprise",
+    "neutral+joy+disgust"
+   ],
+   "m": 4,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral",
+    "sadness",
+    "anger",
+    "fear+surprise",
+    "joy+disgust"
+   ],
+   "m": 5,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+joy",
+    "sadness",
+    "anger",
+    "fear+surprise",
+    "disgust"
+   ],
+   "m": 5,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "neutral+sadness",
+    "anger",
+    "fear+surprise",
+    "disgust"
+   ],
+   "m": 5,
+   "n_guar": 6,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy",
+    "sadness",
+    "neutral+anger",
+    "fear+surprise",
+    "disgust"
+   ],
+   "m": 5,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "sadness",
+    "anger",
+    "neutral+fear+surprise",
+    "disgust"
+   ],
+   "m": 5,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "sadness",
+    "anger",
+    "fear+surprise",
+    "neutral+disgust"
+   ],
+   "m": 5,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy",
+    "sadness",
+    "anger",
+    "fear+surprise",
+    "disgust"
+   ],
+   "m": 6,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+joy+sadness+anger",
+    "surprise",
+    "fear+disgust"
+   ],
+   "m": 3,
+   "n_guar": 0,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 0
+  },
+  {
+   "groups": [
+    "joy+sadness+anger",
+    "neutral+surprise",
+    "fear+disgust"
+   ],
+   "m": 3,
+   "n_guar": 0,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 0
+  },
+  {
+   "groups": [
+    "joy+sadness+anger",
+    "surprise",
+    "neutral+fear+disgust"
+   ],
+   "m": 3,
+   "n_guar": 0,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 0
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy+sadness+anger",
+    "surprise",
+    "fear+disgust"
+   ],
+   "m": 4,
+   "n_guar": 0,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 0
+  },
+  {
+   "groups": [
+    "neutral+sadness+anger",
+    "joy+surprise",
+    "fear+disgust"
+   ],
+   "m": 3,
+   "n_guar": 6,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "sadness+anger",
+    "neutral+joy+surprise",
+    "fear+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "sadness+anger",
+    "joy+surprise",
+    "neutral+fear+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "sadness+anger",
+    "joy+surprise",
+    "fear+disgust"
+   ],
+   "m": 4,
+   "n_guar": 6,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+sadness+anger",
+    "surprise",
+    "joy+fear+disgust"
+   ],
+   "m": 3,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": true,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "sadness+anger",
+    "neutral+surprise",
+    "joy+fear+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "sadness+anger",
+    "surprise",
+    "neutral+joy+fear+disgust"
+   ],
+   "m": 3,
+   "n_guar": 6,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "sadness+anger",
+    "surprise",
+    "joy+fear+disgust"
+   ],
+   "m": 4,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+joy",
+    "sadness+anger",
+    "surprise",
+    "fear+disgust"
+   ],
+   "m": 4,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy",
+    "neutral+sadness+anger",
+    "surprise",
+    "fear+disgust"
+   ],
+   "m": 4,
+   "n_guar": 10,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy",
+    "sadness+anger",
+    "neutral+surprise",
+    "fear+disgust"
+   ],
+   "m": 4,
+   "n_guar": 6,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy",
+    "sadness+anger",
+    "surprise",
+    "neutral+fear+disgust"
+   ],
+   "m": 4,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy",
+    "sadness+anger",
+    "surprise",
+    "fear+disgust"
+   ],
+   "m": 5,
+   "n_guar": 10,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+joy+anger",
+    "sadness+surprise",
+    "fear+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+anger",
+    "neutral+sadness+surprise",
+    "fear+disgust"
+   ],
+   "m": 3,
+   "n_guar": 1,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 1
+  },
+  {
+   "groups": [
+    "joy+anger",
+    "sadness+surprise",
+    "neutral+fear+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy+anger",
+    "sadness+surprise",
+    "fear+disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+anger",
+    "joy+sadness+surprise",
+    "fear+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "anger",
+    "neutral+joy+sadness+surprise",
+    "fear+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "anger",
+    "joy+sadness+surprise",
+    "neutral+fear+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "anger",
+    "joy+sadness+surprise",
+    "fear+disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+anger",
+    "sadness+surprise",
+    "joy+fear+disgust"
+   ],
+   "m": 3,
+   "n_guar": 9,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "anger",
+    "neutral+sadness+surprise",
+    "joy+fear+disgust"
+   ],
+   "m": 3,
+   "n_guar": 6,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "anger",
+    "sadness+surprise",
+    "neutral+joy+fear+disgust"
+   ],
+   "m": 3,
+   "n_guar": 9,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral",
+    "anger",
+    "sadness+surprise",
+    "joy+fear+disgust"
+   ],
+   "m": 4,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+joy",
+    "anger",
+    "sadness+surprise",
+    "fear+disgust"
+   ],
+   "m": 4,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "neutral+anger",
+    "sadness+surprise",
+    "fear+disgust"
+   ],
+   "m": 4,
+   "n_guar": 11,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "anger",
+    "neutral+sadness+surprise",
+    "fear+disgust"
+   ],
+   "m": 4,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy",
+    "anger",
+    "sadness+surprise",
+    "neutral+fear+disgust"
+   ],
+   "m": 4,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy",
+    "anger",
+    "sadness+surprise",
+    "fear+disgust"
+   ],
+   "m": 5,
+   "n_guar": 11,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+joy+anger",
+    "surprise",
+    "sadness+fear+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+anger",
+    "neutral+surprise",
+    "sadness+fear+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+anger",
+    "surprise",
+    "neutral+sadness+fear+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy+anger",
+    "surprise",
+    "sadness+fear+disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+anger",
+    "joy+surprise",
+    "sadness+fear+disgust"
+   ],
+   "m": 3,
+   "n_guar": 9,
+   "full": true,
+   "offdiag": true,
+   "full_point": true,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "anger",
+    "neutral+joy+surprise",
+    "sadness+fear+disgust"
+   ],
+   "m": 3,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": true,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "anger",
+    "joy+surprise",
+    "neutral+sadness+fear+disgust"
+   ],
+   "m": 3,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral",
+    "anger",
+    "joy+surprise",
+    "sadness+fear+disgust"
+   ],
+   "m": 4,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+anger",
+    "surprise",
+    "joy+sadness+fear+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "anger",
+    "neutral+surprise",
+    "joy+sadness+fear+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "anger",
+    "surprise",
+    "neutral+joy+sadness+fear+disgust"
+   ],
+   "m": 3,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "anger",
+    "surprise",
+    "joy+sadness+fear+disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+joy",
+    "anger",
+    "surprise",
+    "sadness+fear+disgust"
+   ],
+   "m": 4,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "neutral+anger",
+    "surprise",
+    "sadness+fear+disgust"
+   ],
+   "m": 4,
+   "n_guar": 11,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "anger",
+    "neutral+surprise",
+    "sadness+fear+disgust"
+   ],
+   "m": 4,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "anger",
+    "surprise",
+    "neutral+sadness+fear+disgust"
+   ],
+   "m": 4,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy",
+    "anger",
+    "surprise",
+    "sadness+fear+disgust"
+   ],
+   "m": 5,
+   "n_guar": 10,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+joy+sadness",
+    "anger",
+    "surprise",
+    "fear+disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+sadness",
+    "neutral+anger",
+    "surprise",
+    "fear+disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+sadness",
+    "anger",
+    "neutral+surprise",
+    "fear+disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+sadness",
+    "anger",
+    "surprise",
+    "neutral+fear+disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy+sadness",
+    "anger",
+    "surprise",
+    "fear+disgust"
+   ],
+   "m": 5,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+sadness",
+    "joy+anger",
+    "surprise",
+    "fear+disgust"
+   ],
+   "m": 4,
+   "n_guar": 1,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 1
+  },
+  {
+   "groups": [
+    "sadness",
+    "neutral+joy+anger",
+    "surprise",
+    "fear+disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "sadness",
+    "joy+anger",
+    "neutral+surprise",
+    "fear+disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "sadness",
+    "joy+anger",
+    "surprise",
+    "neutral+fear+disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "sadness",
+    "joy+anger",
+    "surprise",
+    "fear+disgust"
+   ],
+   "m": 5,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+sadness",
+    "anger",
+    "joy+surprise",
+    "fear+disgust"
+   ],
+   "m": 4,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "sadness",
+    "neutral+anger",
+    "joy+surprise",
+    "fear+disgust"
+   ],
+   "m": 4,
+   "n_guar": 11,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "sadness",
+    "anger",
+    "neutral+joy+surprise",
+    "fear+disgust"
+   ],
+   "m": 4,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "sadness",
+    "anger",
+    "joy+surprise",
+    "neutral+fear+disgust"
+   ],
+   "m": 4,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral",
+    "sadness",
+    "anger",
+    "joy+surprise",
+    "fear+disgust"
+   ],
+   "m": 5,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+sadness",
+    "anger",
+    "surprise",
+    "joy+fear+disgust"
+   ],
+   "m": 4,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "sadness",
+    "neutral+anger",
+    "surprise",
+    "joy+fear+disgust"
+   ],
+   "m": 4,
+   "n_guar": 11,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "sadness",
+    "anger",
+    "neutral+surprise",
+    "joy+fear+disgust"
+   ],
+   "m": 4,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "sadness",
+    "anger",
+    "surprise",
+    "neutral+joy+fear+disgust"
+   ],
+   "m": 4,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral",
+    "sadness",
+    "anger",
+    "surprise",
+    "joy+fear+disgust"
+   ],
+   "m": 5,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+joy",
+    "sadness",
+    "anger",
+    "surprise",
+    "fear+disgust"
+   ],
+   "m": 5,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "neutral+sadness",
+    "anger",
+    "surprise",
+    "fear+disgust"
+   ],
+   "m": 5,
+   "n_guar": 10,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy",
+    "sadness",
+    "neutral+anger",
+    "surprise",
+    "fear+disgust"
+   ],
+   "m": 5,
+   "n_guar": 13,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "sadness",
+    "anger",
+    "neutral+surprise",
+    "fear+disgust"
+   ],
+   "m": 5,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "sadness",
+    "anger",
+    "surprise",
+    "neutral+fear+disgust"
+   ],
+   "m": 5,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy",
+    "sadness",
+    "anger",
+    "surprise",
+    "fear+disgust"
+   ],
+   "m": 6,
+   "n_guar": 11,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+joy+sadness+fear",
+    "anger",
+    "surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+sadness+fear",
+    "neutral+anger",
+    "surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+sadness+fear",
+    "anger",
+    "neutral+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+sadness+fear",
+    "anger",
+    "surprise",
+    "neutral+disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy+sadness+fear",
+    "anger",
+    "surprise",
+    "disgust"
+   ],
+   "m": 5,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+sadness+fear",
+    "joy+anger",
+    "surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "sadness+fear",
+    "neutral+joy+anger",
+    "surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "sadness+fear",
+    "joy+anger",
+    "neutral+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "sadness+fear",
+    "joy+anger",
+    "surprise",
+    "neutral+disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "sadness+fear",
+    "joy+anger",
+    "surprise",
+    "disgust"
+   ],
+   "m": 5,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+sadness+fear",
+    "anger",
+    "joy+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "sadness+fear",
+    "neutral+anger",
+    "joy+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "sadness+fear",
+    "anger",
+    "neutral+joy+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "sadness+fear",
+    "anger",
+    "joy+surprise",
+    "neutral+disgust"
+   ],
+   "m": 4,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral",
+    "sadness+fear",
+    "anger",
+    "joy+surprise",
+    "disgust"
+   ],
+   "m": 5,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+sadness+fear",
+    "anger",
+    "surprise",
+    "joy+disgust"
+   ],
+   "m": 4,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "sadness+fear",
+    "neutral+anger",
+    "surprise",
+    "joy+disgust"
+   ],
+   "m": 4,
+   "n_guar": 11,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "sadness+fear",
+    "anger",
+    "neutral+surprise",
+    "joy+disgust"
+   ],
+   "m": 4,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "sadness+fear",
+    "anger",
+    "surprise",
+    "neutral+joy+disgust"
+   ],
+   "m": 4,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral",
+    "sadness+fear",
+    "anger",
+    "surprise",
+    "joy+disgust"
+   ],
+   "m": 5,
+   "n_guar": 10,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+joy",
+    "sadness+fear",
+    "anger",
+    "surprise",
+    "disgust"
+   ],
+   "m": 5,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "neutral+sadness+fear",
+    "anger",
+    "surprise",
+    "disgust"
+   ],
+   "m": 5,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "sadness+fear",
+    "neutral+anger",
+    "surprise",
+    "disgust"
+   ],
+   "m": 5,
+   "n_guar": 11,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "sadness+fear",
+    "anger",
+    "neutral+surprise",
+    "disgust"
+   ],
+   "m": 5,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "sadness+fear",
+    "anger",
+    "surprise",
+    "neutral+disgust"
+   ],
+   "m": 5,
+   "n_guar": 10,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy",
+    "sadness+fear",
+    "anger",
+    "surprise",
+    "disgust"
+   ],
+   "m": 6,
+   "n_guar": 10,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+joy+fear",
+    "sadness+anger",
+    "surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 6,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+fear",
+    "neutral+sadness+anger",
+    "surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+fear",
+    "sadness+anger",
+    "neutral+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+fear",
+    "sadness+anger",
+    "surprise",
+    "neutral+disgust"
+   ],
+   "m": 4,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy+fear",
+    "sadness+anger",
+    "surprise",
+    "disgust"
+   ],
+   "m": 5,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+fear",
+    "joy+sadness+anger",
+    "surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 0,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 0
+  },
+  {
+   "groups": [
+    "fear",
+    "neutral+joy+sadness+anger",
+    "surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 0,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 0
+  },
+  {
+   "groups": [
+    "fear",
+    "joy+sadness+anger",
+    "neutral+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 0,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 0
+  },
+  {
+   "groups": [
+    "fear",
+    "joy+sadness+anger",
+    "surprise",
+    "neutral+disgust"
+   ],
+   "m": 4,
+   "n_guar": 0,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 0
+  },
+  {
+   "groups": [
+    "neutral",
+    "fear",
+    "joy+sadness+anger",
+    "surprise",
+    "disgust"
+   ],
+   "m": 5,
+   "n_guar": 0,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 0
+  },
+  {
+   "groups": [
+    "neutral+fear",
+    "sadness+anger",
+    "joy+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "fear",
+    "neutral+sadness+anger",
+    "joy+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 6,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "fear",
+    "sadness+anger",
+    "neutral+joy+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 6,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "fear",
+    "sadness+anger",
+    "joy+surprise",
+    "neutral+disgust"
+   ],
+   "m": 4,
+   "n_guar": 6,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "fear",
+    "sadness+anger",
+    "joy+surprise",
+    "disgust"
+   ],
+   "m": 5,
+   "n_guar": 6,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+fear",
+    "sadness+anger",
+    "surprise",
+    "joy+disgust"
+   ],
+   "m": 4,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "fear",
+    "neutral+sadness+anger",
+    "surprise",
+    "joy+disgust"
+   ],
+   "m": 4,
+   "n_guar": 10,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "fear",
+    "sadness+anger",
+    "neutral+surprise",
+    "joy+disgust"
+   ],
+   "m": 4,
+   "n_guar": 6,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "fear",
+    "sadness+anger",
+    "surprise",
+    "neutral+joy+disgust"
+   ],
+   "m": 4,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "fear",
+    "sadness+anger",
+    "surprise",
+    "joy+disgust"
+   ],
+   "m": 5,
+   "n_guar": 10,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+joy",
+    "fear",
+    "sadness+anger",
+    "surprise",
+    "disgust"
+   ],
+   "m": 5,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy",
+    "neutral+fear",
+    "sadness+anger",
+    "surprise",
+    "disgust"
+   ],
+   "m": 5,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy",
+    "fear",
+    "neutral+sadness+anger",
+    "surprise",
+    "disgust"
+   ],
+   "m": 5,
+   "n_guar": 10,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy",
+    "fear",
+    "sadness+anger",
+    "neutral+surprise",
+    "disgust"
+   ],
+   "m": 5,
+   "n_guar": 6,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy",
+    "fear",
+    "sadness+anger",
+    "surprise",
+    "neutral+disgust"
+   ],
+   "m": 5,
+   "n_guar": 10,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy",
+    "fear",
+    "sadness+anger",
+    "surprise",
+    "disgust"
+   ],
+   "m": 6,
+   "n_guar": 10,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+joy+fear",
+    "anger",
+    "sadness+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy+fear",
+    "neutral+anger",
+    "sadness+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy+fear",
+    "anger",
+    "neutral+sadness+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 6,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+fear",
+    "anger",
+    "sadness+surprise",
+    "neutral+disgust"
+   ],
+   "m": 4,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy+fear",
+    "anger",
+    "sadness+surprise",
+    "disgust"
+   ],
+   "m": 5,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+fear",
+    "joy+anger",
+    "sadness+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "fear",
+    "neutral+joy+anger",
+    "sadness+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "fear",
+    "joy+anger",
+    "neutral+sadness+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 1,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 1
+  },
+  {
+   "groups": [
+    "fear",
+    "joy+anger",
+    "sadness+surprise",
+    "neutral+disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "fear",
+    "joy+anger",
+    "sadness+surprise",
+    "disgust"
+   ],
+   "m": 5,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+fear",
+    "anger",
+    "joy+sadness+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "fear",
+    "neutral+anger",
+    "joy+sadness+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "fear",
+    "anger",
+    "neutral+joy+sadness+surprise",
+    "disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "fear",
+    "anger",
+    "joy+sadness+surprise",
+    "neutral+disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "fear",
+    "anger",
+    "joy+sadness+surprise",
+    "disgust"
+   ],
+   "m": 5,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+fear",
+    "anger",
+    "sadness+surprise",
+    "joy+disgust"
+   ],
+   "m": 4,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "fear",
+    "neutral+anger",
+    "sadness+surprise",
+    "joy+disgust"
+   ],
+   "m": 4,
+   "n_guar": 11,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "fear",
+    "anger",
+    "neutral+sadness+surprise",
+    "joy+disgust"
+   ],
+   "m": 4,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "fear",
+    "anger",
+    "sadness+surprise",
+    "neutral+joy+disgust"
+   ],
+   "m": 4,
+   "n_guar": 11,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral",
+    "fear",
+    "anger",
+    "sadness+surprise",
+    "joy+disgust"
+   ],
+   "m": 5,
+   "n_guar": 11,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+joy",
+    "fear",
+    "anger",
+    "sadness+surprise",
+    "disgust"
+   ],
+   "m": 5,
+   "n_guar": 11,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "neutral+fear",
+    "anger",
+    "sadness+surprise",
+    "disgust"
+   ],
+   "m": 5,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "fear",
+    "neutral+anger",
+    "sadness+surprise",
+    "disgust"
+   ],
+   "m": 5,
+   "n_guar": 11,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "fear",
+    "anger",
+    "neutral+sadness+surprise",
+    "disgust"
+   ],
+   "m": 5,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy",
+    "fear",
+    "anger",
+    "sadness+surprise",
+    "neutral+disgust"
+   ],
+   "m": 5,
+   "n_guar": 11,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy",
+    "fear",
+    "anger",
+    "sadness+surprise",
+    "disgust"
+   ],
+   "m": 6,
+   "n_guar": 11,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+joy+fear",
+    "anger",
+    "surprise",
+    "sadness+disgust"
+   ],
+   "m": 4,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy+fear",
+    "neutral+anger",
+    "surprise",
+    "sadness+disgust"
+   ],
+   "m": 4,
+   "n_guar": 11,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy+fear",
+    "anger",
+    "neutral+surprise",
+    "sadness+disgust"
+   ],
+   "m": 4,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy+fear",
+    "anger",
+    "surprise",
+    "neutral+sadness+disgust"
+   ],
+   "m": 4,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy+fear",
+    "anger",
+    "surprise",
+    "sadness+disgust"
+   ],
+   "m": 5,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+fear",
+    "joy+anger",
+    "surprise",
+    "sadness+disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "fear",
+    "neutral+joy+anger",
+    "surprise",
+    "sadness+disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "fear",
+    "joy+anger",
+    "neutral+surprise",
+    "sadness+disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "fear",
+    "joy+anger",
+    "surprise",
+    "neutral+sadness+disgust"
+   ],
+   "m": 4,
+   "n_guar": 3,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 1
+  },
+  {
+   "groups": [
+    "neutral",
+    "fear",
+    "joy+anger",
+    "surprise",
+    "sadness+disgust"
+   ],
+   "m": 5,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+fear",
+    "anger",
+    "joy+surprise",
+    "sadness+disgust"
+   ],
+   "m": 4,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "fear",
+    "neutral+anger",
+    "joy+surprise",
+    "sadness+disgust"
+   ],
+   "m": 4,
+   "n_guar": 11,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "fear",
+    "anger",
+    "neutral+joy+surprise",
+    "sadness+disgust"
+   ],
+   "m": 4,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "fear",
+    "anger",
+    "joy+surprise",
+    "neutral+sadness+disgust"
+   ],
+   "m": 4,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "fear",
+    "anger",
+    "joy+surprise",
+    "sadness+disgust"
+   ],
+   "m": 5,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+fear",
+    "anger",
+    "surprise",
+    "joy+sadness+disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "fear",
+    "neutral+anger",
+    "surprise",
+    "joy+sadness+disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "fear",
+    "anger",
+    "neutral+surprise",
+    "joy+sadness+disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "fear",
+    "anger",
+    "surprise",
+    "neutral+joy+sadness+disgust"
+   ],
+   "m": 4,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "fear",
+    "anger",
+    "surprise",
+    "joy+sadness+disgust"
+   ],
+   "m": 5,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+joy",
+    "fear",
+    "anger",
+    "surprise",
+    "sadness+disgust"
+   ],
+   "m": 5,
+   "n_guar": 10,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "neutral+fear",
+    "anger",
+    "surprise",
+    "sadness+disgust"
+   ],
+   "m": 5,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "fear",
+    "neutral+anger",
+    "surprise",
+    "sadness+disgust"
+   ],
+   "m": 5,
+   "n_guar": 13,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "fear",
+    "anger",
+    "neutral+surprise",
+    "sadness+disgust"
+   ],
+   "m": 5,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "fear",
+    "anger",
+    "surprise",
+    "neutral+sadness+disgust"
+   ],
+   "m": 5,
+   "n_guar": 10,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy",
+    "fear",
+    "anger",
+    "surprise",
+    "sadness+disgust"
+   ],
+   "m": 6,
+   "n_guar": 11,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+joy+sadness",
+    "fear",
+    "anger",
+    "surprise",
+    "disgust"
+   ],
+   "m": 5,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+sadness",
+    "neutral+fear",
+    "anger",
+    "surprise",
+    "disgust"
+   ],
+   "m": 5,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+sadness",
+    "fear",
+    "neutral+anger",
+    "surprise",
+    "disgust"
+   ],
+   "m": 5,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+sadness",
+    "fear",
+    "anger",
+    "neutral+surprise",
+    "disgust"
+   ],
+   "m": 5,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy+sadness",
+    "fear",
+    "anger",
+    "surprise",
+    "neutral+disgust"
+   ],
+   "m": 5,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy+sadness",
+    "fear",
+    "anger",
+    "surprise",
+    "disgust"
+   ],
+   "m": 6,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+sadness",
+    "joy+fear",
+    "anger",
+    "surprise",
+    "disgust"
+   ],
+   "m": 5,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "sadness",
+    "neutral+joy+fear",
+    "anger",
+    "surprise",
+    "disgust"
+   ],
+   "m": 5,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "sadness",
+    "joy+fear",
+    "neutral+anger",
+    "surprise",
+    "disgust"
+   ],
+   "m": 5,
+   "n_guar": 11,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "sadness",
+    "joy+fear",
+    "anger",
+    "neutral+surprise",
+    "disgust"
+   ],
+   "m": 5,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "sadness",
+    "joy+fear",
+    "anger",
+    "surprise",
+    "neutral+disgust"
+   ],
+   "m": 5,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral",
+    "sadness",
+    "joy+fear",
+    "anger",
+    "surprise",
+    "disgust"
+   ],
+   "m": 6,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+sadness",
+    "fear",
+    "joy+anger",
+    "surprise",
+    "disgust"
+   ],
+   "m": 5,
+   "n_guar": 1,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 1
+  },
+  {
+   "groups": [
+    "sadness",
+    "neutral+fear",
+    "joy+anger",
+    "surprise",
+    "disgust"
+   ],
+   "m": 5,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "sadness",
+    "fear",
+    "neutral+joy+anger",
+    "surprise",
+    "disgust"
+   ],
+   "m": 5,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "sadness",
+    "fear",
+    "joy+anger",
+    "neutral+surprise",
+    "disgust"
+   ],
+   "m": 5,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "sadness",
+    "fear",
+    "joy+anger",
+    "surprise",
+    "neutral+disgust"
+   ],
+   "m": 5,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral",
+    "sadness",
+    "fear",
+    "joy+anger",
+    "surprise",
+    "disgust"
+   ],
+   "m": 6,
+   "n_guar": 4,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "neutral+sadness",
+    "fear",
+    "anger",
+    "joy+surprise",
+    "disgust"
+   ],
+   "m": 5,
+   "n_guar": 8,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "sadness",
+    "neutral+fear",
+    "anger",
+    "joy+surprise",
+    "disgust"
+   ],
+   "m": 5,
+   "n_guar": 7,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "sadness",
+    "fear",
+    "neutral+anger",
+    "joy+surprise",
+    "disgust"
+   ],
+   "m": 5,
+   "n_guar": 11,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "sadness",
+    "fear",
+    "anger",
+    "neutral+joy+surprise",
+    "disgust"
+   ],
+   "m": 5,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "sadness",
+    "fear",
+    "anger",
+    "joy+surprise",
+    "neutral+disgust"
+   ],
+   "m": 5,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral",
+    "sadness",
+    "fear",
+    "anger",
+    "joy+surprise",
+    "disgust"
+   ],
+   "m": 6,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+sadness",
+    "fear",
+    "anger",
+    "surprise",
+    "joy+disgust"
+   ],
+   "m": 5,
+   "n_guar": 10,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "sadness",
+    "neutral+fear",
+    "anger",
+    "surprise",
+    "joy+disgust"
+   ],
+   "m": 5,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "sadness",
+    "fear",
+    "neutral+anger",
+    "surprise",
+    "joy+disgust"
+   ],
+   "m": 5,
+   "n_guar": 13,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "sadness",
+    "fear",
+    "anger",
+    "neutral+surprise",
+    "joy+disgust"
+   ],
+   "m": 5,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "sadness",
+    "fear",
+    "anger",
+    "surprise",
+    "neutral+joy+disgust"
+   ],
+   "m": 5,
+   "n_guar": 10,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral",
+    "sadness",
+    "fear",
+    "anger",
+    "surprise",
+    "joy+disgust"
+   ],
+   "m": 6,
+   "n_guar": 11,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral+joy",
+    "sadness",
+    "fear",
+    "anger",
+    "surprise",
+    "disgust"
+   ],
+   "m": 6,
+   "n_guar": 10,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "neutral+sadness",
+    "fear",
+    "anger",
+    "surprise",
+    "disgust"
+   ],
+   "m": 6,
+   "n_guar": 10,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 2
+  },
+  {
+   "groups": [
+    "joy",
+    "sadness",
+    "neutral+fear",
+    "anger",
+    "surprise",
+    "disgust"
+   ],
+   "m": 6,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "sadness",
+    "fear",
+    "neutral+anger",
+    "surprise",
+    "disgust"
+   ],
+   "m": 6,
+   "n_guar": 13,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "sadness",
+    "fear",
+    "anger",
+    "neutral+surprise",
+    "disgust"
+   ],
+   "m": 6,
+   "n_guar": 9,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "joy",
+    "sadness",
+    "fear",
+    "anger",
+    "surprise",
+    "neutral+disgust"
+   ],
+   "m": 6,
+   "n_guar": 11,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy",
+    "sadness",
+    "fear",
+    "anger",
+    "surprise",
+    "disgust"
+   ],
+   "m": 7,
+   "n_guar": 11,
+   "full": false,
+   "offdiag": false,
+   "full_point": false,
+   "diag_pos": 3
+  }
+ ]
+}

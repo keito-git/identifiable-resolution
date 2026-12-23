@@ -1,0 +1,340 @@
+{
+ "dialogs": 80,
+ "m_emp": 3,
+ "n_full_at_m_emp": 54,
+ "m_stable": 3,
+ "n_stable_at_m_stable": 45,
+ "m_cellwise_rule": 3,
+ "m_replicate_dist": {
+  "1": 0.0,
+  "2": 0.0,
+  "3": 0.8585,
+  "4": 0.141,
+  "5": 0.0005,
+  "6": 0.0,
+  "7": 0.0
+ },
+ "partitions_at_m_emp": [
+  {
+   "groups": [
+    "joy",
+    "sadness+fear+surprise",
+    "neutral+anger+disgust"
+   ],
+   "freq": 0.999
+  },
+  {
+   "groups": [
+    "neutral+anger",
+    "sadness+fear+surprise",
+    "joy+disgust"
+   ],
+   "freq": 0.999
+  },
+  {
+   "groups": [
+    "joy",
+    "sadness+fear",
+    "neutral+anger+surprise+disgust"
+   ],
+   "freq": 0.9985
+  },
+  {
+   "groups": [
+    "joy",
+    "neutral+anger",
+    "sadness+fear+surprise+disgust"
+   ],
+   "freq": 0.9985
+  },
+  {
+   "groups": [
+    "sadness+fear",
+    "neutral+anger",
+    "joy+surprise+disgust"
+   ],
+   "freq": 0.9985
+  },
+  {
+   "groups": [
+    "joy+fear",
+    "neutral+anger",
+    "sadness+surprise+disgust"
+   ],
+   "freq": 0.9985
+  },
+  {
+   "groups": [
+    "sadness+fear",
+    "neutral+anger+surprise",
+    "joy+disgust"
+   ],
+   "freq": 0.9985
+  },
+  {
+   "groups": [
+    "sadness+fear",
+    "joy+surprise",
+    "neutral+anger+disgust"
+   ],
+   "freq": 0.9985
+  },
+  {
+   "groups": [
+    "joy+fear",
+    "sadness+surprise",
+    "neutral+anger+disgust"
+   ],
+   "freq": 0.9985
+  },
+  {
+   "groups": [
+    "neutral+anger",
+    "sadness+surprise",
+    "joy+fear+disgust"
+   ],
+   "freq": 0.9985
+  }
+ ],
+ "partitions_at_m_stable": [
+  {
+   "groups": [
+    "joy",
+    "sadness+fear+surprise",
+    "neutral+anger+disgust"
+   ],
+   "freq": 0.999
+  },
+  {
+   "groups": [
+    "neutral+anger",
+    "sadness+fear+surprise",
+    "joy+disgust"
+   ],
+   "freq": 0.999
+  },
+  {
+   "groups": [
+    "joy",
+    "sadness+fear",
+    "neutral+anger+surprise+disgust"
+   ],
+   "freq": 0.9985
+  },
+  {
+   "groups": [
+    "joy",
+    "neutral+anger",
+    "sadness+fear+surprise+disgust"
+   ],
+   "freq": 0.9985
+  },
+  {
+   "groups": [
+    "sadness+fear",
+    "neutral+anger",
+    "joy+surprise+disgust"
+   ],
+   "freq": 0.9985
+  },
+  {
+   "groups": [
+    "joy+fear",
+    "neutral+anger",
+    "sadness+surprise+disgust"
+   ],
+   "freq": 0.9985
+  },
+  {
+   "groups": [
+    "sadness+fear",
+    "neutral+anger+surprise",
+    "joy+disgust"
+   ],
+   "freq": 0.9985
+  },
+  {
+   "groups": [
+    "sadness+fear",
+    "joy+surprise",
+    "neutral+anger+disgust"
+   ],
+   "freq": 0.9985
+  },
+  {
+   "groups": [
+    "joy+fear",
+    "sadness+surprise",
+    "neutral+anger+disgust"
+   ],
+   "freq": 0.9985
+  },
+  {
+   "groups": [
+    "neutral+anger",
+    "sadness+surprise",
+    "joy+fear+disgust"
+   ],
+   "freq": 0.9985
+  }
+ ],
+ "pair_merged_share_at_m_stable": {
+  "neutral+joy": 0.4,
+  "neutral+sadness": 0.0,
+  "neutral+fear": 0.4,
+  "neutral+anger": 0.6,
+  "neutral+surprise": 0.3333333333333333,
+  "neutral+disgust": 0.3333333333333333,
+  "joy+sadness": 0.0,
+  "joy+fear": 0.4,
+  "joy+anger": 0.0,
+  "joy+surprise": 0.3333333333333333,
+  "joy+disgust": 0.3333333333333333,
+  "sadness+fear": 0.4,
+  "sadness+anger": 0.0,
+  "sadness+surprise": 0.3333333333333333,
+  "sadness+disgust": 0.3333333333333333,
+  "fear+anger": 0.2,
+  "fear+surprise": 0.3333333333333333,
+  "fear+disgust": 0.3333333333333333,
+  "anger+surprise": 0.3333333333333333,
+  "anger+disgust": 0.3333333333333333,
+  "surprise+disgust": 0.3333333333333333
+ },
+ "split_half": [
+  {
+   "m_discovery": 3,
+   "n_candidates": 44,
+   "share_exact_on_eval": 1.0,
+   "share_stable_on_eval": 0.6136363636363636
+  },
+  {
+   "m_discovery": 4,
+   "n_candidates": 6,
+   "share_exact_on_eval": 0.0,
+   "share_stable_on_eval": 0.0
+  },
+  {
+   "m_discovery": 3,
+   "n_candidates": 46,
+   "share_exact_on_eval": 0.9130434782608695,
+   "share_stable_on_eval": 0.45652173913043476
+  },
+  {
+   "m_discovery": 4,
+   "n_candidates": 10,
+   "share_exact_on_eval": 0.0,
+   "share_stable_on_eval": 0.0
+  },
+  {
+   "m_discovery": 3,
+   "n_candidates": 54,
+   "share_exact_on_eval": 1.0,
+   "share_stable_on_eval": 0.5
+  },
+  {
+   "m_discovery": 4,
+   "n_candidates": 12,
+   "share_exact_on_eval": 0.0,
+   "share_stable_on_eval": 0.0
+  },
+  {
+   "m_discovery": 3,
+   "n_candidates": 54,
+   "share_exact_on_eval": 1.0,
+   "share_stable_on_eval": 0.5370370370370371
+  },
+  {
+   "m_discovery": 3,
+   "n_candidates": 70,
+   "share_exact_on_eval": 0.7714285714285715,
+   "share_stable_on_eval": 0.0
+  },
+  {
+   "m_discovery": 4,
+   "n_candidates": 24,
+   "share_exact_on_eval": 0.0,
+   "share_stable_on_eval": 0.0
+  },
+  {
+   "m_discovery": 3,
+   "n_candidates": 63,
+   "share_exact_on_eval": 0.8571428571428571,
+   "share_stable_on_eval": 0.0
+  },
+  {
+   "m_discovery": 3,
+   "n_candidates": 54,
+   "share_exact_on_eval": 0.8333333333333334,
+   "share_stable_on_eval": 0.0
+  },
+  {
+   "m_discovery": 4,
+   "n_candidates": 9,
+   "share_exact_on_eval": 0.0,
+   "share_stable_on_eval": 0.0
+  },
+  {
+   "m_discovery": 3,
+   "n_candidates": 62,
+   "share_exact_on_eval": 0.8709677419354839,
+   "share_stable_on_eval": 0.0
+  },
+  {
+   "m_discovery": 3,
+   "n_candidates": 63,
+   "share_exact_on_eval": 0.8571428571428571,
+   "share_stable_on_eval": 0.42857142857142855
+  },
+  {
+   "m_discovery": 4,
+   "n_candidates": 24,
+   "share_exact_on_eval": 0.0,
+   "share_stable_on_eval": 0.0
+  },
+  {
+   "m_discovery": 3,
+   "n_candidates": 62,
+   "share_exact_on_eval": 0.8709677419354839,
+   "share_stable_on_eval": 0.2903225806451613
+  },
+  {
+   "m_discovery": 3,
+   "n_candidates": 54,
+   "share_exact_on_eval": 1.0,
+   "share_stable_on_eval": 0.3333333333333333
+  },
+  {
+   "m_discovery": 3,
+   "n_candidates": 54,
+   "share_exact_on_eval": 1.0,
+   "share_stable_on_eval": 0.0
+  },
+  {
+   "m_discovery": 3,
+   "n_candidates": 54,
+   "share_exact_on_eval": 1.0,
+   "share_stable_on_eval": 0.3148148148148148
+  },
+  {
+   "m_discovery": 3,
+   "n_candidates": 70,
+   "share_exact_on_eval": 0.7714285714285715,
+   "share_stable_on_eval": 0.24285714285714285
+  }
+ ],
+ "split_half_summary": {
+  "m_discovery_dist": {
+   "1": 0.0,
+   "2": 0.0,
+   "3": 0.7,
+   "4": 0.3,
+   "5": 0.0,
+   "6": 0.0,
+   "7": 0.0
+  },
+  "mean_share_exact": 0.6372727576304014,
+  "mean_share_stable": 0.18585472200128583
+ },
+ "seconds": 253.71360421180725
+}

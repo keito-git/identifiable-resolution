@@ -1,0 +1,48 @@
+{
+ "emotionlines": {
+  "pairs": 27245,
+  "distinct_pairs": 8823,
+  "unguaranteed_offdiag": 42,
+  "lp_status": 0,
+  "t_star": -0.0013018493321834792,
+  "joint_reversal_possible": false,
+  "single_cell_margin_median": 0.0025033824750637346,
+  "single_cell_margin_min": 0.00021683276694983537
+ },
+ "m3ed": {
+  "pairs": 22903,
+  "distinct_pairs": 1322,
+  "unguaranteed_offdiag": 8,
+  "lp_status": 0,
+  "t_star": 5.33237591094462e-05,
+  "joint_reversal_possible": true,
+  "single_cell_margin_median": 0.00030629396995711855,
+  "single_cell_margin_min": 5.3324064746262056e-05,
+  "reversed_all": true,
+  "MI_of_joint_solution": 0.07210196304165131
+ },
+ "dailydialog_llm": {
+  "pairs": 89861,
+  "distinct_pairs": 2163,
+  "unguaranteed_offdiag": 1,
+  "lp_status": 0,
+  "t_star": 2.4606397115509765e-05,
+  "joint_reversal_possible": true,
+  "single_cell_margin_median": 2.460639711550976e-05,
+  "single_cell_margin_min": 2.460639711550976e-05,
+  "reversed_all": true,
+  "MI_of_joint_solution": 0.006621934606092396
+ },
+ "dreem": {
+  "pairs": 85802,
+  "distinct_pairs": 1890,
+  "unguaranteed_offdiag": 2,
+  "lp_status": 0,
+  "t_star": 0.002248668740195259,
+  "joint_reversal_possible": true,
+  "single_cell_margin_median": 0.006004775335518642,
+  "single_cell_margin_min": 0.0022486687401964463,
+  "reversed_all": true,
+  "MI_of_joint_solution": 0.08939785801735678
+ }
+}

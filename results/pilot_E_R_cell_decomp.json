@@ -1,0 +1,32 @@
+{
+ "emotionlines": {
+  "off_pos": 0,
+  "off_neg": 0,
+  "diag_pos": 3,
+  "diag_neg": 0,
+  "mean_width_off": 0.014623390923629697,
+  "mean_abs_S_off": 0.0028069883947509145,
+  "median_ratio_unguaranteed": 0.32954626697335476,
+  "n_unguaranteed_off": 42
+ },
+ "m3ed": {
+  "off_pos": 0,
+  "off_neg": 34,
+  "diag_pos": 7,
+  "diag_neg": 0,
+  "mean_width_off": 0.004271118568372229,
+  "mean_abs_S_off": 0.007758239739149091,
+  "median_ratio_unguaranteed": 0.2778499269542901,
+  "n_unguaranteed_off": 8
+ },
+ "dailydialog_llm": {
+  "off_pos": 18,
+  "off_neg": 23,
+  "diag_pos": 7,
+  "diag_neg": 0,
+  "mean_width_off": 0.0004037452552381147,
+  "mean_abs_S_off": 0.0021534266103241267,
+  "median_ratio_unguaranteed": 0.19885672058086049,
+  "n_unguaranteed_off": 1
+ }
+}

@@ -1,0 +1,5 @@
+data_*
+__pycache__/
+*.pyc
+data/emotionlines_*
+data/m3ed_*

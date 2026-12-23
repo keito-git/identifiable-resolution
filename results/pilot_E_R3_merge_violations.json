@@ -1,0 +1,22 @@
+{
+ "emotionlines": {
+  "merges": 0,
+  "violations": 0
+ },
+ "iemocap_impro": {
+  "merges": 162,
+  "violations": 0
+ },
+ "iemocap_script": {
+  "merges": 72,
+  "violations": 0
+ },
+ "m3ed": {
+  "merges": 2746,
+  "violations": 0
+ },
+ "dailydialog_llm": {
+  "merges": 2488,
+  "violations": 337
+ }
+}

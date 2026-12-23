@@ -1,0 +1,330 @@
+{
+ "dialogs": 71,
+ "m_emp": 3,
+ "n_full_at_m_emp": 24,
+ "m_stable": 2,
+ "n_stable_at_m_stable": 40,
+ "m_cellwise_rule": 2,
+ "m_replicate_dist": {
+  "1": 0.0,
+  "2": 0.0575,
+  "3": 0.9425,
+  "4": 0.0,
+  "5": 0.0,
+  "6": 0.0,
+  "7": 0.0
+ },
+ "partitions_at_m_emp": [
+  {
+   "groups": [
+    "joy",
+    "sadness",
+    "neutral+fear+anger+surprise+disgust"
+   ],
+   "freq": 0.9005
+  },
+  {
+   "groups": [
+    "sadness",
+    "neutral+fear+anger+surprise",
+    "joy+disgust"
+   ],
+   "freq": 0.8835
+  },
+  {
+   "groups": [
+    "sadness",
+    "joy+fear",
+    "neutral+anger+surprise+disgust"
+   ],
+   "freq": 0.843
+  },
+  {
+   "groups": [
+    "joy",
+    "neutral+fear+anger+surprise",
+    "sadness+disgust"
+   ],
+   "freq": 0.8305
+  },
+  {
+   "groups": [
+    "sadness",
+    "neutral+anger+surprise",
+    "joy+fear+disgust"
+   ],
+   "freq": 0.8265
+  },
+  {
+   "groups": [
+    "joy",
+    "sadness+fear",
+    "neutral+anger+surprise+disgust"
+   ],
+   "freq": 0.7765
+  },
+  {
+   "groups": [
+    "sadness+fear",
+    "neutral+anger+surprise",
+    "joy+disgust"
+   ],
+   "freq": 0.771
+  },
+  {
+   "groups": [
+    "joy+fear",
+    "neutral+anger+surprise",
+    "sadness+disgust"
+   ],
+   "freq": 0.7485
+  },
+  {
+   "groups": [
+    "sadness",
+    "joy+surprise",
+    "neutral+fear+anger+disgust"
+   ],
+   "freq": 0.693
+  },
+  {
+   "groups": [
+    "sadness",
+    "neutral+fear+anger",
+    "joy+surprise+disgust"
+   ],
+   "freq": 0.6925
+  }
+ ],
+ "partitions_at_m_stable": [
+  {
+   "groups": [
+    "neutral+joy",
+    "sadness+fear+anger+surprise+disgust"
+   ],
+   "freq": 1.0
+  },
+  {
+   "groups": [
+    "joy",
+    "neutral+sadness+fear+anger+surprise+disgust"
+   ],
+   "freq": 1.0
+  },
+  {
+   "groups": [
+    "neutral+joy+sadness",
+    "fear+anger+surprise+disgust"
+   ],
+   "freq": 1.0
+  },
+  {
+   "groups": [
+    "joy+sadness",
+    "neutral+fear+anger+surprise+disgust"
+   ],
+   "freq": 1.0
+  },
+  {
+   "groups": [
+    "sadness",
+    "neutral+joy+fear+anger+surprise+disgust"
+   ],
+   "freq": 1.0
+  },
+  {
+   "groups": [
+    "neutral+joy+sadness+fear",
+    "anger+surprise+disgust"
+   ],
+   "freq": 1.0
+  },
+  {
+   "groups": [
+    "joy+sadness+fear",
+    "neutral+anger+surprise+disgust"
+   ],
+   "freq": 1.0
+  },
+  {
+   "groups": [
+    "sadness+fear",
+    "neutral+joy+anger+surprise+disgust"
+   ],
+   "freq": 1.0
+  },
+  {
+   "groups": [
+    "neutral+joy+fear",
+    "sadness+anger+surprise+disgust"
+   ],
+   "freq": 1.0
+  },
+  {
+   "groups": [
+    "joy+fear",
+    "neutral+sadness+anger+surprise+disgust"
+   ],
+   "freq": 1.0
+  }
+ ],
+ "pair_merged_share_at_m_stable": {
+  "neutral+joy": 0.6,
+  "neutral+sadness": 0.4,
+  "neutral+fear": 0.5,
+  "neutral+anger": 0.6,
+  "neutral+surprise": 0.5,
+  "neutral+disgust": 0.5,
+  "joy+sadness": 0.4,
+  "joy+fear": 0.5,
+  "joy+anger": 0.2,
+  "joy+surprise": 0.5,
+  "joy+disgust": 0.5,
+  "sadness+fear": 0.5,
+  "sadness+anger": 0.4,
+  "sadness+surprise": 0.5,
+  "sadness+disgust": 0.5,
+  "fear+anger": 0.5,
+  "fear+surprise": 0.5,
+  "fear+disgust": 0.5,
+  "anger+surprise": 0.5,
+  "anger+disgust": 0.5,
+  "surprise+disgust": 0.5
+ },
+ "split_half": [
+  {
+   "m_discovery": 3,
+   "n_candidates": 27,
+   "share_exact_on_eval": 0.4444444444444444,
+   "share_stable_on_eval": 0.0
+  },
+  {
+   "m_discovery": 3,
+   "n_candidates": 41,
+   "share_exact_on_eval": 0.2926829268292683,
+   "share_stable_on_eval": 0.0
+  },
+  {
+   "m_discovery": 3,
+   "n_candidates": 39,
+   "share_exact_on_eval": 0.41025641025641024,
+   "share_stable_on_eval": 0.0
+  },
+  {
+   "m_discovery": 3,
+   "n_candidates": 7,
+   "share_exact_on_eval": 1.0,
+   "share_stable_on_eval": 0.0
+  },
+  {
+   "m_discovery": 3,
+   "n_candidates": 30,
+   "share_exact_on_eval": 0.06666666666666667,
+   "share_stable_on_eval": 0.0
+  },
+  {
+   "m_discovery": 3,
+   "n_candidates": 17,
+   "share_exact_on_eval": 1.0,
+   "share_stable_on_eval": 0.0
+  },
+  {
+   "m_discovery": 3,
+   "n_candidates": 12,
+   "share_exact_on_eval": 1.0,
+   "share_stable_on_eval": 0.0
+  },
+  {
+   "m_discovery": 3,
+   "n_candidates": 32,
+   "share_exact_on_eval": 0.71875,
+   "share_stable_on_eval": 0.0
+  },
+  {
+   "m_discovery": 3,
+   "n_candidates": 19,
+   "share_exact_on_eval": 1.0,
+   "share_stable_on_eval": 0.0
+  },
+  {
+   "m_discovery": 3,
+   "n_candidates": 38,
+   "share_exact_on_eval": 0.0,
+   "share_stable_on_eval": 0.0
+  },
+  {
+   "m_discovery": 3,
+   "n_candidates": 50,
+   "share_exact_on_eval": 0.18,
+   "share_stable_on_eval": 0.0
+  },
+  {
+   "m_discovery": 3,
+   "n_candidates": 19,
+   "share_exact_on_eval": 1.0,
+   "share_stable_on_eval": 0.0
+  },
+  {
+   "m_discovery": 3,
+   "n_candidates": 46,
+   "share_exact_on_eval": 0.2608695652173913,
+   "share_stable_on_eval": 0.0
+  },
+  {
+   "m_discovery": 3,
+   "n_candidates": 30,
+   "share_exact_on_eval": 0.6,
+   "share_stable_on_eval": 0.0
+  },
+  {
+   "m_discovery": 3,
+   "n_candidates": 22,
+   "share_exact_on_eval": 0.2727272727272727,
+   "share_stable_on_eval": 0.0
+  },
+  {
+   "m_discovery": 3,
+   "n_candidates": 2,
+   "share_exact_on_eval": 0.0,
+   "share_stable_on_eval": 0.0
+  },
+  {
+   "m_discovery": 3,
+   "n_candidates": 26,
+   "share_exact_on_eval": 0.15384615384615385,
+   "share_stable_on_eval": 0.0
+  },
+  {
+   "m_discovery": 3,
+   "n_candidates": 18,
+   "share_exact_on_eval": 1.0,
+   "share_stable_on_eval": 0.0
+  },
+  {
+   "m_discovery": 3,
+   "n_candidates": 20,
+   "share_exact_on_eval": 0.1,
+   "share_stable_on_eval": 0.0
+  },
+  {
+   "m_discovery": 3,
+   "n_candidates": 39,
+   "share_exact_on_eval": 0.1794871794871795,
+   "share_stable_on_eval": 0.0
+  }
+ ],
+ "split_half_summary": {
+  "m_discovery_dist": {
+   "1": 0.0,
+   "2": 0.0,
+   "3": 1.0,
+   "4": 0.0,
+   "5": 0.0,
+   "6": 0.0,
+   "7": 0.0
+  },
+  "mean_share_exact": 0.48398653097373934,
+  "mean_share_stable": 0.0
+ },
+ "seconds": 227.1292748451233
+}

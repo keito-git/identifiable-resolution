@@ -1,0 +1,336 @@
+{
+ "dialogs": 13118,
+ "m_emp": 6,
+ "n_full_at_m_emp": 6,
+ "m_stable": 4,
+ "n_stable_at_m_stable": 81,
+ "m_cellwise_rule": 4,
+ "m_replicate_dist": {
+  "1": 0.0,
+  "2": 0.0,
+  "3": 0.0,
+  "4": 0.0,
+  "5": 0.3255,
+  "6": 0.666,
+  "7": 0.0085
+ },
+ "partitions_at_m_emp": [
+  {
+   "groups": [
+    "neutral",
+    "sadness",
+    "fear",
+    "anger",
+    "surprise",
+    "joy+disgust"
+   ],
+   "freq": 0.436
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy",
+    "sadness",
+    "fear",
+    "surprise",
+    "anger+disgust"
+   ],
+   "freq": 0.404
+  },
+  {
+   "groups": [
+    "joy",
+    "sadness",
+    "fear",
+    "anger",
+    "surprise",
+    "neutral+disgust"
+   ],
+   "freq": 0.319
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy",
+    "fear",
+    "anger",
+    "surprise",
+    "sadness+disgust"
+   ],
+   "freq": 0.2415
+  },
+  {
+   "groups": [
+    "neutral",
+    "sadness",
+    "joy+fear",
+    "anger",
+    "surprise",
+    "disgust"
+   ],
+   "freq": 0.097
+  },
+  {
+   "groups": [
+    "joy",
+    "sadness",
+    "neutral+fear",
+    "anger",
+    "surprise",
+    "disgust"
+   ],
+   "freq": 0.054
+  }
+ ],
+ "partitions_at_m_stable": [
+  {
+   "groups": [
+    "neutral",
+    "joy",
+    "sadness",
+    "fear+anger+surprise+disgust"
+   ],
+   "freq": 1.0
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy",
+    "fear",
+    "sadness+anger+surprise+disgust"
+   ],
+   "freq": 1.0
+  },
+  {
+   "groups": [
+    "neutral",
+    "sadness",
+    "fear+anger",
+    "joy+surprise+disgust"
+   ],
+   "freq": 1.0
+  },
+  {
+   "groups": [
+    "joy",
+    "sadness",
+    "fear+anger",
+    "neutral+surprise+disgust"
+   ],
+   "freq": 1.0
+  },
+  {
+   "groups": [
+    "neutral",
+    "joy",
+    "anger",
+    "sadness+fear+surprise+disgust"
+   ],
+   "freq": 1.0
+  },
+  {
+   "groups": [
+    "neutral+joy",
+    "sadness",
+    "anger",
+    "fear+surprise+disgust"
+   ],
+   "freq": 1.0
+  },
+  {
+   "groups": [
+    "joy",
+    "sadness",
+    "anger",
+    "neutral+fear+surprise+disgust"
+   ],
+   "freq": 1.0
+  },
+  {
+   "groups": [
+    "joy",
+    "sadness+fear",
+    "anger",
+    "neutral+surprise+disgust"
+   ],
+   "freq": 1.0
+  },
+  {
+   "groups": [
+    "joy",
+    "fear",
+    "sadness+anger",
+    "neutral+surprise+disgust"
+   ],
+   "freq": 1.0
+  },
+  {
+   "groups": [
+    "neutral+joy",
+    "fear",
+    "anger",
+    "sadness+surprise+disgust"
+   ],
+   "freq": 1.0
+  }
+ ],
+ "pair_merged_share_at_m_stable": {
+  "neutral+joy": 0.19753086419753085,
+  "neutral+sadness": 0.08641975308641975,
+  "neutral+fear": 0.12345679012345678,
+  "neutral+anger": 0.04938271604938271,
+  "neutral+surprise": 0.3333333333333333,
+  "neutral+disgust": 0.2716049382716049,
+  "joy+sadness": 0.06172839506172839,
+  "joy+fear": 0.12345679012345678,
+  "joy+anger": 0.0,
+  "joy+surprise": 0.1111111111111111,
+  "joy+disgust": 0.24691358024691357,
+  "sadness+fear": 0.1728395061728395,
+  "sadness+anger": 0.18518518518518517,
+  "sadness+surprise": 0.19753086419753085,
+  "sadness+disgust": 0.24691358024691357,
+  "fear+anger": 0.19753086419753085,
+  "fear+surprise": 0.19753086419753085,
+  "fear+disgust": 0.25925925925925924,
+  "anger+surprise": 0.20987654320987653,
+  "anger+disgust": 0.2716049382716049,
+  "surprise+disgust": 0.24691358024691357
+ },
+ "split_half": [
+  {
+   "m_discovery": 5,
+   "n_candidates": 38,
+   "share_exact_on_eval": 0.39473684210526316,
+   "share_stable_on_eval": 0.0
+  },
+  {
+   "m_discovery": 6,
+   "n_candidates": 1,
+   "share_exact_on_eval": 0.0,
+   "share_stable_on_eval": 0.0
+  },
+  {
+   "m_discovery": 6,
+   "n_candidates": 1,
+   "share_exact_on_eval": 0.0,
+   "share_stable_on_eval": 0.0
+  },
+  {
+   "m_discovery": 6,
+   "n_candidates": 1,
+   "share_exact_on_eval": 0.0,
+   "share_stable_on_eval": 0.0
+  },
+  {
+   "m_discovery": 5,
+   "n_candidates": 31,
+   "share_exact_on_eval": 0.41935483870967744,
+   "share_stable_on_eval": 0.0
+  },
+  {
+   "m_discovery": 6,
+   "n_candidates": 1,
+   "share_exact_on_eval": 0.0,
+   "share_stable_on_eval": 0.0
+  },
+  {
+   "m_discovery": 6,
+   "n_candidates": 1,
+   "share_exact_on_eval": 0.0,
+   "share_stable_on_eval": 0.0
+  },
+  {
+   "m_discovery": 6,
+   "n_candidates": 2,
+   "share_exact_on_eval": 0.0,
+   "share_stable_on_eval": 0.0
+  },
+  {
+   "m_discovery": 6,
+   "n_candidates": 1,
+   "share_exact_on_eval": 0.0,
+   "share_stable_on_eval": 0.0
+  },
+  {
+   "m_discovery": 6,
+   "n_candidates": 4,
+   "share_exact_on_eval": 0.0,
+   "share_stable_on_eval": 0.0
+  },
+  {
+   "m_discovery": 6,
+   "n_candidates": 1,
+   "share_exact_on_eval": 1.0,
+   "share_stable_on_eval": 0.0
+  },
+  {
+   "m_discovery": 6,
+   "n_candidates": 8,
+   "share_exact_on_eval": 0.5,
+   "share_stable_on_eval": 0.0
+  },
+  {
+   "m_discovery": 6,
+   "n_candidates": 1,
+   "share_exact_on_eval": 0.0,
+   "share_stable_on_eval": 0.0
+  },
+  {
+   "m_discovery": 5,
+   "n_candidates": 18,
+   "share_exact_on_eval": 0.5,
+   "share_stable_on_eval": 0.0
+  },
+  {
+   "m_discovery": 5,
+   "n_candidates": 24,
+   "share_exact_on_eval": 0.75,
+   "share_stable_on_eval": 0.0
+  },
+  {
+   "m_discovery": 6,
+   "n_candidates": 4,
+   "share_exact_on_eval": 0.0,
+   "share_stable_on_eval": 0.0
+  },
+  {
+   "m_discovery": 5,
+   "n_candidates": 14,
+   "share_exact_on_eval": 0.35714285714285715,
+   "share_stable_on_eval": 0.0
+  },
+  {
+   "m_discovery": 6,
+   "n_candidates": 4,
+   "share_exact_on_eval": 1.0,
+   "share_stable_on_eval": 0.0
+  },
+  {
+   "m_discovery": 5,
+   "n_candidates": 29,
+   "share_exact_on_eval": 0.6206896551724138,
+   "share_stable_on_eval": 0.0
+  },
+  {
+   "m_discovery": 5,
+   "n_candidates": 27,
+   "share_exact_on_eval": 0.6666666666666666,
+   "share_stable_on_eval": 0.0
+  }
+ ],
+ "split_half_summary": {
+  "m_discovery_dist": {
+   "1": 0.0,
+   "2": 0.0,
+   "3": 0.0,
+   "4": 0.0,
+   "5": 0.35,
+   "6": 0.65,
+   "7": 0.0
+  },
+  "mean_share_exact": 0.31042954298984393,
+  "mean_share_stable": 0.0
+ },
+ "seconds": 5540.344759941101
+}

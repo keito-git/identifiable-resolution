@@ -1,0 +1,850 @@
+{
+ "stage3": {
+  "mi_same": 0.16284436193457105,
+  "folds": {
+   "impro": [
+    {
+     "lambda_hat": 2.7,
+     "independence": {
+      "frob": 0.03636611895729781,
+      "diag_err": 0.05768369175627186,
+      "sign_agree": 0.8809523809523809,
+      "lift_corr": 0.678918147934739
+     },
+     "tilted": {
+      "frob": 0.003911994837511931,
+      "diag_err": 0.0012622061442749688,
+      "sign_agree": 0.9761904761904762,
+      "lift_corr": 0.687547955386254
+     }
+    },
+    {
+     "lambda_hat": 2.7,
+     "independence": {
+      "frob": 0.039907495032283295,
+      "diag_err": 0.05263505085396203,
+      "sign_agree": 0.9761904761904762,
+      "lift_corr": 0.8842373273927939
+     },
+     "tilted": {
+      "frob": 0.00877847269706405,
+      "diag_err": 0.004124393650850933,
+      "sign_agree": 0.9761904761904762,
+      "lift_corr": 0.9100279884724248
+     }
+    },
+    {
+     "lambda_hat": 2.9,
+     "independence": {
+      "frob": 0.03600356991306304,
+      "diag_err": 0.05704660923348803,
+      "sign_agree": 1.0,
+      "lift_corr": 0.9427729809130003
+     },
+     "tilted": {
+      "frob": 0.005377528140014753,
+      "diag_err": 0.007724127666762226,
+      "sign_agree": 0.9285714285714286,
+      "lift_corr": 0.9459186713003845
+     }
+    },
+    {
+     "lambda_hat": 2.7,
+     "independence": {
+      "frob": 0.05682744863258628,
+      "diag_err": 0.0765509037321106,
+      "sign_agree": 0.9047619047619048,
+      "lift_corr": 0.5636775418926531
+     },
+     "tilted": {
+      "frob": 0.00772213891050322,
+      "diag_err": 0.002980815835449069,
+      "sign_agree": 0.9285714285714286,
+      "lift_corr": 0.582594090194036
+     }
+    },
+    {
+     "lambda_hat": 2.6,
+     "independence": {
+      "frob": 0.05142359895760234,
+      "diag_err": 0.07677082278267278,
+      "sign_agree": 0.8333333333333334,
+      "lift_corr": 0.8302965274556144
+     },
+     "tilted": {
+      "frob": 0.00715353604464789,
+      "diag_err": 0.0019431191730240327,
+      "sign_agree": 0.8571428571428571,
+      "lift_corr": 0.8325787701185153
+     }
+    }
+   ],
+   "script": [
+    {
+     "lambda_hat": 2.5,
+     "independence": {
+      "frob": 0.05209063513419923,
+      "diag_err": 0.08011831275720083,
+      "sign_agree": 0.9523809523809523,
+      "lift_corr": 0.9982735445118204
+     },
+     "tilted": {
+      "frob": 0.005368581986568001,
+      "diag_err": 0.00013486907562199058,
+      "sign_agree": 0.9761904761904762,
+      "lift_corr": 0.9987464623285527
+     }
+    },
+    {
+     "lambda_hat": 2.5,
+     "independence": {
+      "frob": 0.05765292869402455,
+      "diag_err": 0.09061569016881788,
+      "sign_agree": 0.7857142857142857,
+      "lift_corr": 0.7677703294377513
+     },
+     "tilted": {
+      "frob": 0.007424917682043876,
+      "diag_err": 0.001033760120205729,
+      "sign_agree": 0.9047619047619048,
+      "lift_corr": 0.7547158048458066
+     }
+    },
+    {
+     "lambda_hat": 2.6,
+     "independence": {
+      "frob": 0.066630929567733,
+      "diag_err": 0.0954392764857871,
+      "sign_agree": 0.8095238095238095,
+      "lift_corr": 0.871316857308933
+     },
+     "tilted": {
+      "frob": 0.012379966653740835,
+      "diag_err": 0.003815998458486236,
+      "sign_agree": 0.9047619047619048,
+      "lift_corr": 0.8664648680464827
+     }
+    },
+    {
+     "lambda_hat": 2.5,
+     "independence": {
+      "frob": 0.05208009845471544,
+      "diag_err": 0.08940044271676884,
+      "sign_agree": 0.6666666666666666,
+      "lift_corr": 0.6243594166144836
+     },
+     "tilted": {
+      "frob": 0.006944560310536624,
+      "diag_err": 0.005059269443365433,
+      "sign_agree": 0.9047619047619048,
+      "lift_corr": 0.6313049115129371
+     }
+    },
+    {
+     "lambda_hat": 2.7,
+     "independence": {
+      "frob": 0.04084424373834659,
+      "diag_err": 0.06528731872205851,
+      "sign_agree": 0.8571428571428571,
+      "lift_corr": 0.6119203408924473
+     },
+     "tilted": {
+      "frob": 0.010850134979007204,
+      "diag_err": 0.009957387018999952,
+      "sign_agree": 0.9285714285714286,
+      "lift_corr": 0.6247020610835491
+     }
+    }
+   ],
+   "all": [
+    {
+     "lambda_hat": 2.6,
+     "independence": {
+      "frob": 0.044602649889948706,
+      "diag_err": 0.07078310133399524,
+      "sign_agree": 0.8095238095238095,
+      "lift_corr": 0.9988495490661747
+     },
+     "tilted": {
+      "frob": 0.004078158879267356,
+      "diag_err": 0.000895945465664072,
+      "sign_agree": 0.9761904761904762,
+      "lift_corr": 0.9994070490694542
+     }
+    },
+    {
+     "lambda_hat": 2.6,
+     "independence": {
+      "frob": 0.04918357136174152,
+      "diag_err": 0.07413392875731217,
+      "sign_agree": 0.8571428571428571,
+      "lift_corr": 0.7640425707015999
+     },
+     "tilted": {
+      "frob": 0.007217875568496979,
+      "diag_err": 0.001738473178080291,
+      "sign_agree": 0.9047619047619048,
+      "lift_corr": 0.7498848414231049
+     }
+    },
+    {
+     "lambda_hat": 2.7,
+     "independence": {
+      "frob": 0.050855816185740456,
+      "diag_err": 0.07687943830423327,
+      "sign_agree": 0.8571428571428571,
+      "lift_corr": 0.88010804552821
+     },
+     "tilted": {
+      "frob": 0.007801082208844272,
+      "diag_err": 0.005721369746280236,
+      "sign_agree": 0.9523809523809523,
+      "lift_corr": 0.8750902235082998
+     }
+    },
+    {
+     "lambda_hat": 2.6,
+     "independence": {
+      "frob": 0.052306046048352164,
+      "diag_err": 0.08293226261976305,
+      "sign_agree": 0.7857142857142857,
+      "lift_corr": 0.6041652427235231
+     },
+     "tilted": {
+      "frob": 0.005685261440401776,
+      "diag_err": 0.0007800997894986672,
+      "sign_agree": 0.9285714285714286,
+      "lift_corr": 0.6257986154638909
+     }
+    },
+    {
+     "lambda_hat": 2.6,
+     "independence": {
+      "frob": 0.04560014680437001,
+      "diag_err": 0.07124072323741426,
+      "sign_agree": 0.7857142857142857,
+      "lift_corr": 0.254475210259892
+     },
+     "tilted": {
+      "frob": 0.006867375709067171,
+      "diag_err": 0.0031476672699275454,
+      "sign_agree": 0.9761904761904762,
+      "lift_corr": 0.2682321182590135
+     }
+    }
+   ]
+  }
+ },
+ "stage2_emotionlines": {
+  "neutral->joy": {
+   "sign": -1,
+   "guaranteed": false,
+   "theta": 1.5635650232434273,
+   "mi_to_flip": 0.008509091174953236
+  },
+  "neutral->sadness": {
+   "sign": -1,
+   "guaranteed": false,
+   "theta": 1.4434009045362473,
+   "mi_to_flip": 0.004068954339083512
+  },
+  "neutral->fear": {
+   "sign": -1,
+   "guaranteed": false,
+   "theta": 1.2905660644173622,
+   "mi_to_flip": 0.0017967219857719595
+  },
+  "neutral->anger": {
+   "sign": -1,
+   "guaranteed": false,
+   "theta": 3.133547194302082,
+   "mi_to_flip": 0.011268943865732933
+  },
+  "neutral->surprise": {
+   "sign": -1,
+   "guaranteed": false,
+   "theta": 1.0277041047811508,
+   "mi_to_flip": 0.003477650888513706
+  },
+  "neutral->disgust": {
+   "sign": -1,
+   "guaranteed": false,
+   "theta": 1.377471461892128,
+   "mi_to_flip": 0.003136591950895616
+  },
+  "joy->neutral": {
+   "sign": -1,
+   "guaranteed": false,
+   "theta": 1.8334781005978584,
+   "mi_to_flip": 0.011252769050775557
+  },
+  "joy->sadness": {
+   "sign": -1,
+   "guaranteed": false,
+   "theta": 2.175070643424988,
+   "mi_to_flip": 0.003069602509659127
+  },
+  "joy->fear": {
+   "sign": -1,
+   "guaranteed": false,
+   "theta": 1.2553900107741356,
+   "mi_to_flip": 0.0006827878881956604
+  },
+  "joy->anger": {
+   "sign": -1,
+   "guaranteed": false,
+   "theta": 6.024476140737534,
+   "mi_to_flip": 0.007813040533635697
+  },
+  "joy->surprise": {
+   "sign": -1,
+   "guaranteed": false,
+   "theta": 0.38520101457834244,
+   "mi_to_flip": 0.00023745354502223195
+  },
+  "joy->disgust": {
+   "sign": -1,
+   "guaranteed": false,
+   "theta": 1.4782432839274406,
+   "mi_to_flip": 0.0013491943852462884
+  },
+  "sadness->neutral": {
+   "sign": -1,
+   "guaranteed": false,
+   "theta": 1.2541936710476875,
+   "mi_to_flip": 0.0031729080871840177
+  },
+  "sadness->joy": {
+   "sign": -1,
+   "guaranteed": false,
+   "theta": 2.410428710281849,
+   "mi_to_flip": 0.003593573585418688
+  },
+  "sadness->fear": {
+   "sign": 1,
+   "guaranteed": false,
+   "theta": -0.26489488780498505,
+   "mi_to_flip": 2.446514243092578e-05
+  },
+  "sadness->anger": {
+   "sign": 1,
+   "guaranteed": false,
+   "theta": -0.3559408336877823,
+   "mi_to_flip": 6.485584881569898e-05
+  },
+  "sadness->surprise": {
+   "sign": -1,
+   "guaranteed": false,
+   "theta": 0.2142312377691269,
+   "mi_to_flip": 3.95989184132591e-05
+  },
+  "sadness->disgust": {
+   "sign": 1,
+   "guaranteed": false,
+   "theta": -0.31084612011909485,
+   "mi_to_flip": 4.993967652180793e-05
+  },
+  "fear->neutral": {
+   "sign": -1,
+   "guaranteed": false,
+   "theta": 1.1362915113568306,
+   "mi_to_flip": 0.0014612235792370888
+  },
+  "fear->joy": {
+   "sign": -1,
+   "guaranteed": false,
+   "theta": 1.7993978783488274,
+   "mi_to_flip": 0.0013148158633565677
+  },
+  "fear->sadness": {
+   "sign": 1,
+   "guaranteed": false,
+   "theta": -0.5190369114279747,
+   "mi_to_flip": 9.84527133734485e-05
+  },
+  "fear->anger": {
+   "sign": 1,
+   "guaranteed": false,
+   "theta": -0.9809637069702148,
+   "mi_to_flip": 0.0002982237211351651
+  },
+  "fear->surprise": {
+   "sign": 1,
+   "guaranteed": false,
+   "theta": -0.6644092127680779,
+   "mi_to_flip": 0.0002561846209773838
+  },
+  "fear->disgust": {
+   "sign": 1,
+   "guaranteed": false,
+   "theta": -0.575421005487442,
+   "mi_to_flip": 9.778223743131265e-05
+  },
+  "anger->neutral": {
+   "sign": -1,
+   "guaranteed": false,
+   "theta": 2.9809124395251274,
+   "mi_to_flip": 0.010328743055109524
+  },
+  "anger->joy": {
+   "sign": -1,
+   "guaranteed": false,
+   "theta": 6.294422000646591,
+   "mi_to_flip": 0.007857497596236827
+  },
+  "anger->sadness": {
+   "sign": 1,
+   "guaranteed": false,
+   "theta": -0.4634905979037285,
+   "mi_to_flip": 0.00010910350520375698
+  },
+  "anger->fear": {
+   "sign": 1,
+   "guaranteed": false,
+   "theta": -0.8368239924311638,
+   "mi_to_flip": 0.00020595074668540924
+  },
+  "anger->surprise": {
+   "sign": 1,
+   "guaranteed": false,
+   "theta": -0.3953878954052925,
+   "mi_to_flip": 0.0001283618944407041
+  },
+  "anger->disgust": {
+   "sign": 1,
+   "guaranteed": false,
+   "theta": -1.7058613151311874,
+   "mi_to_flip": 0.0014931252103044504
+  },
+  "surprise->neutral": {
+   "sign": -1,
+   "guaranteed": false,
+   "theta": 0.971418172121048,
+   "mi_to_flip": 0.0032447889085403477
+  },
+  "surprise->joy": {
+   "sign": -1,
+   "guaranteed": false,
+   "theta": 0.4983643442392349,
+   "mi_to_flip": 0.00040068230790833286
+  },
+  "surprise->sadness": {
+   "sign": -1,
+   "guaranteed": false,
+   "theta": 0.2905852720141411,
+   "mi_to_flip": 7.358675040651854e-05
+  },
+  "surprise->fear": {
+   "sign": 1,
+   "guaranteed": false,
+   "theta": -0.8399001136422157,
+   "mi_to_flip": 0.000403978238168233
+  },
+  "surprise->anger": {
+   "sign": 1,
+   "guaranteed": false,
+   "theta": -0.46464599668979645,
+   "mi_to_flip": 0.00018346615240005535
+  },
+  "surprise->disgust": {
+   "sign": 1,
+   "guaranteed": false,
+   "theta": -0.623357929289341,
+   "mi_to_flip": 0.0003250874581393396
+  },
+  "disgust->neutral": {
+   "sign": -1,
+   "guaranteed": false,
+   "theta": 1.3298194482922554,
+   "mi_to_flip": 0.002881057469537982
+  },
+  "disgust->joy": {
+   "sign": -1,
+   "guaranteed": false,
+   "theta": 2.311728335916996,
+   "mi_to_flip": 0.002729808499026619
+  },
+  "disgust->sadness": {
+   "sign": 1,
+   "guaranteed": false,
+   "theta": -0.5585357174277306,
+   "mi_to_flip": 0.00016092651897838106
+  },
+  "disgust->fear": {
+   "sign": 1,
+   "guaranteed": false,
+   "theta": -0.5374692007899284,
+   "mi_to_flip": 7.899940650371228e-05
+  },
+  "disgust->anger": {
+   "sign": 1,
+   "guaranteed": false,
+   "theta": -1.9150510802865028,
+   "mi_to_flip": 0.0018739595160333683
+  },
+  "disgust->surprise": {
+   "sign": 1,
+   "guaranteed": false,
+   "theta": -0.6141354516148567,
+   "mi_to_flip": 0.00029938306933615256
+  }
+ },
+ "stage2_m3ed": {
+  "neutral->joy": {
+   "sign": -1,
+   "guaranteed": true
+  },
+  "neutral->sadness": {
+   "sign": -1,
+   "guaranteed": true
+  },
+  "neutral->fear": {
+   "sign": -1,
+   "guaranteed": true
+  },
+  "neutral->anger": {
+   "sign": -1,
+   "guaranteed": true
+  },
+  "neutral->surprise": {
+   "sign": 1,
+   "guaranteed": false,
+   "theta": -0.5112407356500626,
+   "mi_to_flip": 7.37851376410718e-05
+  },
+  "neutral->disgust": {
+   "sign": -1,
+   "guaranteed": true
+  },
+  "joy->neutral": {
+   "sign": -1,
+   "guaranteed": true
+  },
+  "joy->sadness": {
+   "sign": -1,
+   "guaranteed": true
+  },
+  "joy->fear": {
+   "sign": -1,
+   "guaranteed": true
+  },
+  "joy->anger": {
+   "sign": -1,
+   "guaranteed": true
+  },
+  "joy->surprise": {
+   "sign": 1,
+   "guaranteed": false,
+   "theta": -0.8786492794752121,
+   "mi_to_flip": 6.802581023530187e-05
+  },
+  "joy->disgust": {
+   "sign": -1,
+   "guaranteed": true
+  },
+  "sadness->neutral": {
+   "sign": -1,
+   "guaranteed": true
+  },
+  "sadness->joy": {
+   "sign": -1,
+   "guaranteed": true
+  },
+  "sadness->fear": {
+   "sign": -1,
+   "guaranteed": false,
+   "theta": 3.0598117411136627,
+   "mi_to_flip": 0.0007256092180947717
+  },
+  "sadness->anger": {
+   "sign": -1,
+   "guaranteed": true
+  },
+  "sadness->surprise": {
+   "sign": -1,
+   "guaranteed": true
+  },
+  "sadness->disgust": {
+   "sign": -1,
+   "guaranteed": true
+  },
+  "fear->neutral": {
+   "sign": -1,
+   "guaranteed": true
+  },
+  "fear->joy": {
+   "sign": -1,
+   "guaranteed": true
+  },
+  "fear->sadness": {
+   "sign": -1,
+   "guaranteed": false,
+   "theta": 2.804007828235626,
+   "mi_to_flip": 0.0005649935616003193
+  },
+  "fear->anger": {
+   "sign": -1,
+   "guaranteed": true
+  },
+  "fear->surprise": {
+   "sign": -1,
+   "guaranteed": false,
+   "theta": 1.9418201968073845,
+   "mi_to_flip": 5.8519354706313814e-05
+  },
+  "fear->disgust": {
+   "sign": -1,
+   "guaranteed": true
+  },
+  "anger->neutral": {
+   "sign": -1,
+   "guaranteed": true
+  },
+  "anger->joy": {
+   "sign": -1,
+   "guaranteed": true
+  },
+  "anger->sadness": {
+   "sign": -1,
+   "guaranteed": true
+  },
+  "anger->fear": {
+   "sign": -1,
+   "guaranteed": true
+  },
+  "anger->surprise": {
+   "sign": -1,
+   "guaranteed": true
+  },
+  "anger->disgust": {
+   "sign": -1,
+   "guaranteed": true
+  },
+  "surprise->neutral": {
+   "sign": -1,
+   "guaranteed": false,
+   "theta": 0.2954961359500885,
+   "mi_to_flip": 2.6320139398326506e-05
+  },
+  "surprise->joy": {
+   "sign": 1,
+   "guaranteed": false,
+   "theta": -1.0241222381591797,
+   "mi_to_flip": 9.418012062429711e-05
+  },
+  "surprise->sadness": {
+   "sign": -1,
+   "guaranteed": true
+  },
+  "surprise->fear": {
+   "sign": -1,
+   "guaranteed": false,
+   "theta": 0.7893955707550049,
+   "mi_to_flip": 1.2060945658977138e-05
+  },
+  "surprise->anger": {
+   "sign": -1,
+   "guaranteed": true
+  },
+  "surprise->disgust": {
+   "sign": -1,
+   "guaranteed": true
+  },
+  "disgust->neutral": {
+   "sign": -1,
+   "guaranteed": true
+  },
+  "disgust->joy": {
+   "sign": -1,
+   "guaranteed": true
+  },
+  "disgust->sadness": {
+   "sign": -1,
+   "guaranteed": true
+  },
+  "disgust->fear": {
+   "sign": -1,
+   "guaranteed": true
+  },
+  "disgust->anger": {
+   "sign": -1,
+   "guaranteed": true
+  },
+  "disgust->surprise": {
+   "sign": -1,
+   "guaranteed": true
+  }
+ },
+ "stage2_dailydialog_llm": {
+  "neutral->joy": {
+   "sign": -1,
+   "guaranteed": true
+  },
+  "neutral->sadness": {
+   "sign": -1,
+   "guaranteed": true
+  },
+  "neutral->fear": {
+   "sign": -1,
+   "guaranteed": true
+  },
+  "neutral->anger": {
+   "sign": -1,
+   "guaranteed": true
+  },
+  "neutral->surprise": {
+   "sign": -1,
+   "guaranteed": true
+  },
+  "neutral->disgust": {
+   "sign": -1,
+   "guaranteed": true
+  },
+  "joy->neutral": {
+   "sign": -1,
+   "guaranteed": true
+  },
+  "joy->sadness": {
+   "sign": -1,
+   "guaranteed": true
+  },
+  "joy->fear": {
+   "sign": -1,
+   "guaranteed": true
+  },
+  "joy->anger": {
+   "sign": -1,
+   "guaranteed": true
+  },
+  "joy->surprise": {
+   "sign": 1,
+   "guaranteed": true
+  },
+  "joy->disgust": {
+   "sign": -1,
+   "guaranteed": true
+  },
+  "sadness->neutral": {
+   "sign": -1,
+   "guaranteed": true
+  },
+  "sadness->joy": {
+   "sign": -1,
+   "guaranteed": true
+  },
+  "sadness->fear": {
+   "sign": 1,
+   "guaranteed": true
+  },
+  "sadness->anger": {
+   "sign": 1,
+   "guaranteed": true
+  },
+  "sadness->surprise": {
+   "sign": 1,
+   "guaranteed": true
+  },
+  "sadness->disgust": {
+   "sign": -1,
+   "guaranteed": true
+  },
+  "fear->neutral": {
+   "sign": -1,
+   "guaranteed": true
+  },
+  "fear->joy": {
+   "sign": -1,
+   "guaranteed": true
+  },
+  "fear->sadness": {
+   "sign": 1,
+   "guaranteed": true
+  },
+  "fear->anger": {
+   "sign": 1,
+   "guaranteed": true
+  },
+  "fear->surprise": {
+   "sign": 1,
+   "guaranteed": true
+  },
+  "fear->disgust": {
+   "sign": -1,
+   "guaranteed": true
+  },
+  "anger->neutral": {
+   "sign": -1,
+   "guaranteed": true
+  },
+  "anger->joy": {
+   "sign": -1,
+   "guaranteed": true
+  },
+  "anger->sadness": {
+   "sign": 1,
+   "guaranteed": true
+  },
+  "anger->fear": {
+   "sign": 1,
+   "guaranteed": true
+  },
+  "anger->surprise": {
+   "sign": 1,
+   "guaranteed": true
+  },
+  "anger->disgust": {
+   "sign": 1,
+   "guaranteed": true
+  },
+  "surprise->neutral": {
+   "sign": -1,
+   "guaranteed": true
+  },
+  "surprise->joy": {
+   "sign": 1,
+   "guaranteed": true
+  },
+  "surprise->sadness": {
+   "sign": 1,
+   "guaranteed": true
+  },
+  "surprise->fear": {
+   "sign": 1,
+   "guaranteed": true
+  },
+  "surprise->anger": {
+   "sign": 1,
+   "guaranteed": true
+  },
+  "surprise->disgust": {
+   "sign": 1,
+   "guaranteed": true
+  },
+  "disgust->neutral": {
+   "sign": -1,
+   "guaranteed": true
+  },
+  "disgust->joy": {
+   "sign": -1,
+   "guaranteed": true
+  },
+  "disgust->sadness": {
+   "sign": -1,
+   "guaranteed": true
+  },
+  "disgust->fear": {
+   "sign": -1,
+   "guaranteed": false,
+   "theta": 0.563991516828537,
+   "mi_to_flip": 1.7117415550361197e-06
+  },
+  "disgust->anger": {
+   "sign": 1,
+   "guaranteed": true
+  },
+  "disgust->surprise": {
+   "sign": 1,
+   "guaranteed": true
+  }
+ }
+}

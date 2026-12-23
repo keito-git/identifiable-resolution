@@ -1,0 +1,21 @@
+{
+ "iemocap_impro": {
+  "tradeoff": {
+   "best_share": {
+    "1": 0,
+    "2": 1.0,
+    "3": 1.0,
+    "4": 0.6875,
+    "5": 0.52,
+    "6": 0.3611111111111111,
+    "7": 0.22448979591836735
+   },
+   "m_tau1.0": 3,
+   "m_tau0.9": 3,
+   "m_tau0.8": 3
+  },
+  "m_greedy_observer": 3,
+  "mstar_dialog_only": 3,
+  "mstar_partitions_surviving": "33/33"
+ }
+}

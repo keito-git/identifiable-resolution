@@ -1,0 +1,56 @@
+{
+ "0.25": {
+  "entropy_iemocap": 0.20216520648318387,
+  "guaranteed_offdiag": 323,
+  "cells": 420,
+  "fidelity": 0.9226006191950464,
+  "m_emp_iemocap": 4,
+  "m_emp_emotionlines": 5,
+  "entropy_emotionlines": 0.20746532417461286
+ },
+ "0.5": {
+  "entropy_iemocap": 0.31641902620247647,
+  "guaranteed_offdiag": 249,
+  "cells": 420,
+  "fidelity": 1.0,
+  "m_emp_iemocap": 3,
+  "m_emp_emotionlines": 3,
+  "entropy_emotionlines": 0.3964128040448543
+ },
+ "0.75": {
+  "entropy_iemocap": 0.3595443175153013,
+  "guaranteed_offdiag": 232,
+  "cells": 420,
+  "fidelity": 1.0,
+  "m_emp_iemocap": 3,
+  "m_emp_emotionlines": 2,
+  "entropy_emotionlines": 0.49686232912106804
+ },
+ "1.0": {
+  "entropy_iemocap": 0.3784459254769826,
+  "guaranteed_offdiag": 222,
+  "cells": 420,
+  "fidelity": 1.0,
+  "m_emp_iemocap": 3,
+  "m_emp_emotionlines": 2,
+  "entropy_emotionlines": 0.5473483466880806
+ },
+ "1.5": {
+  "entropy_iemocap": 0.3937056146706043,
+  "guaranteed_offdiag": 205,
+  "cells": 420,
+  "fidelity": 1.0,
+  "m_emp_iemocap": 3,
+  "m_emp_emotionlines": 2,
+  "entropy_emotionlines": 0.590904561909612
+ },
+ "2.0": {
+  "entropy_iemocap": 0.39947237817447995,
+  "guaranteed_offdiag": 202,
+  "cells": 420,
+  "fidelity": 0.995049504950495,
+  "m_emp_iemocap": 3,
+  "m_emp_emotionlines": 2,
+  "entropy_emotionlines": 0.607943897872601
+ }
+}
