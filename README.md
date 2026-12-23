@@ -41,6 +41,8 @@ All scripts are in `src/` and write JSON files to `results/`. The JSON files use
 | Corollary 1 (off-diagonal non-identifiability) construction, odd K = 5 to 101 | `check_corollary_ceil.py` |
 | Resolution of the binary neonatal annotations | `check_neonatal_resolution.py` |
 | All transfers of the persistence tilt (Appendix, Table 7) | `make_table_transfer_all.py` |
+| Cancelling cost at the ends of the interval (Appendix A); comparison with the earlier convention | `pilot_E_R4_endpoint_fix.py`, `check_endpoint_tables.py` |
+| AUROC intervals with sessions as the resampling unit (Section 5.6) | `pilot_E_R4_session_auroc.py` |
 
 Example:
 ```

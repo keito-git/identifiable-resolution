@@ -21,7 +21,7 @@ for test, v in d.items():
     lines.append("\\midrule")
 lines = lines[:-1]
 body = "\n".join(lines)
-OUT.write_text(r"""\begin{table}[!htb]
+OUT.write_text(r"""\begin{table}[t]
 \caption{Mean test errors of all transfers of the persistence tilt between domains.}\label{tab:transfer_all}
 \centering
 \footnotesize

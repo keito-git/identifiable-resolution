@@ -8,7 +8,8 @@ reduces to the collapsed 2x2 tables with margins (alpha_t, 1-alpha_t),
 the proportional lift of the 2x2 solution attains it. The solution is an
 exponential tilt of the 2x2 product (odds ratio e^theta shared across pairs).
 r_GH = minimal mean KL for the aggregated cell to reach its baseline mu(G)nu(H)
-(inf if the baseline lies outside the exact Frechet interval or on its end).
+(inf if the baseline lies strictly outside the exact Frechet interval; the KL of the
+endpoint couplings if it equals an end of the interval).
 The sign of (G,H) is guaranteed over M(eps) iff r_GH > eps.
 m*(eps) = largest m with a partition whose cells all have r > eps;
 R_m = max over partitions with m groups of min_cells r (robustness of the most
@@ -48,14 +49,24 @@ def kl22(al, be, x):
 
 
 def cost(al, be):
+    """Cancelling cost of a grouped cell from its collapsed margins (corrected 2026-12-23).
+    inf if the baseline lies strictly outside the Frechet interval, 0 if the independence coupling
+    equals the baseline, the KL of the endpoint couplings if the baseline equals an end of the
+    interval, and the common-tilt solution by bisection otherwise."""
+    tol = 1e-12
     base = al.mean() * be.mean()
     ind = (al * be).mean()
-    lo = np.maximum(0, al + be - 1).mean(); hi = np.minimum(al, be).mean()
-    if base <= lo + 1e-12 or base >= hi - 1e-12:
-        return np.inf, int(np.sign(ind - base))
+    lo_t = np.maximum(0, al + be - 1); hi_t = np.minimum(al, be)
+    lo, hi = lo_t.mean(), hi_t.mean()
     s = np.sign(ind - base)
-    if s == 0:
+    if base < lo - tol or base > hi + tol:
+        return np.inf, int(s)
+    if abs(ind - base) <= tol:
         return 0.0, 0
+    if abs(base - lo) <= tol:
+        return float(kl22(al, be, lo_t).mean()), int(s)
+    if abs(base - hi) <= tol:
+        return float(kl22(al, be, hi_t).mean()), int(s)
     a_, b_ = (-60.0, 0.0) if s > 0 else (0.0, 60.0)
     for _ in range(60):
         mid = (a_ + b_) / 2
