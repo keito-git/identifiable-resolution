@@ -29,14 +29,14 @@ All scripts are in `src/` and write JSON files to `results/`. The JSON files use
 | Exact resolution and partitions (Table 3) | `pilot_E_partition_resolution.py`, `pilot_E_partition_algo.py` |
 | Stable resolution (Table 3) | `pilot_E_R_stable_resolution.py` |
 | Merges that lose the guarantee | `pilot_E_R3_merge_violations.py` |
-| Largest guaranteed share per number of groups (Figure 2) | `pilot_E_R3_tradeoff_exact.py` |
+| Largest guaranteed share per number of groups (Figure 3) | `pilot_E_R3_tradeoff_exact.py` |
 | Cell decomposition (Table 2) | `pilot_E_R_cell_decomp.py` |
 | Votes per utterance and temperature (Table 4) | `pilot_E_R_annotator_count.py`, `pilot_E_R_temperature.py` |
-| Resolution under bounded dependence (Figure 3) | `pilot_E_R_eps_resolution.py` |
+| Resolution under bounded dependence (Figure 4) | `pilot_E_R_eps_resolution.py` |
 | Exact chance-corrected mutual information, AUROC (Table 5), temperature breakdown | `pilot_E_R3_dependence.py` |
 | Comparison with IEMOCAP evaluators and Dreem technicians | `pilot_E_R_dependence.py`, `pilot_E_R_dreem_resolution.py` |
-| Persistence bias, the learned tilt, and coupling families (Tables 6 to 8) | `pilot_E_dependence.py`, `pilot_E_lambda_unified_grid20.py`, `pilot_E_sleep.py`, `pilot_E_neonatal.py`, `pilot_iemocap_E_prereg.py` |
-| Figures 2 and 3 | `make_figs_paperE.py` |
+| Persistence bias, the learned tilt, and coupling families (Figures 5 and 6, Table 6) | `pilot_E_dependence.py`, `pilot_E_lambda_unified_grid20.py`, `pilot_E_sleep.py`, `pilot_E_neonatal.py`, `pilot_iemocap_E_prereg.py` |
+| Figures 3 to 6 | `make_figs_paperE_v2.py` |
 
 Example:
 ```
