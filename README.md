@@ -37,12 +37,16 @@ All scripts are in `src/` and write JSON files to `results/`. The JSON files use
 | Comparison with IEMOCAP evaluators and Dreem technicians | `pilot_E_R_dependence.py`, `pilot_E_R_dreem_resolution.py` |
 | Persistence bias, the learned tilt, and coupling families (Figures 5 and 6, Table 6) | `pilot_E_dependence.py`, `pilot_E_lambda_unified_grid20.py`, `pilot_E_sleep.py`, `pilot_E_neonatal.py`, `pilot_iemocap_E_prereg.py` |
 | Figures 3 to 6 | `make_figs_paperE_v2.py` |
+| Theorem 1 construction in exact arithmetic, K = 4 to 101 | `check_theorem1_floor.py` |
+| Corollary 1 (off-diagonal non-identifiability) construction, odd K = 5 to 101 | `check_corollary_ceil.py` |
+| Resolution of the binary neonatal annotations | `check_neonatal_resolution.py` |
+| All transfers of the persistence tilt (Appendix, Table 7) | `make_table_transfer_all.py` |
 
 Example:
 ```
 cd src
 python3 pilot_E_R3_merge_violations.py
-python3 make_figs_paperE.py "0.020:IEMOCAP, beyond chance" "0.089:Dreem, beyond chance"
+python3 make_figs_paperE_v2.py
 ```
 
 Random seeds are fixed in each script. The IEMOCAP analysis of Session 1 was exploratory; Sessions 2 to 5 were analysed with the settings fixed in advance (`pilot_iemocap_E_prereg.py`).
