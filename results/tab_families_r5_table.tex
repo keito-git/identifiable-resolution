@@ -1,0 +1,22 @@
+\begin{table}[t]
+\caption{Test errors of coupling families for the aggregated table (Agg.) and for single pairs (Pair).}\label{tab:families}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{llcccccccc}
+\toprule
+ & & \multicolumn{2}{c}{IEMOCAP, 7 categories} & \multicolumn{2}{c}{Dreem, 5 stages} & \multicolumn{2}{c}{Neonatal, 10 s} & \multicolumn{2}{c}{Neonatal, 30 s} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(lr){7-8}\cmidrule(lr){9-10}
+Coupling & Parameters & Agg. & Pair & Agg. & Pair & Agg. & Pair & Agg. & Pair \\
+\midrule
+Independence & 0 & 0.0485 & 0.1142 & 0.0641 & 0.1077 & 0.0283 & 0.0285 & 0.0189 & 0.0197 \\
+Persistence tilt, $\lambda = 3$ & 0 & 0.0067 & 0.0530 & 0.0076 & 0.0225 & 0.0024 & 0.0029 & 0.0007 & 0.0026 \\
+Persistence tilt, $\lambda = 5$ & 0 & 0.0111 & 0.0457 & 0.0064 & 0.0136 & 0.0002 & 0.0006 & 0.0008 & 0.0012 \\
+Maximal persistence & 0 & 0.0135 & 0.0427 & 0.0067 & 0.0109 & 0.0002 & 0.0002 & 0.0010 & 0.0010 \\
+Persistence tilt, grid & 1 & 0.0063 & 0.0559 & 0.0063 & 0.0159 & 0.0002 & 0.0004 & 0.0006 & 0.0019 \\
+Persistence tilt, I-projection & 1 & 0.0065 & 0.0574 & 0.0065 & 0.0172 & 0.0002 & 0.0004 & 0.0006 & 0.0019 \\
+Category-specific tilt, I-projection & $K$ & 0.0038 & 0.0553 & 0.0038 & 0.0129 & 0.0002 & 0.0004 & 0.0006 & 0.0019 \\
+Full tilt, I-projection & $(K-1)^2$ & 0.0039 & 0.0540 & 0.0019 & 0.0091 & 0.0002 & 0.0004 & 0.0006 & 0.0019 \\
+\bottomrule
+\end{tabular}
+\end{table}

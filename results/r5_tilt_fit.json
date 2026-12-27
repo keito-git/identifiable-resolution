@@ -1,0 +1,1098 @@
+{
+ "IEMOCAP": {
+  "splits": [
+   {
+    "split": "held-out Session1",
+    "independence": {
+     "frob": 0.044602649889948706,
+     "P": 0.07068479712194292,
+     "sign": 0.8095238095238095,
+     "pair_frob": 0.10980410826381196
+    },
+    "tilt_fixed_3": {
+     "frob": 0.0043632434118642364,
+     "P": 0.009669958078430574,
+     "sign": 0.9761904761904762,
+     "pair_frob": 0.049068663265536265
+    },
+    "tilt_fixed_5": {
+     "frob": 0.00869000273458615,
+     "P": 0.019556826571817065,
+     "sign": 0.9523809523809523,
+     "pair_frob": 0.04159888563840144
+    },
+    "max_persistence": {
+     "frob": 0.011125050950973417,
+     "P": 0.02368261348876277,
+     "sign": 0.9523809523809523,
+     "pair_frob": 0.03829600706395117,
+     "trace_gap_to_sum_min": 8.333971330709566e-06
+    },
+    "tilt_single_frobgrid": {
+     "frob": 0.004078158879266659,
+     "P": 0.005425385281530304,
+     "sign": 0.9761904761904762,
+     "pair_frob": 0.0521798622554673,
+     "param": 2.6
+    },
+    "tilt_single_moment": {
+     "frob": 0.0044524616188692835,
+     "P": 0.0033975227595730573,
+     "sign": 0.9761904761904762,
+     "pair_frob": 0.0536509745142295,
+     "conv": {
+      "success": true,
+      "nit": 8,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "max_moment_error": 5.735412145213559e-13,
+      "sinkhorn_margin_error": 1.8274270985330077e-13,
+      "at_bound": false
+     },
+     "param": 2.4435164141875254
+    },
+    "tilt_diag_moment": {
+     "frob": 0.0030225406300045652,
+     "P": 0.0035017947504917823,
+     "sign": 0.9523809523809523,
+     "pair_frob": 0.05094193750542147,
+     "conv": {
+      "success": true,
+      "nit": 31,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "max_moment_error": 8.538883489173088e-10,
+      "sinkhorn_margin_error": 3.347322419244847e-13,
+      "at_bound": false
+     },
+     "param": null
+    },
+    "tilt_full_moment": {
+     "frob": 0.0037181407535756645,
+     "P": 0.0027434166397151127,
+     "sign": 0.9523809523809523,
+     "pair_frob": 0.0497915828408814,
+     "conv": {
+      "success": true,
+      "nit": 167,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "max_moment_error": 8.554656115433712e-10,
+      "sinkhorn_margin_error": 8.870126855242688e-13,
+      "at_bound": false
+     },
+     "param": null
+    }
+   },
+   {
+    "split": "held-out Session2",
+    "independence": {
+     "frob": 0.04918357136174152,
+     "P": 0.06405034903729134,
+     "sign": 0.8571428571428571,
+     "pair_frob": 0.1178344644140332
+    },
+    "tilt_fixed_3": {
+     "frob": 0.007402447472097225,
+     "P": 0.011115803498328969,
+     "sign": 0.9047619047619048,
+     "pair_frob": 0.05734494454676868
+    },
+    "tilt_fixed_5": {
+     "frob": 0.011332089039814305,
+     "P": 0.020758558363777546,
+     "sign": 0.9285714285714286,
+     "pair_frob": 0.05006148893226581
+    },
+    "max_persistence": {
+     "frob": 0.013810187097628329,
+     "P": 0.02486433852494041,
+     "sign": 0.9285714285714286,
+     "pair_frob": 0.047016678853546524,
+     "trace_gap_to_sum_min": 8.335138456438962e-06
+    },
+    "tilt_single_frobgrid": {
+     "frob": 0.007217875568496966,
+     "P": 0.006993001260454046,
+     "sign": 0.9047619047619048,
+     "pair_frob": 0.06047102990875325,
+     "param": 2.6
+    },
+    "tilt_single_moment": {
+     "frob": 0.007492241850300935,
+     "P": 0.005159394434784859,
+     "sign": 0.9047619047619048,
+     "pair_frob": 0.061861218015391475,
+     "conv": {
+      "success": true,
+      "nit": 8,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "max_moment_error": 9.298117831235686e-13,
+      "sinkhorn_margin_error": 2.3320234632251413e-13,
+      "at_bound": false
+     },
+     "param": 2.4533624907901497
+    },
+    "tilt_diag_moment": {
+     "frob": 0.003330192199934125,
+     "P": 0.002060519336202382,
+     "sign": 0.9285714285714286,
+     "pair_frob": 0.05974236240410248,
+     "conv": {
+      "success": true,
+      "nit": 27,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "max_moment_error": 3.953993799044042e-10,
+      "sinkhorn_margin_error": 7.036593530074242e-13,
+      "at_bound": false
+     },
+     "param": null
+    },
+    "tilt_full_moment": {
+     "frob": 0.0038920716949395083,
+     "P": 0.0023220531679812306,
+     "sign": 0.9523809523809523,
+     "pair_frob": 0.05930875470508576,
+     "conv": {
+      "success": true,
+      "nit": 158,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "max_moment_error": 7.049226387074309e-10,
+      "sinkhorn_margin_error": 3.1780134079895106e-13,
+      "at_bound": false
+     },
+     "param": null
+    }
+   },
+   {
+    "split": "held-out Session3",
+    "independence": {
+     "frob": 0.050855816185740456,
+     "P": 0.0718490801941965,
+     "sign": 0.8571428571428571,
+     "pair_frob": 0.11551145725276386
+    },
+    "tilt_fixed_3": {
+     "frob": 0.008681910939246475,
+     "P": 0.002979969928339765,
+     "sign": 0.9523809523809523,
+     "pair_frob": 0.05355523192828151
+    },
+    "tilt_fixed_5": {
+     "frob": 0.013577065944340987,
+     "P": 0.012595760719124383,
+     "sign": 0.9523809523809523,
+     "pair_frob": 0.04683510008136745
+    },
+    "max_persistence": {
+     "frob": 0.016036617312810274,
+     "P": 0.016599645410292962,
+     "sign": 0.9523809523809523,
+     "pair_frob": 0.0444848208877214,
+     "trace_gap_to_sum_min": 5.556640009229952e-06
+    },
+    "tilt_single_frobgrid": {
+     "frob": 0.007801082208845736,
+     "P": 9.404300076620853e-06,
+     "sign": 0.9523809523809523,
+     "pair_frob": 0.055778002349066054,
+     "param": 2.7
+    },
+    "tilt_single_moment": {
+     "frob": 0.007477034265214537,
+     "P": 0.0023428134354899766,
+     "sign": 0.9523809523809523,
+     "pair_frob": 0.05753111749084474,
+     "conv": {
+      "success": true,
+      "nit": 8,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "max_moment_error": 1.4487300248333668e-12,
+      "sinkhorn_margin_error": 7.833733661755105e-13,
+      "at_bound": false
+     },
+     "param": 2.5039118767008595
+    },
+    "tilt_diag_moment": {
+     "frob": 0.004341581168829296,
+     "P": 0.004189358026359502,
+     "sign": 0.9523809523809523,
+     "pair_frob": 0.05435932741550153,
+     "conv": {
+      "success": true,
+      "nit": 26,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "max_moment_error": 1.4420337146603401e-10,
+      "sinkhorn_margin_error": 2.7922109069322687e-13,
+      "at_bound": false
+     },
+     "param": null
+    },
+    "tilt_full_moment": {
+     "frob": 0.003741656597496264,
+     "P": 0.007945759298326027,
+     "sign": 0.9047619047619048,
+     "pair_frob": 0.05367036344717511,
+     "conv": {
+      "success": true,
+      "nit": 314,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "max_moment_error": 9.647046380050622e-10,
+      "sinkhorn_margin_error": 9.73165992235181e-13,
+      "at_bound": false
+     },
+     "param": null
+    }
+   },
+   {
+    "split": "held-out Session4",
+    "independence": {
+     "frob": 0.052306046048352164,
+     "P": 0.09932397248694286,
+     "sign": 0.7857142857142857,
+     "pair_frob": 0.1140361631109086
+    },
+    "tilt_fixed_3": {
+     "frob": 0.005706699371692805,
+     "P": 0.000560710148510446,
+     "sign": 0.9285714285714286,
+     "pair_frob": 0.0471014128320251
+    },
+    "tilt_fixed_5": {
+     "frob": 0.009669012957445681,
+     "P": 0.012389848119079006,
+     "sign": 0.9523809523809523,
+     "pair_frob": 0.039271780900899826
+    },
+    "max_persistence": {
+     "frob": 0.011872826331100077,
+     "P": 0.01809139980570662,
+     "sign": 0.9523809523809523,
+     "pair_frob": 0.03601216021813911,
+     "trace_gap_to_sum_min": 5.556937900497161e-06
+    },
+    "tilt_single_frobgrid": {
+     "frob": 0.005685261440405695,
+     "P": 0.006000359567454039,
+     "sign": 0.9285714285714286,
+     "pair_frob": 0.05047993609171411,
+     "param": 2.6
+    },
+    "tilt_single_moment": {
+     "frob": 0.006322851975044806,
+     "P": 0.009273985148325226,
+     "sign": 0.9047619047619048,
+     "pair_frob": 0.052528959078299804,
+     "conv": {
+      "success": true,
+      "nit": 8,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "max_moment_error": 3.1519231669108194e-13,
+      "sinkhorn_margin_error": 6.761258219967203e-14,
+      "at_bound": false
+     },
+     "param": 2.4042891922879153
+    },
+    "tilt_diag_moment": {
+     "frob": 0.003419074566366628,
+     "P": 0.016644355910544806,
+     "sign": 0.9285714285714286,
+     "pair_frob": 0.05097171336580581,
+     "conv": {
+      "success": true,
+      "nit": 26,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "max_moment_error": 1.311400163808707e-10,
+      "sinkhorn_margin_error": 2.765565554341265e-13,
+      "at_bound": false
+     },
+     "param": null
+    },
+    "tilt_full_moment": {
+     "frob": 0.003953873944875273,
+     "P": 0.01501755418537326,
+     "sign": 0.9047619047619048,
+     "pair_frob": 0.04982548958730811,
+     "conv": {
+      "success": true,
+      "nit": 153,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "max_moment_error": 9.305604884747576e-10,
+      "sinkhorn_margin_error": 2.667865928174251e-13,
+      "at_bound": false
+     },
+     "param": null
+    }
+   },
+   {
+    "split": "held-out Session5",
+    "independence": {
+     "frob": 0.04560014680437001,
+     "P": 0.0652047839641422,
+     "sign": 0.7857142857142857,
+     "pair_frob": 0.1140418097552048
+    },
+    "tilt_fixed_3": {
+     "frob": 0.007590811192045972,
+     "P": 0.015390893245172843,
+     "sign": 0.9761904761904762,
+     "pair_frob": 0.05780067419119152
+    },
+    "tilt_fixed_5": {
+     "frob": 0.011995192061077171,
+     "P": 0.026383069071917953,
+     "sign": 0.9761904761904762,
+     "pair_frob": 0.05085162323155458
+    },
+    "max_persistence": {
+     "frob": 0.014664986565406839,
+     "P": 0.031419841364442036,
+     "sign": 0.9761904761904762,
+     "pair_frob": 0.04760402447183024,
+     "trace_gap_to_sum_min": 8.333971330709566e-06
+    },
+    "tilt_single_frobgrid": {
+     "frob": 0.006867375709069698,
+     "P": 0.010888854341602361,
+     "sign": 0.9761904761904762,
+     "pair_frob": 0.0606491324654959,
+     "param": 2.6
+    },
+    "tilt_single_moment": {
+     "frob": 0.0068440876622218065,
+     "P": 0.009308791549542506,
+     "sign": 0.9761904761904762,
+     "pair_frob": 0.06165165475553419,
+     "conv": {
+      "success": true,
+      "nit": 8,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "max_moment_error": 1.0329515021112456e-12,
+      "sinkhorn_margin_error": 4.650724250154781e-13,
+      "at_bound": false
+     },
+     "param": 2.481835455883422
+    },
+    "tilt_diag_moment": {
+     "frob": 0.00500170926138345,
+     "P": 0.009941402232672591,
+     "sign": 0.9285714285714286,
+     "pair_frob": 0.06056439450171905,
+     "conv": {
+      "success": true,
+      "nit": 28,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "max_moment_error": 9.872413997413787e-10,
+      "sinkhorn_margin_error": 1.5709655798445965e-13,
+      "at_bound": false
+     },
+     "param": null
+    },
+    "tilt_full_moment": {
+     "frob": 0.004339476314884889,
+     "P": 0.010281895801194041,
+     "sign": 0.9761904761904762,
+     "pair_frob": 0.057545353273950474,
+     "conv": {
+      "success": true,
+      "nit": 115,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "max_moment_error": 5.902736910368134e-10,
+      "sinkhorn_margin_error": 5.334621633323877e-13,
+      "at_bound": false
+     },
+     "param": null
+    }
+   }
+  ],
+  "mean": {
+   "independence": {
+    "frob": 0.04850964605803058,
+    "P": 0.07422259656090316,
+    "sign": 0.819047619047619,
+    "pair_frob": 0.11424560055934448
+   },
+   "tilt_fixed_3": {
+    "frob": 0.006749022477389342,
+    "P": 0.007943466979756519,
+    "sign": 0.9476190476190476,
+    "pair_frob": 0.05297418535276062
+   },
+   "tilt_fixed_5": {
+    "frob": 0.011052672547452859,
+    "P": 0.018336812569143192,
+    "sign": 0.9523809523809523,
+    "pair_frob": 0.04572377575689782
+   },
+   "max_persistence": {
+    "frob": 0.013501933651583786,
+    "P": 0.02293156771882896,
+    "sign": 0.9523809523809523,
+    "pair_frob": 0.04268273829903769
+   },
+   "tilt_single_frobgrid": {
+    "frob": 0.0063299507612169514,
+    "P": 0.005863400950223474,
+    "sign": 0.9476190476190476,
+    "pair_frob": 0.05591159261409932
+   },
+   "tilt_single_moment": {
+    "frob": 0.006517735474330273,
+    "P": 0.005896501465543125,
+    "sign": 0.9428571428571427,
+    "pair_frob": 0.057444784770859944
+   },
+   "tilt_diag_moment": {
+    "frob": 0.0038230195653036125,
+    "P": 0.007267486051254213,
+    "sign": 0.9380952380952381,
+    "pair_frob": 0.05531594703851006
+   },
+   "tilt_full_moment": {
+    "frob": 0.00392904386115432,
+    "P": 0.0076621358185179345,
+    "sign": 0.938095238095238,
+    "pair_frob": 0.054028308770880176
+   }
+  }
+ },
+ "Neonatal 10s": {
+  "splits": [
+   {
+    "split": "half1->half2",
+    "independence": {
+     "frob": 0.024310365876305116,
+     "P": 0.0450131571961474,
+     "sign": 1.0,
+     "pair_frob": 0.024374061158086383
+    },
+    "tilt_fixed_3": {
+     "frob": 0.0022133341669255697,
+     "P": 0.004098217167535778,
+     "sign": 1.0,
+     "pair_frob": 0.0023916424694954237
+    },
+    "tilt_fixed_5": {
+     "frob": 0.000229783665196057,
+     "P": 0.0004254682260069753,
+     "sign": 1.0,
+     "pair_frob": 0.0004190615990313852
+    },
+    "max_persistence": {
+     "frob": 9.55429226742726e-05,
+     "P": 0.0001769076047348772,
+     "sign": 1.0,
+     "pair_frob": 9.554292269112804e-05,
+     "trace_gap_to_sum_min": 2.9465319073551655e-12
+    },
+    "tilt_single_frobgrid": {
+     "frob": 0.0001711247934658381,
+     "P": 0.00031685525706337536,
+     "sign": 1.0,
+     "pair_frob": 0.00036072853829738864,
+     "param": 5.2
+    },
+    "tilt_single_moment": {
+     "frob": 0.00016833309318667854,
+     "P": 0.0003116861351988298,
+     "sign": 1.0,
+     "pair_frob": 0.0003579523459232153,
+     "conv": {
+      "success": true,
+      "nit": 12,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "max_moment_error": 4.689582056016661e-13,
+      "sinkhorn_margin_error": 9.918177390488836e-13,
+      "at_bound": false
+     },
+     "param": 5.21057985745734
+    },
+    "tilt_diag_moment": {
+     "frob": 0.00016833417728975147,
+     "P": 0.0003116881425446749,
+     "sign": 1.0,
+     "pair_frob": 0.0003579534240115643,
+     "conv": {
+      "success": true,
+      "nit": 11,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "max_moment_error": 7.097336746086924e-10,
+      "sinkhorn_margin_error": 9.91706716746421e-13,
+      "at_bound": false
+     },
+     "param": null
+    },
+    "tilt_full_moment": {
+     "frob": 0.0001683341842532429,
+     "P": 0.0003116881554305895,
+     "sign": 1.0,
+     "pair_frob": 0.0003579534309382489,
+     "conv": {
+      "success": true,
+      "nit": 11,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "max_moment_error": 7.142960216366401e-10,
+      "sinkhorn_margin_error": 9.917622278976523e-13,
+      "at_bound": false
+     },
+     "param": null
+    }
+   },
+   {
+    "split": "half2->half1",
+    "independence": {
+     "frob": 0.032367600170340134,
+     "P": 0.08396294477484434,
+     "sign": 1.0,
+     "pair_frob": 0.03259781069788322
+    },
+    "tilt_fixed_3": {
+     "frob": 0.0026813024271468222,
+     "P": 0.006955413636811514,
+     "sign": 1.0,
+     "pair_frob": 0.0033257528048708787
+    },
+    "tilt_fixed_5": {
+     "frob": 8.043629765007096e-05,
+     "P": 0.00020865521022583877,
+     "sign": 1.0,
+     "pair_frob": 0.0007645336402908616
+    },
+    "max_persistence": {
+     "frob": 0.0003453157913226503,
+     "P": 0.0008957639912849924,
+     "sign": 1.0,
+     "pair_frob": 0.00034531579134905715,
+     "trace_gap_to_sum_min": 2.9465319073551655e-12
+    },
+    "tilt_single_frobgrid": {
+     "frob": 0.00021652143192773914,
+     "P": 0.0005616658922644735,
+     "sign": 1.0,
+     "pair_frob": 0.00047213226261817384,
+     "param": 6.2
+    },
+    "tilt_single_moment": {
+     "frob": 0.00022030173578360766,
+     "P": 0.0005714721627797514,
+     "sign": 1.0,
+     "pair_frob": 0.00046840999783409647,
+     "conv": {
+      "success": true,
+      "nit": 13,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "max_moment_error": 5.5921933750369135e-12,
+      "sinkhorn_margin_error": 9.678924328682115e-13,
+      "at_bound": false
+     },
+     "param": 6.229846276682678
+    },
+    "tilt_diag_moment": {
+     "frob": 0.00022030173585808888,
+     "P": 0.0005714721629704878,
+     "sign": 1.0,
+     "pair_frob": 0.00046840999775771286,
+     "conv": {
+      "success": true,
+      "nit": 13,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "max_moment_error": 2.782329922013105e-12,
+      "sinkhorn_margin_error": 9.678924328682115e-13,
+      "at_bound": false
+     },
+     "param": null
+    },
+    "tilt_full_moment": {
+     "frob": 0.00022030173578284525,
+     "P": 0.0005714721627789743,
+     "sign": 1.0,
+     "pair_frob": 0.000468409997836282,
+     "conv": {
+      "success": true,
+      "nit": 13,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "max_moment_error": 2.8146096564540812e-12,
+      "sinkhorn_margin_error": 9.678924328682115e-13,
+      "at_bound": false
+     },
+     "param": null
+    }
+   }
+  ],
+  "mean": {
+   "independence": {
+    "frob": 0.028338983023322627,
+    "P": 0.06448805098549587,
+    "sign": 1.0,
+    "pair_frob": 0.028485935927984804
+   },
+   "tilt_fixed_3": {
+    "frob": 0.002447318297036196,
+    "P": 0.005526815402173646,
+    "sign": 1.0,
+    "pair_frob": 0.002858697637183151
+   },
+   "tilt_fixed_5": {
+    "frob": 0.00015510998142306397,
+    "P": 0.00031706171811640704,
+    "sign": 1.0,
+    "pair_frob": 0.0005917976196611234
+   },
+   "max_persistence": {
+    "frob": 0.00022042935699846146,
+    "P": 0.0005363357980099348,
+    "sign": 1.0,
+    "pair_frob": 0.0002204293570200926
+   },
+   "tilt_single_frobgrid": {
+    "frob": 0.00019382311269678862,
+    "P": 0.00043926057466392443,
+    "sign": 1.0,
+    "pair_frob": 0.00041643040045778127
+   },
+   "tilt_single_moment": {
+    "frob": 0.0001943174144851431,
+    "P": 0.0004415791489892906,
+    "sign": 1.0,
+    "pair_frob": 0.0004131811718786559
+   },
+   "tilt_diag_moment": {
+    "frob": 0.00019431795657392018,
+    "P": 0.00044158015275758133,
+    "sign": 1.0,
+    "pair_frob": 0.0004131817108846386
+   },
+   "tilt_full_moment": {
+    "frob": 0.00019431796001804407,
+    "P": 0.0004415801591047819,
+    "sign": 1.0,
+    "pair_frob": 0.0004131817143872655
+   }
+  }
+ },
+ "Neonatal 30s": {
+  "splits": [
+   {
+    "split": "half1->half2",
+    "independence": {
+     "frob": 0.015891250239326287,
+     "P": 0.029373022475639443,
+     "sign": 1.0,
+     "pair_frob": 0.016337992213925585
+    },
+    "tilt_fixed_3": {
+     "frob": 0.000857737202423289,
+     "P": 0.001585421772712925,
+     "sign": 1.0,
+     "pair_frob": 0.0019420180959815025
+    },
+    "tilt_fixed_5": {
+     "frob": 0.0003738946978040225,
+     "P": 0.0006910983841104112,
+     "sign": 1.0,
+     "pair_frob": 0.0007658043913587881
+    },
+    "max_persistence": {
+     "frob": 0.0005743825387995241,
+     "P": 0.0010616755112243803,
+     "sign": 1.0,
+     "pair_frob": 0.0005743825388179175,
+     "trace_gap_to_sum_min": 2.9465319073551655e-12
+    },
+    "tilt_single_frobgrid": {
+     "frob": 0.0004971162363605237,
+     "P": 0.0009188582499126685,
+     "sign": 1.0,
+     "pair_frob": 0.0015975720963500731,
+     "param": 3.3
+    },
+    "tilt_single_moment": {
+     "frob": 0.0004779138412741579,
+     "P": 0.0008833649832360457,
+     "sign": 1.0,
+     "pair_frob": 0.0015792322227908089,
+     "conv": {
+      "success": true,
+      "nit": 9,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "max_moment_error": 1.1611744898942788e-10,
+      "sinkhorn_margin_error": 2.560174294785611e-13,
+      "at_bound": false
+     },
+     "param": 3.3186109362059897
+    },
+    "tilt_diag_moment": {
+     "frob": 0.00047791384127637317,
+     "P": 0.0008833649832383772,
+     "sign": 1.0,
+     "pair_frob": 0.001579232222793215,
+     "conv": {
+      "success": true,
+      "nit": 9,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "max_moment_error": 5.806732872315479e-11,
+      "sinkhorn_margin_error": 2.561284517810236e-13,
+      "at_bound": false
+     },
+     "param": null
+    },
+    "tilt_full_moment": {
+     "frob": 0.00047791384127317607,
+     "P": 0.0008833649832342694,
+     "sign": 1.0,
+     "pair_frob": 0.0015792322227900126,
+     "conv": {
+      "success": true,
+      "nit": 9,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "max_moment_error": 5.8062690072580025e-11,
+      "sinkhorn_margin_error": 2.561284517810236e-13,
+      "at_bound": false
+     },
+     "param": null
+    }
+   },
+   {
+    "split": "half2->half1",
+    "independence": {
+     "frob": 0.02187267473048621,
+     "P": 0.05653238350955381,
+     "sign": 1.0,
+     "pair_frob": 0.02311858658222153
+    },
+    "tilt_fixed_3": {
+     "frob": 0.0005259312591874583,
+     "P": 0.001359328386242531,
+     "sign": 1.0,
+     "pair_frob": 0.0032921623102233266
+    },
+    "tilt_fixed_5": {
+     "frob": 0.0011770029474233237,
+     "P": 0.0030420962609620794,
+     "sign": 1.0,
+     "pair_frob": 0.001710440524079694
+    },
+    "max_persistence": {
+     "frob": 0.0014535638270745301,
+     "P": 0.0037568989042437995,
+     "sign": 1.0,
+     "pair_frob": 0.001453563827101846,
+     "trace_gap_to_sum_min": 2.9465319073551655e-12
+    },
+    "tilt_single_frobgrid": {
+     "frob": 0.0006312020302580556,
+     "P": 0.0016314125129109902,
+     "sign": 1.0,
+     "pair_frob": 0.0022173933254044766,
+     "param": 3.9
+    },
+    "tilt_single_moment": {
+     "frob": 0.0006607730851527042,
+     "P": 0.001707842224262679,
+     "sign": 1.0,
+     "pair_frob": 0.0021899270585023266,
+     "conv": {
+      "success": true,
+      "nit": 10,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "max_moment_error": 1.2911782754088108e-11,
+      "sinkhorn_margin_error": 5.570544026056723e-13,
+      "at_bound": false
+     },
+     "param": 3.9371752386648877
+    },
+    "tilt_diag_moment": {
+     "frob": 0.0006607730851793687,
+     "P": 0.001707842224323075,
+     "sign": 1.0,
+     "pair_frob": 0.002189927058481917,
+     "conv": {
+      "success": true,
+      "nit": 10,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "max_moment_error": 6.452810508150719e-12,
+      "sinkhorn_margin_error": 5.570544026056723e-13,
+      "at_bound": false
+     },
+     "param": null
+    },
+    "tilt_full_moment": {
+     "frob": 0.0006607730851516912,
+     "P": 0.0017078422242571278,
+     "sign": 1.0,
+     "pair_frob": 0.002189927058503118,
+     "conv": {
+      "success": true,
+      "nit": 10,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "max_moment_error": 6.460776358352405e-12,
+      "sinkhorn_margin_error": 5.56998891454441e-13,
+      "at_bound": false
+     },
+     "param": null
+    }
+   }
+  ],
+  "mean": {
+   "independence": {
+    "frob": 0.01888196248490625,
+    "P": 0.042952702992596625,
+    "sign": 1.0,
+    "pair_frob": 0.019728289398073556
+   },
+   "tilt_fixed_3": {
+    "frob": 0.0006918342308053736,
+    "P": 0.001472375079477728,
+    "sign": 1.0,
+    "pair_frob": 0.0026170902031024145
+   },
+   "tilt_fixed_5": {
+    "frob": 0.0007754488226136731,
+    "P": 0.0018665973225362453,
+    "sign": 1.0,
+    "pair_frob": 0.0012381224577192411
+   },
+   "max_persistence": {
+    "frob": 0.0010139731829370271,
+    "P": 0.00240928720773409,
+    "sign": 1.0,
+    "pair_frob": 0.0010139731829598817
+   },
+   "tilt_single_frobgrid": {
+    "frob": 0.0005641591333092897,
+    "P": 0.0012751353814118294,
+    "sign": 1.0,
+    "pair_frob": 0.0019074827108772749
+   },
+   "tilt_single_moment": {
+    "frob": 0.0005693434632134311,
+    "P": 0.0012956036037493623,
+    "sign": 1.0,
+    "pair_frob": 0.0018845796406465679
+   },
+   "tilt_diag_moment": {
+    "frob": 0.0005693434632278709,
+    "P": 0.0012956036037807261,
+    "sign": 1.0,
+    "pair_frob": 0.001884579640637566
+   },
+   "tilt_full_moment": {
+    "frob": 0.0005693434632124336,
+    "P": 0.0012956036037456986,
+    "sign": 1.0,
+    "pair_frob": 0.0018845796406465653
+   }
+  }
+ },
+ "Dreem": {
+  "splits": [
+   {
+    "split": "DOD-H->DOD-O",
+    "independence": {
+     "frob": 0.06481481251660437,
+     "P": 0.12095070027791577,
+     "sign": 1.0,
+     "pair_frob": 0.10493845381837126
+    },
+    "tilt_fixed_3": {
+     "frob": 0.008042792324138846,
+     "P": 0.0016371986563726848,
+     "sign": 0.95,
+     "pair_frob": 0.023181032218140392
+    },
+    "tilt_fixed_5": {
+     "frob": 0.007407400581824547,
+     "P": 0.013664297739922393,
+     "sign": 0.95,
+     "pair_frob": 0.014848440471600126
+    },
+    "max_persistence": {
+     "frob": 0.00776249467349582,
+     "P": 0.016957558871353196,
+     "sign": 0.95,
+     "pair_frob": 0.012301807055502743,
+     "trace_gap_to_sum_min": 3.200825836369159e-05
+    },
+    "tilt_single_frobgrid": {
+     "frob": 0.0072563299678564935,
+     "P": 0.01186055196183422,
+     "sign": 0.95,
+     "pair_frob": 0.01614915788012508,
+     "param": 4.4
+    },
+    "tilt_single_moment": {
+     "frob": 0.007202093080288783,
+     "P": 0.010789737414066192,
+     "sign": 0.95,
+     "pair_frob": 0.01690773630114229,
+     "conv": {
+      "success": true,
+      "nit": 10,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "max_moment_error": 1.6222578835822787e-12,
+      "sinkhorn_margin_error": 9.369172104811696e-13,
+      "at_bound": false
+     },
+     "param": 4.147163065341871
+    },
+    "tilt_diag_moment": {
+     "frob": 0.0040325924092913116,
+     "P": 0.005943633252226244,
+     "sign": 0.95,
+     "pair_frob": 0.012051481167560189,
+     "conv": {
+      "success": true,
+      "nit": 18,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "max_moment_error": 4.846174017636429e-10,
+      "sinkhorn_margin_error": 9.88653603428702e-13,
+      "at_bound": false
+     },
+     "param": null
+    },
+    "tilt_full_moment": {
+     "frob": 0.0018711599957663284,
+     "P": 0.0035308191863651084,
+     "sign": 1.0,
+     "pair_frob": 0.00837856190111818,
+     "conv": {
+      "success": true,
+      "nit": 58,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "max_moment_error": 6.064724278331823e-10,
+      "sinkhorn_margin_error": 4.369181883401296e-06,
+      "at_bound": false
+     },
+     "param": null
+    }
+   },
+   {
+    "split": "DOD-O->DOD-H",
+    "independence": {
+     "frob": 0.06347153054691332,
+     "P": 0.1257794532483698,
+     "sign": 0.95,
+     "pair_frob": 0.11042850463245756
+    },
+    "tilt_fixed_3": {
+     "frob": 0.007186887885891796,
+     "P": 0.005719513272628429,
+     "sign": 1.0,
+     "pair_frob": 0.021795396572807824
+    },
+    "tilt_fixed_5": {
+     "frob": 0.005372876195984538,
+     "P": 0.0068246411058940915,
+     "sign": 1.0,
+     "pair_frob": 0.012298797223309156
+    },
+    "max_persistence": {
+     "frob": 0.005636156587221742,
+     "P": 0.01023548566241228,
+     "sign": 1.0,
+     "pair_frob": 0.009469387726966405,
+     "trace_gap_to_sum_min": 3.200825836369159e-05
+    },
+    "tilt_single_frobgrid": {
+     "frob": 0.005428299528255134,
+     "P": 0.0024754694819442147,
+     "sign": 1.0,
+     "pair_frob": 0.01566632962525128,
+     "param": 3.9
+    },
+    "tilt_single_moment": {
+     "frob": 0.005725470697477147,
+     "P": 0.00017317843037112368,
+     "sign": 1.0,
+     "pair_frob": 0.01740792261554792,
+     "conv": {
+      "success": true,
+      "nit": 9,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "max_moment_error": 1.2447665120873808e-10,
+      "sinkhorn_margin_error": 5.960232307700153e-13,
+      "at_bound": false
+     },
+     "param": 3.5703217891100794
+    },
+    "tilt_diag_moment": {
+     "frob": 0.003512464988613461,
+     "P": 0.006308127503559469,
+     "sign": 1.0,
+     "pair_frob": 0.013832268513777885,
+     "conv": {
+      "success": true,
+      "nit": 21,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "max_moment_error": 1.1754217044135373e-10,
+      "sinkhorn_margin_error": 9.987011218015596e-13,
+      "at_bound": false
+     },
+     "param": null
+    },
+    "tilt_full_moment": {
+     "frob": 0.0019830375487244144,
+     "P": 0.0034339140556870484,
+     "sign": 1.0,
+     "pair_frob": 0.009735767030444204,
+     "conv": {
+      "success": true,
+      "nit": 92,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+      "max_moment_error": 4.6049286606120177e-10,
+      "sinkhorn_margin_error": 1.7506235397979353e-06,
+      "at_bound": false
+     },
+     "param": null
+    }
+   }
+  ],
+  "mean": {
+   "independence": {
+    "frob": 0.06414317153175884,
+    "P": 0.12336507676314279,
+    "sign": 0.975,
+    "pair_frob": 0.10768347922541441
+   },
+   "tilt_fixed_3": {
+    "frob": 0.0076148401050153205,
+    "P": 0.003678355964500557,
+    "sign": 0.975,
+    "pair_frob": 0.022488214395474108
+   },
+   "tilt_fixed_5": {
+    "frob": 0.006390138388904542,
+    "P": 0.010244469422908242,
+    "sign": 0.975,
+    "pair_frob": 0.01357361884745464
+   },
+   "max_persistence": {
+    "frob": 0.0066993256303587816,
+    "P": 0.013596522266882738,
+    "sign": 0.975,
+    "pair_frob": 0.010885597391234573
+   },
+   "tilt_single_frobgrid": {
+    "frob": 0.006342314748055813,
+    "P": 0.0071680107218892175,
+    "sign": 0.975,
+    "pair_frob": 0.01590774375268818
+   },
+   "tilt_single_moment": {
+    "frob": 0.0064637818888829655,
+    "P": 0.005481457922218658,
+    "sign": 0.975,
+    "pair_frob": 0.017157829458345104
+   },
+   "tilt_diag_moment": {
+    "frob": 0.0037725286989523862,
+    "P": 0.006125880377892856,
+    "sign": 0.975,
+    "pair_frob": 0.012941874840669037
+   },
+   "tilt_full_moment": {
+    "frob": 0.0019270987722453713,
+    "P": 0.0034823666210260784,
+    "sign": 1.0,
+    "pair_frob": 0.009057164465781191
+   }
+  }
+ }
+}

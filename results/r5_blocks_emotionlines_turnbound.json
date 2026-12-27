@@ -1,0 +1,492 @@
+{
+ "name": "emotionlines_turnbound",
+ "cats": [
+  "neutral",
+  "joy",
+  "sadness",
+  "fear",
+  "anger",
+  "surprise",
+  "disgust"
+ ],
+ "n_pairs": 17764,
+ "n_seq": 1981,
+ "between_share_diag": {
+  "neutral": {
+   "S_pooled": 0.029769945779133666,
+   "S_within": -0.00018965604033660544,
+   "S_perm": 0.008672708849357835,
+   "lo": 0.25923215492006263,
+   "hi": 0.3624634091420844
+  },
+  "joy": {
+   "S_pooled": 0.021563377345882786,
+   "S_within": 0.005515537108659409,
+   "S_perm": 0.00901598739022759,
+   "lo": 0.03019590182391348,
+   "hi": 0.06399459581175435
+  },
+  "sadness": {
+   "S_pooled": 0.005114463540362898,
+   "S_within": 0.0007370540757975783,
+   "S_perm": 0.002372123395631624,
+   "lo": 0.0037266381445620373,
+   "hi": 0.014287322675073148
+  },
+  "fear": {
+   "S_pooled": 0.0009951331680836683,
+   "S_within": -0.0005777697519931525,
+   "S_perm": 0.00010182391353297997,
+   "lo": 0.00037153794190497645,
+   "hi": 0.004953839225399701
+  },
+  "anger": {
+   "S_pooled": 0.005528239702702716,
+   "S_within": -0.00013481567045361097,
+   "S_perm": 0.0012100878180589993,
+   "lo": 0.004109434811979287,
+   "hi": 0.013938302184192725
+  },
+  "surprise": {
+   "S_pooled": 0.0025028985957699784,
+   "S_within": -0.005490769940167683,
+   "S_perm": -0.0013237559108308754,
+   "lo": 0.008815582076108988,
+   "hi": 0.03502589506867814
+  },
+  "disgust": {
+   "S_pooled": 0.0018952108510080258,
+   "S_within": -0.0004273031776525697,
+   "S_perm": 0.000617113262778642,
+   "lo": 0.0009344742175185767,
+   "hi": 0.009265931096599862
+  }
+ },
+ "real": {
+  "base_pool": {
+   "orig_offdiag_guaranteed": 0,
+   "orig_offdiag_total": 42,
+   "orig_diag_guaranteed": 3,
+   "agg_blocks_total": 1764,
+   "agg_blocks_guaranteed": 23,
+   "thm2_violations": 0,
+   "agg_guaranteed_certified_by_sufficient": 0,
+   "agg_unguaranteed_excluded_by_necessary": 1621,
+   "agg_hidden": 23,
+   "agg_emergent": 17,
+   "lp_fail": 0,
+   "hidden_examples": [
+    {
+     "G": "neutral+joy+surprise",
+     "H": "anger",
+     "sign": -1,
+     "lo": 0.023902274262553386,
+     "hi": 0.04233280792614274,
+     "base": 0.04237404601885535,
+     "ind": 0.03393154694888541,
+     "emergent": true
+    },
+    {
+     "G": "anger",
+     "H": "neutral+joy+surprise",
+     "sign": -1,
+     "lo": 0.024161224949335647,
+     "hi": 0.04196126998423784,
+     "base": 0.04208495434727517,
+     "ind": 0.03392253996847564,
+     "emergent": true
+    },
+    {
+     "G": "neutral+joy+sadness+surprise",
+     "H": "anger",
+     "sign": -1,
+     "lo": 0.028191848682729025,
+     "hi": 0.04443818959693766,
+     "base": 0.045286929545020324,
+     "ind": 0.03730466111236208,
+     "emergent": true
+    },
+    {
+     "G": "neutral+joy+fear+surprise",
+     "H": "anger",
+     "sign": -1,
+     "lo": 0.027403737896869954,
+     "hi": 0.043616302634541755,
+     "base": 0.04398232212772835,
+     "ind": 0.036354424679126314,
+     "emergent": true
+    },
+    {
+     "G": "anger",
+     "H": "neutral+joy+fear+surprise",
+     "sign": -1,
+     "lo": 0.027437514073406805,
+     "hi": 0.04349245665390683,
+     "base": 0.04361549518034786,
+     "ind": 0.03619680252195457,
+     "emergent": true
+    },
+    {
+     "G": "joy",
+     "H": "neutral+sadness+anger+surprise+disgust",
+     "sign": -1,
+     "lo": 0.08063499211889241,
+     "hi": 0.1192524206259854,
+     "base": 0.12221455809743217,
+     "ind": 0.10147939653231275,
+     "emergent": false
+    },
+    {
+     "G": "anger",
+     "H": "neutral+joy+sadness+surprise",
+     "sign": -1,
+     "lo": 0.028349470839900824,
+     "hi": 0.04412294528259405,
+     "base": 0.044878697690214665,
+     "ind": 0.037282143661337606,
+     "emergent": true
+    },
+    {
+     "G": "joy",
+     "H": "neutral+sadness+fear+anger+surprise",
+     "sign": -1,
+     "lo": 0.07758387750506669,
+     "hi": 0.1184305336635895,
+     "base": 0.1198936198747004,
+     "ind": 0.09977257374465236,
+     "emergent": false
+    },
+    {
+     "G": "joy",
+     "H": "neutral+fear+anger+surprise+disgust",
+     "sign": -1,
+     "lo": 0.07736996172033343,
+     "hi": 0.11802521954514764,
+     "base": 0.11850547453943544,
+     "ind": 0.09937176311641545,
+     "emergent": true
+    },
+    {
+     "G": "anger+disgust",
+     "H": "neutral+joy+surprise",
+     "sign": -1,
+     "lo": 0.050664264805224145,
+     "hi": 0.07836072956541329,
+     "base": 0.07851863224003117,
+     "ind": 0.065852285521279,
+     "emergent": true
+    },
+    {
+     "G": "joy",
+     "H": "neutral+sadness+fear+surprise+disgust",
+     "sign": -1,
+     "lo": 0.07937401486151796,
+     "hi": 0.11850934474217538,
+     "base": 0.11888097040123934,
+     "ind": 0.10049988741274515,
+     "emergent": true
+    },
+    {
+     "G": "neutral+joy+fear+surprise",
+     "H": "sadness+anger",
+     "sign": -1,
+     "lo": 0.059885160999774964,
+     "hi": 0.08973204233280803,
+     "base": 0.09007449734645484,
+     "ind": 0.07621931997297911,
+     "emergent": true
+    }
+   ],
+   "per_m": {
+    "2": {
+     "n": 63,
+     "full": 7,
+     "full_with_hidden": 0,
+     "best_share": 1.0,
+     "example_hidden": null
+    },
+    "3": {
+     "n": 301,
+     "full": 0,
+     "full_with_hidden": 0,
+     "best_share": 0.4444444444444444,
+     "example_hidden": null
+    },
+    "4": {
+     "n": 350,
+     "full": 0,
+     "full_with_hidden": 0,
+     "best_share": 0.3125,
+     "example_hidden": null
+    },
+    "5": {
+     "n": 140,
+     "full": 0,
+     "full_with_hidden": 0,
+     "best_share": 0.16,
+     "example_hidden": null
+    },
+    "6": {
+     "n": 21,
+     "full": 0,
+     "full_with_hidden": 0,
+     "best_share": 0.08333333333333333,
+     "example_hidden": null
+    },
+    "7": {
+     "n": 1,
+     "full": 0,
+     "full_with_hidden": 0,
+     "best_share": 0.061224489795918366,
+     "example_hidden": null
+    }
+   },
+   "m_star": 2,
+   "m_star_hidden": null,
+   "confusion_grouping": {
+    "2": {
+     "groups": [
+      "sadness+fear+anger+surprise+disgust",
+      "neutral+joy"
+     ],
+     "share": 0.0,
+     "full": false,
+     "hidden": 0
+    },
+    "3": {
+     "groups": [
+      "sadness+fear+anger+surprise+disgust",
+      "neutral",
+      "joy"
+     ],
+     "share": 0.1111111111111111,
+     "full": false,
+     "hidden": 0
+    },
+    "4": {
+     "groups": [
+      "sadness+fear+anger+disgust",
+      "surprise",
+      "neutral",
+      "joy"
+     ],
+     "share": 0.0625,
+     "full": false,
+     "hidden": 0
+    },
+    "5": {
+     "groups": [
+      "anger+disgust",
+      "sadness+fear",
+      "surprise",
+      "neutral",
+      "joy"
+     ],
+     "share": 0.08,
+     "full": false,
+     "hidden": 0
+    },
+    "6": {
+     "groups": [
+      "anger+disgust",
+      "sadness",
+      "fear",
+      "surprise",
+      "neutral",
+      "joy"
+     ],
+     "share": 0.08333333333333333,
+     "full": false,
+     "hidden": 0
+    }
+   },
+   "hidden_stable_975": 4,
+   "hidden_stable_median_share": 0.78
+  },
+  "base_perm": {
+   "orig_offdiag_guaranteed": 0,
+   "orig_offdiag_total": 42,
+   "orig_diag_guaranteed": 0,
+   "agg_blocks_total": 1764,
+   "agg_blocks_guaranteed": 0,
+   "thm2_violations": 0,
+   "agg_guaranteed_certified_by_sufficient": 0,
+   "agg_unguaranteed_excluded_by_necessary": 1764,
+   "agg_hidden": 0,
+   "agg_emergent": 0,
+   "lp_fail": 0,
+   "hidden_examples": [],
+   "per_m": {
+    "2": {
+     "n": 63,
+     "full": 0,
+     "full_with_hidden": 0,
+     "best_share": 0.0,
+     "example_hidden": null
+    },
+    "3": {
+     "n": 301,
+     "full": 0,
+     "full_with_hidden": 0,
+     "best_share": 0.0,
+     "example_hidden": null
+    },
+    "4": {
+     "n": 350,
+     "full": 0,
+     "full_with_hidden": 0,
+     "best_share": 0.0,
+     "example_hidden": null
+    },
+    "5": {
+     "n": 140,
+     "full": 0,
+     "full_with_hidden": 0,
+     "best_share": 0.0,
+     "example_hidden": null
+    },
+    "6": {
+     "n": 21,
+     "full": 0,
+     "full_with_hidden": 0,
+     "best_share": 0.0,
+     "example_hidden": null
+    },
+    "7": {
+     "n": 1,
+     "full": 0,
+     "full_with_hidden": 0,
+     "best_share": 0.0,
+     "example_hidden": null
+    }
+   },
+   "m_star": 1,
+   "m_star_hidden": null,
+   "confusion_grouping": {
+    "2": {
+     "groups": [
+      "sadness+fear+anger+surprise+disgust",
+      "neutral+joy"
+     ],
+     "share": 0.0,
+     "full": false,
+     "hidden": 0
+    },
+    "3": {
+     "groups": [
+      "sadness+fear+anger+surprise+disgust",
+      "neutral",
+      "joy"
+     ],
+     "share": 0.0,
+     "full": false,
+     "hidden": 0
+    },
+    "4": {
+     "groups": [
+      "sadness+fear+anger+disgust",
+      "surprise",
+      "neutral",
+      "joy"
+     ],
+     "share": 0.0,
+     "full": false,
+     "hidden": 0
+    },
+    "5": {
+     "groups": [
+      "anger+disgust",
+      "sadness+fear",
+      "surprise",
+      "neutral",
+      "joy"
+     ],
+     "share": 0.0,
+     "full": false,
+     "hidden": 0
+    },
+    "6": {
+     "groups": [
+      "anger+disgust",
+      "sadness",
+      "fear",
+      "surprise",
+      "neutral",
+      "joy"
+     ],
+     "share": 0.0,
+     "full": false,
+     "hidden": 0
+    }
+   }
+  }
+ },
+ "null_within_order_permuted": {
+  "base_pool": {
+   "orig_off": {
+    "mean": 0.0,
+    "max": 0
+   },
+   "orig_diag": {
+    "mean": 1.0,
+    "max": 1
+   },
+   "diag_pos": {
+    "mean": 1.0,
+    "max": 1
+   },
+   "agg_guar": {
+    "mean": 2.78,
+    "max": 8
+   },
+   "m_star": {
+    "mean": 2.0,
+    "max": 2
+   }
+  },
+  "base_perm": {
+   "orig_off": {
+    "mean": 0.0,
+    "max": 0
+   },
+   "orig_diag": {
+    "mean": 0.0,
+    "max": 0
+   },
+   "diag_pos": {
+    "mean": 0.0,
+    "max": 0
+   },
+   "agg_guar": {
+    "mean": 0.0,
+    "max": 0
+   },
+   "m_star": {
+    "mean": 1.0,
+    "max": 1
+   }
+  },
+  "base_within": {
+   "orig_off": {
+    "mean": 0.0,
+    "max": 0
+   },
+   "orig_diag": {
+    "mean": 0.0,
+    "max": 0
+   },
+   "diag_pos": {
+    "mean": 0.0,
+    "max": 0
+   },
+   "agg_guar": {
+    "mean": 0.0,
+    "max": 0
+   },
+   "m_star": {
+    "mean": 1.0,
+    "max": 1
+   }
+  }
+ }
+}

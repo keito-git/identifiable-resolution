@@ -1,6 +1,6 @@
-# The Identifiable Resolution of Transition Structure from Multi-Annotator Label Distributions
+# Category Aggregation Can Reveal Hidden Transition Patterns in Multi-Annotator Label Distributions
 
-Code and derived results for the paper of the same title (Keito Inoshita).
+Code and derived results for the paper of the same title (Keito Inoshita). The section "Revised version" lists the scripts of the current manuscript; the remaining tables describe the analyses of the earlier version (IJAR manuscript IJA-D-26-01715), kept for reference.
 
 ## Requirements
 Python 3.10 or later with `numpy`, `scipy`, `pandas`, `pyarrow`, and `matplotlib`. All analyses run on a laptop CPU.
@@ -52,6 +52,17 @@ python3 make_figs_paperE_v2.py
 ```
 
 Random seeds are fixed in each script. The IEMOCAP analysis of Session 1 was exploratory; Sessions 2 to 5 were analysed with the settings fixed in advance (`pilot_iemocap_E_prereg.py`).
+
+## Revised version (December 2026)
+| Paper | Script | Output |
+|---|---|---|
+| Guarantees under the pooled and order-free baselines, null calibration with permuted order, hidden and emergent transitions, bootstrap stability, fully guaranteed partitions (Tables 2 and 3) | `r5_blocks.py <name>` | `results/r5_blocks_<name>.json` |
+| List of emergent transitions with their constituent cells | `r5_emergent_list.py <name>` | `results/r5_emergent_<name>.json` |
+| Heterogeneity figure (Figure 2) | `make_fig_hetero_r5.py` | `figures/fig_hetero_r5.pdf` |
+| Coupling families fitted by I-projection with convergence checks (Table 5) | `r5_tilt_fit.py [domains]` | `results/r5_tilt_fit.json` |
+| Table 5 in LaTeX | `make_tab_families_r5.py` | `results/tab_families_r5_table.tex` |
+
+Data set names for `r5_blocks.py`: `emotionlines_turnbound`, `m3ed_turnbound`, `iemocap_impro_7`, `iemocap_impro_9`, `iemocap_script_7`, `iemocap_script_9`, `dreem` (plus `emotionlines` and `m3ed` with all fragments). The DailyDialog-LLM labels are not used in the revised version, because they are independent samples for each utterance.
 
 ## License
 Code: MIT License. The included DailyDialog-LLM labels follow the license of DailyDialog (CC BY-NC-SA 4.0).
