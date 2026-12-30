@@ -1,6 +1,6 @@
-"""Paper E, IJAR resubmission (after desk reject IJA-D-26-01715).
+"""Paper E: guarantees of aggregated transitions under the pooled and order-free baselines.
 
-Answers EiC points 1, 2, 4, 5:
+Analyses:
  (1) A two-group partition {G, G^c} has one degree of freedom, so its four
      signs are those of the persistence of G. We therefore study OFF-DIAGONAL
      BLOCK cells (G, H) with G, H disjoint, |G| + |H| >= 3 and G u H != [K]

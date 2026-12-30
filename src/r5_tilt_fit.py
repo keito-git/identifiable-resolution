@@ -1,4 +1,4 @@
-"""Paper E, IJAR resubmission, EiC point 3: corrected comparison of coupling families.
+"""Paper E: comparison of coupling families fitted by I-projection.
 
 The earlier fit of the category-specific and full tilts (pilot_E_R_dependence.fit_theta)
 used a fixed 40-step multiplicative update without a convergence check. Here every tilt

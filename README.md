@@ -1,6 +1,6 @@
 # Category Aggregation Can Reveal Hidden Transition Patterns in Multi-Annotator Label Distributions
 
-Code and derived results for the paper of the same title (Keito Inoshita). The section "Revised version" lists the scripts of the current manuscript; the remaining tables describe the analyses of the earlier version (IJAR manuscript IJA-D-26-01715), kept for reference.
+Code and derived results for the paper of the same title (Keito Inoshita). The section "Revised version" lists the scripts of the current manuscript; the remaining tables describe the analyses of an earlier version, kept for reference.
 
 ## Requirements
 Python 3.10 or later with `numpy`, `scipy`, `pandas`, `pyarrow`, and `matplotlib`. All analyses run on a laptop CPU.
@@ -56,11 +56,13 @@ Random seeds are fixed in each script. The IEMOCAP analysis of Session 1 was exp
 ## Revised version (December 2026)
 | Paper | Script | Output |
 |---|---|---|
-| Guarantees under the pooled and order-free baselines, null calibration with permuted order, hidden and emergent transitions, bootstrap stability, fully guaranteed partitions (Tables 2 and 3) | `r5_blocks.py <name>` | `results/r5_blocks_<name>.json` |
+| Guarantees under the pooled and order-free baselines, null calibration with permuted order, hidden and emergent transitions, bootstrap stability, fully guaranteed partitions (Tables 3 and 4) | `r5_blocks.py <name>` | `results/r5_blocks_<name>.json` |
 | List of emergent transitions with their constituent cells | `r5_emergent_list.py <name>` | `results/r5_emergent_<name>.json` |
+| Simulation study with known transitions (Table 2); scenarios `main` (no order structure; persistence), `switchweak`, `switch` | `r6_simulation.py [scenario]` | `results/r6_simulation*.json` |
+| Table 2 in LaTeX | `make_tab_simulation.py` | `results/tab_simulation.tex` |
 | Heterogeneity figure (Figure 2) | `make_fig_hetero_r5.py` | `figures/fig_hetero_r5.pdf` |
-| Coupling families fitted by I-projection with convergence checks (Table 5) | `r5_tilt_fit.py [domains]` | `results/r5_tilt_fit.json` |
-| Table 5 in LaTeX | `make_tab_families_r5.py` | `results/tab_families_r5_table.tex` |
+| Coupling families fitted by I-projection with convergence checks (Table 6) | `r5_tilt_fit.py [domains]` | `results/r5_tilt_fit.json` |
+| Table 6 in LaTeX | `make_tab_families_r5.py` | `results/tab_families_r5_table.tex` |
 
 Data set names for `r5_blocks.py`: `emotionlines_turnbound`, `m3ed_turnbound`, `iemocap_impro_7`, `iemocap_impro_9`, `iemocap_script_7`, `iemocap_script_9`, `dreem` (plus `emotionlines` and `m3ed` with all fragments). The DailyDialog-LLM labels are not used in the revised version, because they are independent samples for each utterance.
 
