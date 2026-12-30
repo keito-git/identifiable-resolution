@@ -50,7 +50,7 @@ def simulate(N, alpha, rho, delta, rng, shift=0.0):
                 z[t] = z[t - 1]
             elif z[t - 1] == 0 and u < rho + delta:
                 z[t] = 1
-            elif u < rho + delta + shift:
+            elif rho + delta <= u < rho + delta + shift:
                 z[t] = (z[t - 1] + 1) % K
             else:
                 z[t] = rng.choice(K, p=pi)
